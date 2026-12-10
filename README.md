@@ -35,3 +35,11 @@ Secrets, local Vercel account bindings, environment files and caches are ignored
 - [Backend dependencies](BACKEND_INTEGRATIONS.md)
 - [Production migration requirements](DEPLOYMENT_PREPARATION.md)
 - [Environment review](ENVIRONMENT_REVIEW.md)
+
+## Deployed review site
+
+- Website: https://unithink-education-stitch.vercel.app
+- Vercel project: https://vercel.com/resume-projects3/unithink-education-stitch
+- Deployment record: [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md)
+
+The public review URL is live. The existing `unithink.in` domain was not moved.

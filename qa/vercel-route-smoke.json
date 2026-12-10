@@ -1,0 +1,221 @@
+{
+  "base": "https://unithink-education-stitch.vercel.app",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/services/career-clarity",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/study-in-india",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/study-abroad",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/research-paper",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/tools/career-assessment",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/career-profile",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/tools/college-predictor",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/tools/admit-chance-predictor",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/profile-evaluation",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/tools/study-abroad-cost-calculator",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/tools/education-loan-emi-calculator",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/happy-path",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/dream-to-degree",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/parents",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/guides",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/journal",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/counsellors",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/stories",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/gallery",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/guides/abroad-after-12th-or-after-graduation",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/journal/australia-2026-national-planning-level",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/login",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/portal",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/portal/documents",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/partner",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/partners",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/study-abroad/australia",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/study-abroad/australia/universities/cquniversity-australia-sydney",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/universities",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/study-in-india/cities/agartala-tripura",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/tools",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/assessments",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/disclaimer",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "route": "/services/application-admission-support",
+      "status": 200,
+      "layoutPresent": true,
+      "robots": "noindex, nofollow"
+    }
+  ]
+}

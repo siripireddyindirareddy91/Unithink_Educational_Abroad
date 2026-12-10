@@ -1,7 +1,7 @@
 {
   "status": "NOT_READY_FOR_PRODUCTION",
-  "deploymentPerformed": false,
-  "deploymentAuthorized": false,
+  "deploymentPerformed": true,
+  "deploymentAuthorized": true,
   "reviewBuild": {
     "command": "python build.py",
     "output": "dist",
@@ -57,5 +57,15 @@
     "remainingGet404": 12,
     "remainingGet500": 1,
     "allRemainingLinksPredateEnhancements": true
-  }
+  },
+  "uiReviewDeployment": {
+    "url": "https://unithink-education-stitch.vercel.app",
+    "status": "READY",
+    "date": "2026-12-10",
+    "sourceCommit": "65e2692",
+    "deployedLayoutSmokeChecks": 36,
+    "failures": 0,
+    "customDomainMoved": false
+  },
+  "originalApplicationReplacementReady": false
 }

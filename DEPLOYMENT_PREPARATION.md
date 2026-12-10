@@ -1,6 +1,6 @@
 # Deployment preparation — hold for source/staging acceptance
 
-**Decision: NOT READY FOR PRODUCTION. No deployment authorized or performed.** This folder is a captured-site UI review, not the original server application. A successful review build does not supply authentication, database, uploads, email, payment verification or every original route.
+**Original application replacement: NOT READY.** A separate Vercel UI review deployment was explicitly authorized and published on 10 December 2026. See [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md). The live `unithink.in` domain was not moved. This folder is a captured-site UI review, not the original server application. A successful review build does not supply authentication, database, uploads, email, payment verification or every original route.
 
 ## 1. Establish the release baseline
 
