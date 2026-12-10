@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-10",
+  "cause": "India intro retained sticky positioning after changing to a one-column hero; scrolling moved it over the map.",
+  "fixes": [
+    "Static intro with a 40px desktop / 28px mobile gap before viewer",
+    "560px desktop and 420px mobile map viewport",
+    "Separate bounded results panel, stacked below map on mobile",
+    "Warm neutral map surface, navy controls, existing crimson accents",
+    "Content-hashed stylesheet query across all 717 pages to prevent stale CSS"
+  ],
+  "indiaWidths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "indiaResult": "PASS: no document overflow; intro bottom remains above map top after scrolling",
+  "pageFamilyChecks": {
+    "routes": 37,
+    "widths": [
+      360,
+      1440
+    ],
+    "result": "PASS: no overflow, missing layout or overlapping sticky hero copies"
+  },
+  "interactions": {
+    "stateSelection": "Karnataka: 98 universities and city list displayed",
+    "stream": "Engineering: 183 universities",
+    "type": "Engineering + private: 21 universities",
+    "careerAssessment": "Empty Next blocked; answered first question advances",
+    "collegePredictor": "Rank 10000 updates original result list",
+    "admitPredictor": "CGPA 6 updates original result list",
+    "costCalculator": "Canada selection updates original estimate to 62.7 lakh",
+    "emi": "20 lakh produces 34,071; zero invalid and output hidden",
+    "happyPath": "Question form present; results remain hidden before completion",
+    "ordinaryWheel": "Page moved while map viewBox stayed 0 0 600 651",
+    "zoomButton": "Zoom in changed map viewBox to 112.5 122.1 375.0 406.9"
+  },
+  "notClaimed": [
+    "Real authentication, account ownership, uploads, payment verification, form delivery or server assessment persistence; backend unavailable."
+  ]
+}

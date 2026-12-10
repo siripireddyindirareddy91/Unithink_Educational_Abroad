@@ -1,5 +1,17 @@
 /* UI semantics and safe local preview only; no auth, data, calculation or API changes. */
 (() => {
+ // Ordinary page scrolling must not unexpectedly zoom the India viewer.
+ // Modifier-wheel, pinch, markers and the original zoom buttons keep their handlers.
+ if(document.body.dataset.stitchLayout==='india'){
+  document.querySelectorAll('.ex-map').forEach(map=>{
+   map.addEventListener('wheel',event=>{
+    if(!event.ctrlKey&&!event.metaKey)event.stopImmediatePropagation();
+   },{capture:true,passive:true});
+  });
+  document.querySelectorAll('.ex-hint').forEach(hint=>{
+   hint.textContent='Ctrl + scroll, pinch or tap a bubble to zoom in';
+  });
+ }
  const footer=document.querySelector('.site-footer');
  if(footer){
   const ticker=footer.querySelector('.khushi-scroll');

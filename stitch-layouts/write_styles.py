@@ -10,9 +10,9 @@ rules={
 .price-grid{grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:48px;align-items:start}.pay{border-top:4px solid #A51217}
 ''',
 'india': '''
-.split-hero .split{display:block}.split-copy{max-width:850px;margin:0 auto 36px;text-align:center}.split-copy .row{justify-content:center}
+.split-hero .split{display:block}.split-copy{position:static;inset:auto;width:100%;max-width:850px;margin:0 auto 40px;text-align:center}.split-copy h1{max-width:22ch;margin-inline:auto;font-size:clamp(2.25rem,4.2vw,3.75rem)}.split-copy>p{margin-inline:auto}.split-copy .crumb{justify-content:center}.split-copy .row{justify-content:center}
 .split-map{width:100%;max-width:1200px;margin:auto}.ex{border:1px solid #e7dfd8;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 16px 40px #1b1a1909}
-.ex-top{padding:24px;background:#faf7f3;border-bottom:1px solid #e7dfd8}.ex-body{min-height:460px}.sm-band .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ex-top{padding:20px 24px;background:#faf7f3;border-bottom:1px solid #e7dfd8}.ex-top button{background:#fff;border-color:#e2d8cf;color:#1e3a5f}.ex-filters{display:flex;flex-wrap:wrap;gap:10px;padding:16px 24px;border-bottom:1px solid #e7dfd8;background:#fff}.ex-filters select{max-width:100%;min-height:44px}.ex-body{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,.85fr);min-height:0;align-items:stretch}.ex-map{position:relative;height:560px;overflow:hidden;background:#faf7f3}.ex-svg{display:block;width:100%;height:100%;max-width:none}.ex-panel{height:560px;max-height:560px;overflow-y:auto;overscroll-behavior:contain;padding:24px;background:#fff;border-left:1px solid #e7dfd8;align-content:start}.ex-panel ul{padding:0;list-style:none}.ex-panel li{border-bottom:1px solid #eee7e1}.ex-panel button{min-height:44px;text-align:left}.ex-land circle{fill:#d8d4cc}.sm-band .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 ''',
 'abroad': '''
 .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}.split-map{background:#fff;border:1px solid #e7dfd8;border-radius:20px;padding:12px}
@@ -137,3 +137,7 @@ out.append('@media(max-width:760px){'+p+'.rp .grid{grid-template-columns:1fr}'+p
 out.append('@media(max-width:480px){'+p+'.grid,'+p+'.sm-band .grid{grid-template-columns:1fr}'+p+'#all .grid{grid-template-columns:1fr 1fr}'+p+'.dd-picks{grid-template-columns:1fr 1fr}'+p+'.lb{padding:16px}'+p+'.story{padding:24px}}')
 out.append('/* Never reveal a gated, filtered or inactive original element. */\nbody.phase8[data-stitch-layout] [hidden]{display:none!important}')
 Path('stitch-layouts/layouts.css').write_text('\n'.join(out)+'\n')
+
+p='body.phase8[data-responsive-page][data-stitch-layout="india"] '
+with Path('stitch-layouts/layouts.css').open('a') as f:
+ f.write('@media(max-width:760px){'+p+'.ex-body{grid-template-columns:minmax(0,1fr)}'+p+'.ex-map{height:420px}'+p+'.ex-panel{height:auto;max-height:360px;border-left:0;border-top:1px solid #e7dfd8}'+p+'.ex-top,'+p+'.ex-filters{padding:16px}'+p+'.split-copy{margin-bottom:28px}'+p+'.split-map{border-radius:16px}}\n')

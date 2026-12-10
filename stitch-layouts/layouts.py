@@ -1,7 +1,8 @@
 """Page-specific Stitch presentation; never rewrites original content or scripts."""
 from pathlib import Path
-import json,re,csv
+import json,re,csv,hashlib
 ROOT=Path(__file__).resolve().parent.parent
+CSS_VERSION=hashlib.sha256((ROOT/'stitch-layouts/layouts.css').read_bytes()).hexdigest()[:12]
 DIRECT={
 '/':('home','desktop_homepage_full_page'),
 '/services/career-clarity':('career','career_clarity_desktop'),
@@ -58,7 +59,7 @@ def apply(text,route):
  if m['layout']=='evaluation':
   text=re.sub(r'(<div class="wrap narrow"[^>]*>)',r'\1<div class="stitch-evaluation-intro">',text,count=1)
   text=re.sub(r'''(<form\b[^>]*class=["']pe-form["'][^>]*>)''',r'</div>\1',text,count=1)
- return text.replace('</head>','<link rel="stylesheet" href="/stitch-layouts/layouts.css"></head>')
+ return text.replace('</head>','<link rel="stylesheet" href="/stitch-layouts/layouts.css?v='+CSS_VERSION+'"></head>')
 def manifest(routes):
  rows=[dict(route=r,**mapping(r)) for r in routes]
  (ROOT/'stitch-layouts/route-screen-map.json').write_text(json.dumps(rows,indent=2)+'\n')

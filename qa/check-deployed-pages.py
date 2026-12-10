@@ -1,0 +1,25 @@
+"""Read-only HTTP verification of every captured public page on the deployed UI."""
+from concurrent.futures import ThreadPoolExecutor,as_completed
+from urllib.request import urlopen
+from pathlib import Path
+import json,hashlib
+ROOT=Path(__file__).resolve().parent.parent
+BASE='https://unithink-education-stitch.vercel.app'
+rows=json.loads((ROOT/'stitch-layouts/route-screen-map.json').read_text())
+version=hashlib.sha256((ROOT/'stitch-layouts/layouts.css').read_bytes()).hexdigest()[:12]
+def check(row):
+ try:
+  with urlopen(BASE+row['route'],timeout=30) as response:
+   html=response.read().decode('utf8')
+   return {'route':row['route'],'status':response.status,'layout':f'data-stitch-layout="{row["layout"]}"' in html,'currentStyles':f'/stitch-layouts/layouts.css?v={version}' in html}
+ except Exception as error:return {'route':row['route'],'status':getattr(error,'code',None),'error':type(error).__name__}
+results=[]
+with ThreadPoolExecutor(max_workers=8) as pool:
+ for future in as_completed([pool.submit(check,row) for row in rows]):
+  results.append(future.result())
+  if len(results)%100==0:print('Checked',len(results),'routes',flush=True)
+failures=[row for row in results if row.get('status')!=200 or not row.get('layout') or not row.get('currentStyles')]
+report={'base':BASE,'checked':len(results),'passed':len(results)-len(failures),'failures':failures,'results':sorted(results,key=lambda row:row['route'])}
+(ROOT/'qa/deployed-all-pages.json').write_text(json.dumps(report,indent=2)+'\n')
+print(json.dumps({key:report[key] for key in ['base','checked','passed','failures']}),flush=True)
+raise SystemExit(bool(failures))

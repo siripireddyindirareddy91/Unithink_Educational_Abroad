@@ -2,15 +2,17 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
 const root = path.resolve(__dirname, '..');
 const routes = JSON.parse(fs.readFileSync(path.join(root, 'responsive/routes.json')));
 const layouts = JSON.parse(fs.readFileSync(path.join(root, 'stitch-layouts/route-screen-map.json')));
+const cssVersion = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css'))).digest('hex').slice(0,12);
 assert.equal(layouts.length, Object.keys(routes).length);
 for (const {route, layout} of layouts) {
   const file = path.join(root, 'dist', route.replace(/^\//, ''), 'index.html');
   const html = fs.readFileSync(file, 'utf8');
   assert.ok(html.includes(`data-stitch-layout="${layout}"`), `Missing layout: ${route}`);
-  assert.ok(html.includes('href="/stitch-layouts/layouts.css"'), `Missing CSS: ${route}`);
+  assert.ok(html.includes(`href="/stitch-layouts/layouts.css?v=${cssVersion}"`), `Missing or stale CSS: ${route}`);
   assert.ok(!html.includes('TEST FIXTURE — original published sample data'), `Fixture in output: ${route}`);
 }
 assert.deepEqual(fs.readFileSync(path.join(root, 'dist/stitch-layouts/layouts.css')), fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css')));
