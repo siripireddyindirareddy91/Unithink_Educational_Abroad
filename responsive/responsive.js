@@ -1,5 +1,25 @@
 /* UI semantics and safe local preview only; no auth, data, calculation or API changes. */
 (() => {
+ const footer=document.querySelector('.site-footer');
+ if(footer){
+  const ticker=footer.querySelector('.khushi-scroll');
+  if(ticker&&ticker.querySelectorAll('.ks-set').length>1){
+   ticker.tabIndex=0;
+   const toggle=document.createElement('button');
+   toggle.type='button';toggle.className='footer-motion-toggle';
+   toggle.textContent='Pause scrolling languages';toggle.setAttribute('aria-pressed','false');
+   toggle.addEventListener('click',()=>{
+    const paused=ticker.dataset.paused!=='true';ticker.dataset.paused=String(paused);
+    toggle.setAttribute('aria-pressed',String(paused));
+    toggle.textContent=paused?'Resume scrolling languages':'Pause scrolling languages';
+   });
+   ticker.after(toggle);
+  }
+  // Keep the original WhatsApp destination in the footer unobstructed.
+  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{
+   document.body.classList.toggle('footer-in-view',entries[0].isIntersecting);
+  }).observe(footer);
+ }
  const local=!['unithink.in','www.unithink.in'].includes(location.hostname);
  // Capture before target listeners so imported forms cannot transmit from this review.
  if(local)document.addEventListener('submit',event=>{

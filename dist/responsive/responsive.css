@@ -1,4 +1,35 @@
 /* Phase 8: shared responsive safeguards using the supplied Stitch breakpoints. */
+/* Shared footer: every captured route retains its original links and languages. */
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer{background:#f5f0e9;color:#1b1a19;padding:56px 0 32px;border-top:1px solid #e7dfd8}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot{width:min(1280px,calc(100% - 64px));margin-inline:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(150px,.65fr) minmax(0,1.35fr);gap:48px;align-items:start}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot>*{min-width:0}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-brand{grid-column:auto;max-width:420px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-brand>.logo{display:inline-flex;margin-bottom:20px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .wm{display:block;max-width:100%;margin-bottom:20px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .wm .tag{display:block;margin-top:8px;font-size:11px;letter-spacing:.14em;white-space:normal}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-tag{font-size:20px;font-weight:750;margin-bottom:20px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-brand>p:last-child{font-size:15px;line-height:1.8;color:#6b645d;margin-top:20px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer a{color:#1b1a19;text-decoration:none;overflow-wrap:anywhere}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer a:hover{color:#a51217;text-decoration:underline;text-underline-offset:5px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .eyebrow{color:#a51217;font-size:13px;letter-spacing:.12em;margin-bottom:8px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot>nav{display:grid;gap:4px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot>nav>a,body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-contact>a{display:flex;align-items:center;min-height:44px;padding:6px 0;font-size:15px;line-height:1.5}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px;align-items:start}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-contact>.eyebrow{grid-column:1/-1}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-base{width:min(1280px,calc(100% - 64px));margin:36px auto 0;padding-top:24px;border-top:1px solid #ddd4ca;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:#6b645d}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .legal-links{display:flex;flex-wrap:wrap;gap:12px 20px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .khushi-scroll{position:relative;width:100%;max-width:100%;overflow:hidden;padding:12px 0;border-block:1px solid #e7dfd8;mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent)}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-track{display:flex;width:max-content;gap:0;animation:footer-language-scroll 48s linear infinite;will-change:transform}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-set{display:flex;flex:none;align-items:center;gap:32px;padding-right:32px}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-item{display:inline-flex;flex:none;align-items:baseline;gap:10px;white-space:nowrap;font-size:20px;font-weight:650;color:#a51217}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-item small{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#6b645d}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .khushi-scroll:hover .ks-track,body.phase8[data-responsive-page][data-stitch-layout] .site-footer .khushi-scroll:focus-within .ks-track,body.phase8[data-responsive-page][data-stitch-layout] .site-footer .khushi-scroll[data-paused=true] .ks-track{animation-play-state:paused}
+body.phase8[data-responsive-page][data-stitch-layout] .site-footer .footer-motion-toggle{margin-top:8px;padding:6px 10px;min-height:36px;border:1px solid #c9bdb1;border-radius:8px;background:transparent;color:#6b645d;font:inherit;font-size:12px;cursor:pointer}
+body.phase8[data-responsive-page][data-stitch-layout].footer-in-view .wa-float{visibility:hidden;pointer-events:none}
+@keyframes footer-language-scroll{to{transform:translateX(-50%)}}
+@media(max-width:1050px){body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot{grid-template-columns:1fr 1fr;gap:32px}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-brand{grid-column:1/-1;max-width:560px}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-contact{grid-template-columns:1fr}}
+@media(max-width:600px){body.phase8[data-responsive-page][data-stitch-layout] .site-footer{padding:40px 0 112px}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot,body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-base{width:calc(100% - 40px)}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-brand{grid-column:1/-1;max-width:100%}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .foot-base{margin-top:28px}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-item{font-size:18px}}
+@media(prefers-reduced-motion:reduce){body.phase8[data-responsive-page][data-stitch-layout] .site-footer .khushi-scroll{overflow-x:auto;mask-image:none}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-track{animation:none;transform:none;will-change:auto}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .ks-set[aria-hidden=true]{display:none}body.phase8[data-responsive-page][data-stitch-layout] .site-footer .footer-motion-toggle{display:none}}
 html{scrollbar-gutter:stable}
 body.phase8[data-responsive-page]{overflow-wrap:break-word}
 body.phase8[data-responsive-page] :where(main,section,article,aside,fieldset,form,.card,.field,.panel,.result,.hero-copy,.hero-aside,.grid,.row){min-inline-size:0}

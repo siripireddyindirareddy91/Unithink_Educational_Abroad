@@ -1,0 +1,28 @@
+{
+  "routesChecked": 717,
+  "footerLinksPresent": true,
+  "allInternalFooterDestinationsExist": true,
+  "languageCount": 9,
+  "uniqueInternalDestinations": [
+    "/",
+    "/counsellors",
+    "/credits",
+    "/disclaimer",
+    "/dream-to-degree",
+    "/gallery",
+    "/guides",
+    "/happy-path",
+    "/journal",
+    "/parents",
+    "/privacy",
+    "/refund-policy",
+    "/research-paper",
+    "/services",
+    "/services/career-clarity",
+    "/stories",
+    "/study-abroad",
+    "/study-in-india",
+    "/terms",
+    "/tools"
+  ]
+}
