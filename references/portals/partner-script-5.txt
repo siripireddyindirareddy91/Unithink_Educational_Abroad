@@ -1,0 +1,9 @@
+
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.theme-toggle'); if (!b) return;
+      var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+      try { localStorage.setItem('ut-theme', t); } catch (err) {}
+      var m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t === 'light' ? '#fbf9f6' : '#0a0a0a';
+    });
+  

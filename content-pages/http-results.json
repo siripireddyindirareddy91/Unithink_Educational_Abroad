@@ -1,0 +1,622 @@
+[
+  {
+    "route": "/parents",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/journal",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/counsellors",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/stories",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/gallery",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/abroad-after-12th-or-after-graduation",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/aps-certificate-germany",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/australia-february-or-july-intake",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/australia-genuine-student-requirement",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/australia-student-visa-funds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/average-marks-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/backlogs-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/bba-before-mba",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/bca-or-btech-cse",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/bds-bams-bpt-if-not-mbbs",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/best-engineering-branch",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/canada-college-or-university",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/canada-pgwp-eligible-courses",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/canada-proof-of-funds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/canada-spouse-work-permit",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/careers-after-12th-arts-humanities",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/cat-percentile-for-iims",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/changing-field-for-masters",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/check-college-ugc-aicte-approved",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/chevening-commonwealth-who-can-apply",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/child-changes-mind-after-first-year",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/choose-mba-specialisation",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/coming-back-to-india-after-studies",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/commerce-careers-besides-ca",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/conditional-vs-unconditional-offer",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/confused-about-career",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/convincing-parents-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/cuet-or-private-university-direct-admission",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/cuet-pg-for-central-universities",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/cuet-score-for-du-colleges",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/deferring-your-offer",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/design-career-nid-nift",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/documents-for-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/du-csas-admission-after-cuet",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/education-loan-for-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/engineering-without-jee",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/english-score-below-requirement",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/first-month-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/france-student-visa-funds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/gaming-content-creation-career",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/gap-year-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/germany-blocked-account-steps",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/germany-job-search-after-graduation",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/germany-public-vs-private-university-fees",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/germany-visa-appointment-planning",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/good-salary-courses-without-entrance-exams",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/gre-gmat-do-i-need-it",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/health-insurance-for-students-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/homesickness-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/how-to-choose-a-counsellor",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/how-to-choose-cuet-subjects",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/how-to-find-scholarships",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/how-to-shortlist-universities",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/how-to-write-an-sop",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/ielts-or-pte",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/india-vs-abroad-undergraduate",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/internships-while-studying-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/ireland-stay-back-after-masters",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/ireland-student-visa-funds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/ireland-tech-jobs-after-masters",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/is-masters-abroad-worth-it",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/is-study-abroad-safe-for-my-daughter",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/january-intake-countries",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/josaa-counselling-rounds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/karnataka-neet-state-counselling",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/kcet-counselling-engineering",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/law-after-12th-clat-or-direct",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/letter-of-recommendation-tips",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/low-board-marks-options",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/low-neet-rank-options",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/management-quota-engineering",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/mba-abroad-on-a-budget",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/mba-admission-without-cat",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/mba-vs-pgdm-difference",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/mbbs-abroad-nmc-rules",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/mbbs-fees-private-deemed",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/mcc-neet-counselling",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/monthly-budget-student-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/ms-abroad-or-mba-india",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/naac-or-nirf-which-matters",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/neet-seat-agents-risks",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/netherlands-study-funds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/new-zealand-student-visa-funds",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/online-executive-mba-recognition",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/opening-a-bank-account-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/parents-visiting-on-visitor-visa",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/part-time-work-while-studying",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/pcm-careers-without-engineering",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/private-mba-roi-india",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/private-vs-government-college-degree",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/sending-money-abroad-for-fees",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/sop-for-mba",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/student-accommodation-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/student-visa-interview-preparation",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/student-visa-refused-what-next",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/studienkolleg-after-indian-12th",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/study-abroad-courses-and-pr",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/study-abroad-timeline",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/studying-in-germany-without-german",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/switch-commerce-to-science-later",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/three-year-degree-masters-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/tier-2-private-college-cse",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/uk-cas-explained",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/uk-immigration-health-surcharge",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/uk-one-year-masters-value-in-india",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/uk-student-visa-dependants",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/uk-student-visa-funds-28-days",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/us-fall-or-spring-intake",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/us-opt-and-stem-opt",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/usa-after-12th-with-sat",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/which-country-to-study-abroad",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/will-ai-replace-my-childs-career",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/work-experience-before-masters",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/journal/australia-2026-national-planning-level",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/journal/canada-study-permits-2026-masters-pal-exemption",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/journal/uk-graduate-route-18-months-2027",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/journal/us-student-visa-online-presence-review",
+    "status": 200,
+    "enhanced": true
+  },
+  {
+    "route": "/guides/australia-post-study-work-visa",
+    "status": 200,
+    "enhanced": true
+  }
+]

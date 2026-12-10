@@ -1,0 +1,16 @@
+/* Adapted from the user-supplied Stitch specification; not recovered production tokens. */
+:root{
+ --ui-ink:#1B1A19;--ui-muted:#6B645D;--ui-brand:#A51217;--ui-brand-hover:#7D0009;
+ --ui-accent:#9B4500;--ui-secondary:#1E3A5F;--ui-secondary-soft:#EBF1FF;
+ --ui-brand-soft:#FFEDEA;--ui-brand-on-soft:#7D0009;--ui-surface:#FFFFFF;
+ --ui-canvas:#FBF9F6;--ui-surface-low:#F7F3EE;--ui-surface-high:#F1ECE5;
+ --ui-line:#E2D8CF;--ui-outline:#8A6C69;--ui-error:#BA1A1A;--ui-error-soft:#FFDAD6;
+ --ui-success:#166534;--ui-success-soft:#DCFCE7;--ui-whatsapp:#075E54;--ui-focus:#1E3A5F;
+ --ui-font:Inter,"Segoe UI",Arial,sans-serif;--ui-heading:"Plus Jakarta Sans",Inter,"Segoe UI",sans-serif;
+ --ui-space-1:.25rem;--ui-space-2:.5rem;--ui-space-3:.75rem;--ui-space-4:1rem;
+ --ui-space-6:1.5rem;--ui-space-8:2rem;--ui-space-12:3rem;--ui-space-16:4rem;--ui-space-20:5rem;
+ --ui-radius-sm:.75rem;--ui-radius:1rem;--ui-radius-lg:1.5rem;
+ --ui-shadow:0 4px 20px -2px rgb(27 26 25 / 6%);--ui-shadow-hover:0 10px 28px -4px rgb(27 26 25 / 10%);
+ --ui-container:80rem;--ui-duration:150ms;--ui-display-size:clamp(2rem,4.4vw,3.5rem);
+ --ui-title-size:clamp(1.5rem,3vw,2.25rem)
+}

@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Referral Partner Dashboard — Unithink Education International</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- GLOBAL DESKTOP HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-6">
+      <a href="../homepage-desktop/HomepageDesktop.html" class="flex items-center gap-3 shrink-0">
+        <svg viewBox="-2 -14 46 58" class="w-8 h-10 text-on-surface" aria-hidden="true">
+          <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+          <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#A51217" stroke-width="6.4" stroke-linecap="round"></path>
+          <circle cx="34" cy="8.6" r="5.2" fill="#A51217"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-on-surface leading-none">unithink</span>
+          <span class="font-label text-label-sm text-on-surface-variant tracking-wider uppercase">Education International</span>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+        <a href="../career-clarity-desktop/CareerClarityDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Career clarity</a>
+        <a href="../study-in-india-desktop/StudyInIndiaDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">India</a>
+        <a href="../study-abroad-desktop/StudyAbroadDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Abroad</a>
+        <a href="../plans-prices-desktop/PlansPricesDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Plans &amp; prices</a>
+        <a href="../research-paper-desktop/ResearchPaperDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Research paper</a>
+        <a href="../free-tools-landing/FreeToolsLanding.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Free tools</a>
+      </nav>
+      <div class="flex items-center gap-3 shrink-0 min-w-0">
+        <a href="../login-desktop/LoginDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-secondary bg-secondary-container">Partner Portal</a>
+        <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">Book a free call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- DEMO MODE NOTICE BANNER -->
+  <div class="bg-tertiary-container border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 text-on-tertiary-container">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">info</span>
+        <span class="font-label text-label-md">DEMO MODE PREVIEW — Partner dashboard layout with illustrative sample rows. Referral rules and 90-day attribution remain unchanged.</span>
+      </div>
+      <a href="../login-desktop/LoginDesktop.html" class="font-label text-label-md text-on-tertiary-container underline shrink-0">Switch account</a>
+    </div>
+  </div>
+
+  <main class="flex-1 bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col gap-10">
+
+      <!-- HEADER + STATS + REFERRAL LINK -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="self-start rounded-full bg-secondary-container text-on-secondary-container px-3 py-1 font-label text-label-sm uppercase">Referral Partner · Demo Mode</span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Hello.</h1>
+            <p class="font-body text-body-lg text-on-surface-variant">Every student you send our way gets a calm, honest plan. Here is how they are doing.</p>
+          </div>
+          <div class="grid grid-cols-3 gap-4">
+            <div class="bg-surface-container-low border border-outline-variant rounded-lg p-4 flex flex-col gap-1">
+              <span class="font-headline text-display-md text-on-surface tabular-nums">3</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Students referred (Demo)</span>
+            </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded-lg p-4 flex flex-col gap-1">
+              <span class="font-headline text-display-md text-secondary tabular-nums">2</span>
+              <span class="font-body text-body-sm text-on-surface-variant">In progress (Demo)</span>
+            </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded-lg p-4 flex flex-col gap-1">
+              <span class="font-headline text-display-md text-success tabular-nums">1</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Enrolled (Demo)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- YOUR REFERRAL LINK & QR -->
+        <div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-7 flex flex-col justify-between gap-5">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-md uppercase text-secondary">Your referral link</span>
+            <p class="font-body text-body-sm text-on-surface-variant">Students who open your link are linked to you for <strong>90 days</strong> on that device. Show the QR to a student: it opens a short form to register with Unithink.</p>
+            <div class="flex items-center gap-3 p-3.5 rounded-lg bg-surface-container-low border border-outline-variant">
+              <div class="w-16 h-16 rounded bg-surface-container-lowest border border-outline-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-lg text-on-surface" aria-hidden="true">qr_code_2</span>
+              </div>
+              <div class="flex flex-col min-w-0 flex-1">
+                <span class="font-label text-label-sm text-on-surface-variant">Code: DEMO-PARTNER</span>
+                <span class="font-body text-body-sm text-on-surface truncate">https://unithink.in/?ref=DEMO-PARTNER</span>
+              </div>
+              <button type="button" class="rounded bg-primary text-on-primary px-3.5 py-2 font-label text-label-md shrink-0 hover:bg-on-primary-container">Copy link</button>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" class="rounded border border-outline-variant bg-surface px-3 py-2 font-label text-label-md text-on-surface hover:border-primary">Download PNG</button>
+            <button type="button" class="rounded border border-outline-variant bg-surface px-3 py-2 font-label text-label-md text-on-surface hover:border-primary">Download SVG</button>
+            <button type="button" class="rounded border border-outline-variant bg-surface px-3 py-2 font-label text-label-md text-on-surface hover:border-primary">Share</button>
+            <button type="button" class="rounded border border-outline-variant bg-surface px-3 py-2 font-label text-label-md text-on-surface hover:border-primary">Print QR card</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- YOUR STUDENTS TABLE -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-7 flex flex-col gap-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md uppercase text-secondary">Your students</span>
+            <h2 class="font-headline text-headline-sm text-on-surface">Referred student progress (Demo sample)</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">For the students&#39; privacy you see first names and progress only. Questions about a student? <a href="https://wa.me/918826165189" class="text-whatsapp font-semibold hover:underline">Message us on WhatsApp</a>.</p>
+          </div>
+          <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-3 py-1 font-label text-label-sm">Sample demo records</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant font-label text-label-md uppercase text-on-surface-variant">
+                <th class="py-3 pr-4">Student</th>
+                <th class="py-3 pr-4">Course / Country</th>
+                <th class="py-3 pr-4">Where they are</th>
+                <th class="py-3 pr-4">Next milestone</th>
+                <th class="py-3">Last update</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant text-body-sm">
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-on-surface">Aarav (Demo)</td>
+                <td class="py-3.5 pr-4 text-on-surface-variant">MS Data Science · Germany</td>
+                <td class="py-3.5 pr-4"><span class="rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-1 font-label text-label-sm">Plan &amp; Shortlist</span></td>
+                <td class="py-3.5 pr-4 text-on-surface">SOP review call</td>
+                <td class="py-3.5 text-on-surface-variant tabular-nums">2 days ago</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-on-surface">Diya (Demo)</td>
+                <td class="py-3.5 pr-4 text-on-surface-variant">B.Tech CS · India</td>
+                <td class="py-3.5 pr-4"><span class="rounded-full bg-primary-container text-on-primary-container px-2.5 py-1 font-label text-label-sm">Understand</span></td>
+                <td class="py-3.5 pr-4 text-on-surface">Career Clarity session</td>
+                <td class="py-3.5 text-on-surface-variant tabular-nums">5 days ago</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-on-surface">Kabir (Demo)</td>
+                <td class="py-3.5 pr-4 text-on-surface-variant">MSc Finance · UK</td>
+                <td class="py-3.5 pr-4"><span class="rounded-full bg-success-container text-success px-2.5 py-1 font-label text-label-sm">Enrolled</span></td>
+                <td class="py-3.5 pr-4 text-on-surface">Pre-departure briefing</td>
+                <td class="py-3.5 text-on-surface-variant tabular-nums">1 week ago</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SHARE KIT + REFER A STUDENT FORM -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- SHARE KIT -->
+        <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-7 flex flex-col gap-6">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md uppercase text-primary">Share kit</span>
+            <h2 class="font-headline text-headline-sm text-on-surface">Share something useful, get credit for it</h2>
+            <p class="font-body text-body-sm text-on-surface-variant">Every link below carries your code. If a student opens it and enquires within 90 days, they are linked to you.</p>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="tablist">
+            <button type="button" onclick="showKit(&#39;tools&#39;, this)" class="kit-tab rounded-full bg-secondary text-on-secondary px-4 py-2 font-label text-label-md">Free tools (8)</button>
+            <button type="button" onclick="showKit(&#39;guides&#39;, this)" class="kit-tab rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-md hover:text-on-surface">Guides parents &amp; students love</button>
+            <button type="button" onclick="showKit(&#39;destinations&#39;, this)" class="kit-tab rounded-full bg-surface-container text-on-surface-variant px-4 py-2 font-label text-label-md hover:text-on-surface">Study destinations</button>
+          </div>
+
+          <div id="kit-tools" class="kit-panel flex flex-col gap-3">
+            <div class="p-4 rounded-lg bg-surface border border-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface">Happy Path quiz</span>
+                <span class="font-body text-body-sm text-on-surface-variant">2 minutes: a first direction for career and studies.</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="rounded-full bg-whatsapp text-on-whatsapp px-3.5 py-1.5 font-label text-label-sm">WhatsApp</button>
+                <button type="button" class="rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-1.5 font-label text-label-sm text-on-surface">Copy link</button>
+              </div>
+            </div>
+            <div class="p-4 rounded-lg bg-surface border border-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface">College predictor (India)</span>
+                <span class="font-body text-body-sm text-on-surface-variant">Your JEE, NEET or CLAT rank against past closing ranks.</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="rounded-full bg-whatsapp text-on-whatsapp px-3.5 py-1.5 font-label text-label-sm">WhatsApp</button>
+                <button type="button" class="rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-1.5 font-label text-label-sm text-on-surface">Copy link</button>
+              </div>
+            </div>
+            <div class="p-4 rounded-lg bg-surface border border-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface">Study abroad cost calculator</span>
+                <span class="font-body text-body-sm text-on-surface-variant">The full cost of a degree in rupees, country by country.</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="rounded-full bg-whatsapp text-on-whatsapp px-3.5 py-1.5 font-label text-label-sm">WhatsApp</button>
+                <button type="button" class="rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-1.5 font-label text-label-sm text-on-surface">Copy link</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="kit-guides" class="kit-panel hidden flex flex-col gap-3">
+            <div class="p-4 rounded-lg bg-surface border border-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface">How do I choose a study abroad counsellor I can trust?</span>
+                <span class="font-body text-body-sm text-on-surface-variant">Choose a counsellor who starts with your goals, not their list of universities.</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="rounded-full bg-whatsapp text-on-whatsapp px-3.5 py-1.5 font-label text-label-sm">WhatsApp</button>
+                <button type="button" class="rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-1.5 font-label text-label-sm text-on-surface">Copy link</button>
+              </div>
+            </div>
+            <div class="p-4 rounded-lg bg-surface border border-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface">How do education loans for studying abroad work?</span>
+                <span class="font-body text-body-sm text-on-surface-variant">An education loan pays for tuition and living costs, with a short grace period.</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="rounded-full bg-whatsapp text-on-whatsapp px-3.5 py-1.5 font-label text-label-sm">WhatsApp</button>
+                <button type="button" class="rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-1.5 font-label text-label-sm text-on-surface">Copy link</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="kit-destinations" class="kit-panel hidden flex flex-col gap-3">
+            <div class="p-4 rounded-lg bg-surface border border-outline-variant flex items-center justify-between gap-4">
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface">Study in Germany · UK · Canada · USA · Australia · Ireland</span>
+                <span class="font-body text-body-sm text-on-surface-variant">Costs in rupees, intakes, visa and work rules, from official sources.</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" class="rounded-full bg-whatsapp text-on-whatsapp px-3.5 py-1.5 font-label text-label-sm">WhatsApp</button>
+                <button type="button" class="rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-1.5 font-label text-label-sm text-on-surface">Copy link</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- REFER A STUDENT FORM -->
+        <div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-7 flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md uppercase text-primary">Refer a student</span>
+            <h2 class="font-headline text-headline-sm text-on-surface">Know someone who needs a clear path?</h2>
+          </div>
+          <form class="flex flex-col gap-4" onsubmit="event.preventDefault()">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface">Student&#39;s name</span>
+              <input type="text" placeholder="Full name" class="rounded bg-surface border border-outline-variant px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface">Phone or WhatsApp</span>
+              <input type="tel" placeholder="+91 98XXX XXXXX" class="rounded bg-surface border border-outline-variant px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-on-surface">Email (optional)</span>
+                <input type="email" placeholder="name@email.com" class="rounded bg-surface border border-outline-variant px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-on-surface">City (optional)</span>
+                <input type="text" placeholder="e.g. Bengaluru" class="rounded bg-surface border border-outline-variant px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              </label>
+            </div>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface">Interested in</span>
+              <select class="rounded bg-surface border border-outline-variant px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <option>Study abroad</option>
+                <option>Study in India</option>
+                <option>MBA or career switch</option>
+                <option>Career clarity</option>
+              </select>
+            </label>
+            <label class="flex items-start gap-2.5 text-body-sm text-on-surface-variant">
+              <input type="checkbox" class="mt-0.5 rounded border-outline text-primary focus:ring-primary">
+              <span>The student is under 18. We will ask a parent for consent before advising.</span>
+            </label>
+            <label class="flex items-start gap-2.5 text-body-sm text-on-surface-variant">
+              <input type="checkbox" class="mt-0.5 rounded border-outline text-primary focus:ring-primary">
+              <span>The student (or their parent) has agreed that Unithink may contact them by phone, WhatsApp and email about this referral, as described in the privacy policy.</span>
+            </label>
+            <button type="submit" class="w-full rounded bg-primary text-on-primary py-3 px-5 font-label text-label-lg hover:bg-on-primary-container transition-colors">Send referral</button>
+          </form>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-inverse-surface text-inverse-on-surface py-12 border-t border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-surface-dim">
+      <span>© 2026 Unithink Education International Pvt. Ltd. · Referral Partner Portal (Demo Mode)</span>
+      <div class="flex items-center gap-6">
+        <a href="#terms" class="hover:text-inverse-on-surface">Terms</a>
+        <a href="#privacy" class="hover:text-inverse-on-surface">Privacy</a>
+        <a href="#refunds" class="hover:text-inverse-on-surface">Refunds</a>
+        <a href="#disclaimer" class="hover:text-inverse-on-surface">Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function showKit(id, btn) {
+      document.querySelectorAll('.kit-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('kit-' + id).classList.remove('hidden');
+      document.querySelectorAll('.kit-tab').forEach(t => {
+        t.classList.remove('bg-secondary', 'text-on-secondary');
+        t.classList.add('bg-surface-container', 'text-on-surface-variant');
+      });
+      btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+      btn.classList.add('bg-secondary', 'text-on-secondary');
+    }
+  </script>
+
+
+</body></html>

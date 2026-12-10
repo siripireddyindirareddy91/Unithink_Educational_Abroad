@@ -1,0 +1,5021 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/services/career-clarity",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/research-paper",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/services",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/plan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/tools/career-assessment",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/career-profile",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/tools/college-predictor",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/tools/admit-chance-predictor",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/profile-evaluation",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/tools/study-abroad-cost-calculator",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/tools/education-loan-emi-calculator",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/happy-path",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/dream-to-degree",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/parents",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/journal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/counsellors",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/stories",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/gallery",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/abroad-after-12th-or-after-graduation",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/aps-certificate-germany",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/australia-february-or-july-intake",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/australia-genuine-student-requirement",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/australia-student-visa-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/average-marks-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/backlogs-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/bba-before-mba",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/bca-or-btech-cse",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/bds-bams-bpt-if-not-mbbs",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/best-engineering-branch",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/canada-college-or-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/canada-pgwp-eligible-courses",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/canada-proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/canada-spouse-work-permit",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/careers-after-12th-arts-humanities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/cat-percentile-for-iims",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/changing-field-for-masters",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/check-college-ugc-aicte-approved",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/chevening-commonwealth-who-can-apply",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/child-changes-mind-after-first-year",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/choose-mba-specialisation",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/coming-back-to-india-after-studies",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/commerce-careers-besides-ca",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/conditional-vs-unconditional-offer",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/confused-about-career",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/convincing-parents-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/cuet-or-private-university-direct-admission",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/cuet-pg-for-central-universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/cuet-score-for-du-colleges",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/deferring-your-offer",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/design-career-nid-nift",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/documents-for-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/du-csas-admission-after-cuet",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/education-loan-for-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/engineering-without-jee",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/english-score-below-requirement",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/first-month-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/france-student-visa-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/gaming-content-creation-career",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/gap-year-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/germany-blocked-account-steps",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/germany-job-search-after-graduation",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/germany-public-vs-private-university-fees",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/germany-visa-appointment-planning",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/good-salary-courses-without-entrance-exams",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/gre-gmat-do-i-need-it",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/health-insurance-for-students-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/homesickness-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/how-to-choose-a-counsellor",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/how-to-choose-cuet-subjects",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/how-to-find-scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/how-to-shortlist-universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/how-to-write-an-sop",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/ielts-or-pte",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/india-vs-abroad-undergraduate",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/internships-while-studying-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/ireland-stay-back-after-masters",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/ireland-student-visa-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/ireland-tech-jobs-after-masters",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/is-masters-abroad-worth-it",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/is-study-abroad-safe-for-my-daughter",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/january-intake-countries",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/josaa-counselling-rounds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/karnataka-neet-state-counselling",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/kcet-counselling-engineering",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/law-after-12th-clat-or-direct",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/letter-of-recommendation-tips",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/low-board-marks-options",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/low-neet-rank-options",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/management-quota-engineering",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/mba-abroad-on-a-budget",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/mba-admission-without-cat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/mba-vs-pgdm-difference",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/mbbs-abroad-nmc-rules",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/mbbs-fees-private-deemed",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/mcc-neet-counselling",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/monthly-budget-student-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/ms-abroad-or-mba-india",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/naac-or-nirf-which-matters",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/neet-seat-agents-risks",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/netherlands-study-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/new-zealand-student-visa-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/online-executive-mba-recognition",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/opening-a-bank-account-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/parents-visiting-on-visitor-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/part-time-work-while-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/pcm-careers-without-engineering",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/private-mba-roi-india",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/private-vs-government-college-degree",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/sending-money-abroad-for-fees",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/sop-for-mba",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/student-accommodation-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/student-visa-interview-preparation",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/student-visa-refused-what-next",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/studienkolleg-after-indian-12th",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/study-abroad-courses-and-pr",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/study-abroad-timeline",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/studying-in-germany-without-german",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/switch-commerce-to-science-later",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/three-year-degree-masters-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/tier-2-private-college-cse",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/uk-cas-explained",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/uk-immigration-health-surcharge",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/uk-one-year-masters-value-in-india",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/uk-student-visa-dependants",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/uk-student-visa-funds-28-days",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/us-fall-or-spring-intake",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/us-opt-and-stem-opt",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/usa-after-12th-with-sat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/which-country-to-study-abroad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/will-ai-replace-my-childs-career",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/work-experience-before-masters",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/journal/australia-2026-national-planning-level",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/journal/canada-study-permits-2026-masters-pal-exemption",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/journal/uk-graduate-route-18-months-2027",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/journal/us-student-visa-online-presence-review",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/guides/australia-post-study-work-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/login",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/portal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/portal/documents",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/partner",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/partners",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/cquniversity-australia-sydney",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/curtin-university-perth",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/flinders-university-adelaide",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/monash-university-melbourne",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/rmit-university-melbourne",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/swinburne-university-of-technology-melbourne",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/the-university-of-adelaide",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/the-university-of-new-south-wales-sydney",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/the-university-of-queensland-brisbane",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/torrens-university-adelaide",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-south-australia-adelaide",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-southern-queensland-toowoomba",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-technology-sydney",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-wollongong",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/australia/universities/western-sydney-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/austria/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/acadia-university-wolfville",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/dalhousie-university-halifax",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/lakehead-university-through-georgian-college-barrie",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/lakehead-university-thunder-bay",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/memorial-university-of-newfoundland-grenfell-campus",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/memorial-university-of-newfoundland-st-john-s",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/mount-saint-vincent-university-halifax",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/ontario-tech-university-oshawa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/queen-s-university-kingston",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/thompson-rivers-university-kamloops",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/toronto-metropolitan-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/trent-university-peterborough",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/trinity-western-university-langley",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-guelph",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-lethbridge",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-new-brunswick-fredericton",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-northern-british-columbia-prince-george",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-prince-edward-island-charlottetown",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-regina",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-victoria",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-waterloo",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/wilfrid-laurier-university-waterloo",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/canada/universities/york-university-school-of-continuing-education",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/china",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/china/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/china/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/china/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/china/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/china/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/cyprus/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/czech-republic/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/denmark/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/finland/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/france/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/georgia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/georgia/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/georgia/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/georgia/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/germany/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/hungary/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/atlantic-technological-university-galway-and-letterkenny-campus",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/cct-college-dublin",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/dublin-business-school",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/dublin-city-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/griffith-college-dublin",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/national-college-of-ireland-dublin",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/technological-university-dublin",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/technological-university-of-the-shannon-midlands-midwest",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/the-national-university-of-ireland-galway",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/trinity-college-dublin",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/university-college-cork",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/university-college-dublin",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/ireland/universities/university-of-limerick",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/italy/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/japan/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/kazakhstan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/kazakhstan/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/kazakhstan/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/kazakhstan/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/lithuania/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malaysia/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/malta/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/mauritius/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/netherlands/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/ara-institute-of-canterbury-te-pukenga-christchurch",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/manukau-institute-of-technology-te-pukenga-auckland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/massey-university-palmerston-north",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/unitec-institute-of-technology-te-pukenga-auckland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/university-of-auckland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/university-of-canterbury-christchurch",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/university-of-waikato-hamilton",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/victoria-university-of-wellington",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/poland/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/russia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/russia/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/russia/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/russia/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/russia/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/singapore/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/south-korea",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/south-korea/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/south-korea/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/south-korea/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/south-korea/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/south-korea/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/spain/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/sweden/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/switzerland/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/aberystwyth-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/brunel-university-london",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/cranfield-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/lancaster-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/loughborough-university-loughborough-london",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/oxford-brookes-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/queen-mary-university-of-london",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/royal-holloway-university-of-london",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/swansea-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/the-university-of-exeter",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-aberdeen",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-bath",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-birmingham",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-bristol",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-dundee",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-leeds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-liverpool",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-nottingham",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-sheffield",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-southampton",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-stirling",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-strathclyde-glasgow",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-surrey-guildford",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-york",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/cost-of-studying",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/part-time-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/post-study-work",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/proof-of-funds",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/scholarships",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/student-visa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/adelphi-university-new-york-garden-city-and-manhattan-campus",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/american-university-washington-d-c",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/auburn-university-alabama",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/baylor-university-waco",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/claremont-graduate-university",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/colorado-state-university-fort-collins",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/culinary-institute-of-america-only-ug",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/drexel-university-philadelphia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/duke-university-durham",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/george-mason-university-fairfax-county",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/louisiana-state-university-baton-rouge",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/massachusetts-college-of-pharmacy-and-health-sciences-boston",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/missouri-university-of-science-and-technology-rolla",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/ohio-university-athens",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/oregon-state-university-corvallis",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/queens-college-of-the-city-university-of-new-york",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/saint-louis-university-st-louis",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-at-fredonia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-at-geneseo",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-college-at-old-westbury",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-oswego",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/suffolk-university-boston",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/the-state-university-of-new-york-at-new-paltz",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/the-university-of-alabama-tuscaloosa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-alabama-at-birmingham",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-albany-the-state-university-of-new-york",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-arizona-tucson",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-california-riverside",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-cincinnati-ohio",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-colorado-denver",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-connecticut",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-dayton",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-delaware-newark",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-illinois-at-chicago",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-kansas-lawrence",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-maryland-baltimore-county",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-massachusetts-boston",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-massachusetts-dartmouth",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-massachusetts-lowell",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-new-hampshire-durham",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-oregon-eugene",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-south-carolina-columbia",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-the-pacific-stockton",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-utah-salt-lake-city",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/virginia-tech-language-and-culture-institute-blacksburg",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/usa/universities/washington-state-university-pullman-tri-cities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-abroad/vietnam/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/agartala-tripura",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/agra-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ahmedabad-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ahmednagar-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/aizawl-mizoram",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ajmer-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/aligarh-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/allahabad-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/alwar-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ambala-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/amravati-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/amritsar-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/anand-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/aurangabad-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ayodhya-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/banglore-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/barabanki-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bareilly-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/barpeta-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bathinda-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/belagavi-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bengaluru-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bengaluru-rural-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/berhampur-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bhagalpur-bihar",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bhavnagar-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bhopal-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bhubaneswar-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bikaner-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bilaspur-chhattisgarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/birbhum-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/bodh-gaya-bihar",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/cachar-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/chandigarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/chennai-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/chhatarpur-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/chhindwara-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/chittoor-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/chittorgarh-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/coimbatore-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/cooch-behar-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/cuttack-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/darbhanga-bihar",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/darjeeling-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/dehradun-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/delhi",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/deoghar-jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/dhanbad-jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/dharwad-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/dibrugarh-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/dimapur-nagaland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/durg-chhattisgarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/east-sikkim-sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/faridabad-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/farmagudi-goa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/firozabad-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gandhinagar-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gangtok-sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ganjam-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gautam-budh-nagar-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ghaziabad-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gorakhpur-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/greater-noida-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gulbarga-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/guna-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/guntur-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gurugram-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/guwahati-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/gwalior-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/haldwani-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/hamirpur-himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/hapur-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/haridwar-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/hazaribagh-jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/hisar-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/hoshiarpur-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/howrah-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/hyderabad-telangana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/imphal-east-manipur",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/imphal-manipur",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/imphal-west-manipur",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/indore-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/itanagar-arunachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jabalpur-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jaipur-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jalandhar-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jammu-jammu-and-kashmir",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jamnagar-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jamshedpur-jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jhajjar-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jhansi-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jhunjhunu-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jodhpur-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/jorhat-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/junagadh-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/junagarh-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kaithal-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kalyani-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kanchipuram-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kangra-himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kanpur-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kapurthala-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/karnal-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/khargone-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kokrajhar-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kolhapur-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kolkata-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/koraput-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kota-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kottayam-kerala",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kozhikode-kerala",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/krishna-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kurnool-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/kurukshetra-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/lakhimpur-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/leh-ladakh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/lucknow-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ludhiana-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mandi-gobindgarh-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mandi-himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mandya-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mangalore-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mathura-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/meerut-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mehsana-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mohali-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/moradabad-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mumbai-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/mysore-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nadia-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nadiad-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nagaon-assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nagpur-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nainital-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nalanda-bihar",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/namchi-sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/nashik-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/navi-mumbai-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/naya-raipur-chhattisgarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/new-delhi-delhi",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/palamu-jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/palwal-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/papum-pare-arunachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/parganas-west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/patiala-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/patna-bihar",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/pauri-garhwal-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/perambalur-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/pilani-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/pondicherry-puducherry",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/prayagraj-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/puducherry",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/pune-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/puri-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/raebareli-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/raichur-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/raigad-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/raigarh-chhattisgarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/raipur-chhattisgarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/rajamahendravaram-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/rajkot-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ranchi-jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ri-bhoi-meghalaya",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/rohtak-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/roorkee-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ropar-punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/rourkela-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sagar-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/saharanpur-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/salem-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sambalpur-odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/satara-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/satna-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sehore-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/shillong-meghalaya",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/shimla-himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/shivamogga-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/shivpuri-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sikar-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/solan-himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/solapur-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sonepat-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sonipat-haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/soreng-sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/south-sikkim-sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/sri-city-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/srinagar-jammu-and-kashmir",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/surat-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/thanjavur-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/thiruvananthapuram-kerala",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/thrissur-kerala",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/tiruchirapalli-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/tiruchirappalli-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/tirunelveli-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/tirupati-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/tumkur-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/udaipur-rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/udham-singh-nagar-uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/ujjain-madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/una-himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/vadodara-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/valsad-gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/varanasi-uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/vellore-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/vijayapura-karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/vijayawada-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/villupuram-tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/visakhapatnam-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/vizianagaram-andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/warangal-telangana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/wardha-maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/west-sikkim-sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/cities/west-tripura-tripura",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/andaman-and-nicobar-islands",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/andhra-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/arunachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/assam",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/bihar",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/chandigarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/chhattisgarh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/delhi",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/goa",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/gujarat",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/haryana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/himachal-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/jammu-and-kashmir",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/jharkhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/karnataka",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/kerala",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/ladakh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/madhya-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/maharashtra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/manipur",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/meghalaya",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/mizoram",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/nagaland",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/odisha",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/puducherry",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/punjab",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/rajasthan",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/sikkim",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/tamil-nadu",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/telangana",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/tripura",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/uttar-pradesh",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/uttarakhand",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/states/west-bengal",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/all-india-institute-of-medical-sciences-new-delhi",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-management-ahmedabad",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-science",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-bombay",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-delhi",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-kanpur",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-kharagpur",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/manipal-academy-of-higher-education",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-in-india/universities/national-institute-of-technology-tiruchirappalli",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/tools",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/assessments",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/compare",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/competency-assessment",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/credits",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/disclaimer",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/germany-summer-intake",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/mba-admissions-india",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/mba-in-bengaluru",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/privacy",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/refund-policy",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/services/application-admission-support",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/services/comprehensive-counselling",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/services/country-focused-admission-support",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/services/india-admission-guidance",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/study-work-dubai",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/team/dr-sheelan-misra",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/terms",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/uk-january-intake",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  },
+  {
+    "route": "/shortlist",
+    "status": 200,
+    "responsive": true,
+    "mainFocusable": true,
+    "fixtureAbsent": true
+  }
+]

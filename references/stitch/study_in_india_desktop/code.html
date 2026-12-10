@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study in India — Unithink Education International</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- GLOBAL DESKTOP HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-6">
+      <a href="../homepage-desktop/HomepageDesktop.html" class="flex items-center gap-3 shrink-0">
+        <svg viewBox="-2 -14 46 58" class="w-8 h-10 text-on-surface" aria-hidden="true">
+          <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+          <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#A51217" stroke-width="6.4" stroke-linecap="round"></path>
+          <circle cx="34" cy="8.6" r="5.2" fill="#A51217"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-on-surface leading-none">unithink</span>
+          <span class="font-label text-label-sm text-on-surface-variant tracking-wider uppercase">Education International</span>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+        <a href="../career-clarity-desktop/CareerClarityDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Career clarity</a>
+        <a href="StudyInIndiaDesktop.html" aria-current="page" class="px-3 py-2 rounded font-label text-label-lg text-primary bg-primary-container">India</a>
+        <a href="../study-abroad-desktop/StudyAbroadDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Abroad</a>
+        <a href="../plans-prices-desktop/PlansPricesDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Plans &amp; prices</a>
+        <a href="../research-paper-desktop/ResearchPaperDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Research paper</a>
+        <a href="../free-tools-landing/FreeToolsLanding.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Free tools</a>
+      </nav>
+      <div class="flex items-center gap-3 shrink-0 min-w-0">
+        <button type="button" onclick="document.getElementById(&#39;shortlist-drawer&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-lg text-on-surface hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">bookmark</span>
+          <span>Shortlist</span>
+          <span class="rounded-full bg-secondary-container text-on-secondary-container px-2 py-0.5 text-label-sm tabular-nums">2</span>
+        </button>
+        <a href="../login-desktop/LoginDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface hover:bg-surface-container-low">Log in</a>
+        <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">Book a free call</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. HERO & INTERACTIVE INDIA COLLEGE MAP -->
+    <section class="bg-surface py-14 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-10">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="flex flex-col gap-3 max-w-3xl">
+            <span class="self-start rounded-full bg-primary-container text-on-primary-container px-3.5 py-1.5 font-label text-label-md uppercase">Study in India · Find Your Happy Path</span>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance">Let&#39;s find a great college in India for you.</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">We read your rank or score against past cut-offs, shortlist the colleges that fit you, and stay with you through every counselling round.</p>
+          </div>
+          <div class="flex items-center gap-3 shrink-0">
+            <a href="#predictor" class="rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg hover:bg-on-primary-container">Predict my colleges</a>
+            <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-3 font-label text-label-lg hover:bg-surface-container-low">Book a free call</a>
+          </div>
+        </div>
+
+        <!-- Interactive India Map & State Explorer -->
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" class="rounded-full bg-primary text-on-primary px-4 py-1.5 font-label text-label-md">All</button>
+              <button type="button" class="rounded-full bg-surface border border-outline-variant text-on-surface px-4 py-1.5 font-label text-label-md hover:border-primary">Engineering</button>
+              <button type="button" class="rounded-full bg-surface border border-outline-variant text-on-surface px-4 py-1.5 font-label text-label-md hover:border-primary">Medical</button>
+              <button type="button" class="rounded-full bg-surface border border-outline-variant text-on-surface px-4 py-1.5 font-label text-label-md hover:border-primary">Management</button>
+              <button type="button" class="rounded-full bg-surface border border-outline-variant text-on-surface px-4 py-1.5 font-label text-label-md hover:border-primary">Law</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-label text-label-sm uppercase text-on-surface-variant mr-1">Type:</span>
+              <span class="rounded bg-secondary-container text-on-secondary-container px-2.5 py-1 font-label text-label-sm">IIT · NIT · AIIMS · IIM</span>
+              <span class="rounded bg-surface-container-low px-2.5 py-1 font-label text-label-sm text-on-surface">Central</span>
+              <span class="rounded bg-surface-container-low px-2.5 py-1 font-label text-label-sm text-on-surface">State</span>
+              <span class="rounded bg-surface-container-low px-2.5 py-1 font-label text-label-sm text-on-surface">Deemed</span>
+              <span class="rounded bg-surface-container-low px-2.5 py-1 font-label text-label-sm text-on-surface">Private</span>
+            </div>
+
+            <!-- Interactive Map Visual Canvas -->
+            <div class="bg-surface-container-low border border-outline-variant rounded-lg p-6 min-h-72 flex flex-col justify-between gap-6">
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="font-label text-label-md uppercase text-secondary">Interactive India College Map</span>
+                  <p class="font-headline text-headline-sm text-on-surface tabular-nums">1,458 universities across India</p>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" aria-label="Zoom in" class="w-8 h-8 rounded bg-surface-container-lowest border border-outline-variant flex items-center justify-center">+</button>
+                  <button type="button" aria-label="Zoom out" class="w-8 h-8 rounded bg-surface-container-lowest border border-outline-variant flex items-center justify-center">−</button>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-3 items-center justify-center py-4">
+                <span class="rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md tabular-nums">Uttar Pradesh · 125</span>
+                <span class="rounded-full bg-secondary text-on-secondary px-4 py-2 font-label text-label-md tabular-nums">Gujarat · 110</span>
+                <span class="rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md tabular-nums">Maharashtra · 105</span>
+                <span class="rounded-full bg-secondary text-on-secondary px-4 py-2 font-label text-label-md tabular-nums">Karnataka · 98</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface tabular-nums">Rajasthan · 99</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface tabular-nums">Tamil Nadu · 78</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-4 py-2 font-label text-label-md text-on-surface tabular-nums">West Bengal · 64</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Sources: UGC university lists and Ministry of Education Institutes of National Importance.</p>
+            </div>
+          </div>
+
+          <!-- By State Quick List -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <span class="font-label text-label-md uppercase text-on-surface-variant">By state · tap to zoom in</span>
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Uttar Pradesh</span><span class="font-label text-label-md text-primary tabular-nums">125</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Gujarat</span><span class="font-label text-label-md text-primary tabular-nums">110</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Maharashtra</span><span class="font-label text-label-md text-primary tabular-nums">105</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Rajasthan</span><span class="font-label text-label-md text-primary tabular-nums">99</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Madhya Pradesh</span><span class="font-label text-label-md text-primary tabular-nums">98</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Karnataka</span><span class="font-label text-label-md text-primary tabular-nums">98</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Tamil Nadu</span><span class="font-label text-label-md text-primary tabular-nums">78</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Andhra Pradesh</span><span class="font-label text-label-md text-primary tabular-nums">64</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">West Bengal</span><span class="font-label text-label-md text-primary tabular-nums">64</span></div>
+              <div class="bg-surface border border-outline-variant rounded p-3 flex items-center justify-between"><span class="font-body text-body-sm">Telangana</span><span class="font-label text-label-md text-primary tabular-nums">46</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. STREAM SELECTION, EXAM GUIDES & TARGET COLLEGES -->
+    <section class="bg-surface-container-lowest py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-14">
+        <div class="flex flex-col gap-4">
+          <span class="font-label text-label-md uppercase text-primary">Entrance exams</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Exam guides</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1.5">
+              <h3 class="font-headline text-title-lg text-on-surface">JEE Main &amp; Advanced</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">NTA (Jan &amp; Apr) · IITs by rotation (May–Jun)</p>
+            </article>
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1.5">
+              <h3 class="font-headline text-title-lg text-on-surface">NEET UG</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">National Testing Agency (NTA) · May · MBBS &amp; BDS</p>
+            </article>
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1.5">
+              <h3 class="font-headline text-title-lg text-on-surface">CAT, CLAT &amp; CUET UG</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">IIMs (Nov) · NLUs (Dec) · Central Universities (May–Jun)</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <span class="font-label text-label-md uppercase text-secondary">Colleges our students target</span>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1"><h3 class="font-title text-title-md text-on-surface">IIT Bombay</h3><p class="font-body text-body-sm text-on-surface-variant">Mumbai · JEE Advanced</p></article>
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1"><h3 class="font-title text-title-md text-on-surface">NIT Tiruchirappalli</h3><p class="font-body text-body-sm text-on-surface-variant">Tiruchirappalli · JEE Main</p></article>
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1"><h3 class="font-title text-title-md text-on-surface">AIIMS New Delhi</h3><p class="font-body text-body-sm text-on-surface-variant">New Delhi · NEET UG</p></article>
+            <article class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col gap-1"><h3 class="font-title text-title-md text-on-surface">IIM Ahmedabad</h3><p class="font-body text-body-sm text-on-surface-variant">Ahmedabad · CAT</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COLLEGE PREDICTOR (LIKELY, TARGET, REACH) & PARENT GUIDANCE -->
+    <section id="predictor" class="bg-surface py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md uppercase text-primary">Free tool · College predictor</span>
+            <h2 class="font-headline text-headline-md text-on-surface">Enter your rank and see likely, target and reach colleges.</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <select class="rounded bg-surface border border-outline-variant px-3 py-2.5 text-body-md"><option>JEE Main</option><option>NEET UG</option><option>CAT</option><option>CLAT</option></select>
+            <input type="text" value="Rank: 18,400" class="rounded bg-surface border border-outline-variant px-3 py-2.5 text-body-md tabular-nums">
+            <button type="button" class="rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg">Predict colleges</button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="bg-success-container/60 border border-outline-variant rounded-md p-4 flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-success">Likely</span>
+              <p class="font-title text-title-md text-on-surface">NIT Nagpur · Civil</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Past cutoff: 21,500</p>
+            </div>
+            <div class="bg-secondary-container/60 border border-outline-variant rounded-md p-4 flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-secondary">Target</span>
+              <p class="font-title text-title-md text-on-surface">NIT Calicut · Mech</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Past cutoff: 17,900</p>
+            </div>
+            <div class="bg-tertiary-container/60 border border-outline-variant rounded-md p-4 flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-tertiary">Reach</span>
+              <p class="font-title text-title-md text-on-surface">NIT Surathkal · ECE</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Past cutoff: 11,200</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Parent Guidance & Pricing -->
+        <div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-5">
+          <span class="font-label text-label-md uppercase text-secondary">For parents</span>
+          <h2 class="font-headline text-headline-sm text-on-surface">One accountable person, and a plan you can see.</h2>
+          <ul class="flex flex-col gap-2.5 font-body text-body-md text-on-surface-variant">
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-success text-title-md mt-0.5" aria-hidden="true">check_circle</span>Total cost in rupees before you commit, including living costs</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-success text-title-md mt-0.5" aria-hidden="true">check_circle</span>Regular updates from the same counsellor</li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-success text-title-md mt-0.5" aria-hidden="true">check_circle</span>Safety, accommodation and support planned in advance</li>
+          </ul>
+          <div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+            <div>
+              <p class="font-headline text-headline-sm text-on-surface tabular-nums">₹25,000 + GST</p>
+              <p class="font-body text-body-sm text-on-surface-variant">₹29,500 incl. GST · per admission cycle</p>
+            </div>
+            <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg">Talk as a parent</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-inverse-surface text-inverse-on-surface py-12">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-inverse-on-surface/75">
+      <span>© 2026 Unithink Education International Pvt. Ltd.</span>
+      <div class="flex gap-6"><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#refunds">Refunds</a><a href="#disclaimer">Disclaimer</a></div>
+    </div>
+  </footer>
+
+  <!-- SAVED SHORTLIST DRAWER -->
+  <aside id="shortlist-drawer" aria-label="Saved shortlist" class="hidden fixed top-20 right-6 z-50 w-96 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-xl p-6 flex flex-col gap-4">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary" aria-hidden="true">bookmark</span>
+        <h2 class="font-headline text-title-lg text-on-surface">My shortlist (2)</h2>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;shortlist-drawer&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close shortlist" class="w-8 h-8 rounded hover:bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <ul class="flex flex-col gap-2.5 text-body-sm">
+      <li class="p-3 rounded-lg bg-surface-container-low border border-outline-variant flex items-center justify-between gap-2">
+        <div>
+          <p class="font-title text-title-md text-on-surface">NIT Surathkal · ECE</p>
+          <p class="text-on-surface-variant">Reach · Karnataka</p>
+        </div>
+        <span class="rounded-full bg-tertiary-container text-on-tertiary-container px-2.5 py-0.5 font-label text-label-sm">Reach</span>
+      </li>
+      <li class="p-3 rounded-lg bg-surface-container-low border border-outline-variant flex items-center justify-between gap-2">
+        <div>
+          <p class="font-title text-title-md text-on-surface">NIT Calicut · Mech</p>
+          <p class="text-on-surface-variant">Target · Kerala</p>
+        </div>
+        <span class="rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-0.5 font-label text-label-sm">Target</span>
+      </li>
+    </ul>
+    <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="w-full rounded bg-primary text-on-primary py-2.5 text-center font-label text-label-md hover:bg-on-primary-container">Review shortlist on a free call</a>
+  </aside>
+
+  <a href="https://wa.me/918826165189" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 rounded-full bg-whatsapp text-on-whatsapp px-5 py-3 font-label text-label-lg shadow-lg">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span>Chat with us</span>
+  </a>
+
+
+</body></html>

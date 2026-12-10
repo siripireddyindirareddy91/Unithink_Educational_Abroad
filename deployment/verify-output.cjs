@@ -1,0 +1,19 @@
+/* Verify the committed, locally tested review build before publishing. */
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const root = path.resolve(__dirname, '..');
+const routes = JSON.parse(fs.readFileSync(path.join(root, 'responsive/routes.json')));
+const layouts = JSON.parse(fs.readFileSync(path.join(root, 'stitch-layouts/route-screen-map.json')));
+assert.equal(layouts.length, Object.keys(routes).length);
+for (const {route, layout} of layouts) {
+  const file = path.join(root, 'dist', route.replace(/^\//, ''), 'index.html');
+  const html = fs.readFileSync(file, 'utf8');
+  assert.ok(html.includes(`data-stitch-layout="${layout}"`), `Missing layout: ${route}`);
+  assert.ok(html.includes('href="/stitch-layouts/layouts.css"'), `Missing CSS: ${route}`);
+  assert.ok(!html.includes('TEST FIXTURE — original published sample data'), `Fixture in output: ${route}`);
+}
+assert.deepEqual(fs.readFileSync(path.join(root, 'dist/stitch-layouts/layouts.css')), fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css')));
+assert.ok(!fs.existsSync(path.join(root, 'dist/portal-pages/fixture-preview.py')));
+assert.ok(!fs.existsSync(path.join(root, 'dist/preview.py')));
+console.log(`Verified ${layouts.length} static review routes. Original backend is not included.`);

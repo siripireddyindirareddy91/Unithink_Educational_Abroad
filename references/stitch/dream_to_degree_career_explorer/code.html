@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream to Degree — Unithink Education International</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-20" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant px-8 h-20 flex items-center justify-between">
+    <a href="../homepage-desktop/HomepageDesktop.html" class="font-headline text-title-lg text-on-surface">unithink</a>
+    <a href="../happy-path-quiz/HappyPathQuiz.html" class="font-label text-label-lg text-primary hover:underline">Not sure? Take the Happy Path quiz →</a>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-8 py-12 flex flex-col gap-12 w-full">
+    <div class="flex flex-col gap-3 max-w-3xl">
+      <span class="self-start rounded-full bg-secondary-container text-on-secondary-container px-3.5 py-1.5 font-label text-label-md uppercase">Dream to Degree</span>
+      <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-surface">I want to become… show me the way.</h1>
+      <p class="font-body text-body-lg text-on-surface-variant">Pick a dream. See the subjects, the exams and the degree that lead there, in India and abroad, and what your life could look like over the next 20 years.</p>
+    </div>
+
+    <!-- 8 Career Cards -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="rounded-xl border-2 border-primary bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-primary">Doctor</h2><p class="text-body-sm text-on-surface-variant mt-1">Diagnose, heal and care for people.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Engineer</h2><p class="text-body-sm text-on-surface-variant mt-1">Design and build things that work.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Data scientist</h2><p class="text-body-sm text-on-surface-variant mt-1">Find answers hidden in data.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Designer</h2><p class="text-body-sm text-on-surface-variant mt-1">Shape how things look, feel and work.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Lawyer</h2><p class="text-body-sm text-on-surface-variant mt-1">Argue, advise and protect rights.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Psychologist</h2><p class="text-body-sm text-on-surface-variant mt-1">Understand minds and help people thrive.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Architect</h2><p class="text-body-sm text-on-surface-variant mt-1">Design the spaces where life happens.</p></div>
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-4"><h2 class="font-headline text-title-md text-on-surface">Chartered accountant</h2><p class="text-body-sm text-on-surface-variant mt-1">Keep businesses honest and healthy.</p></div>
+    </div>
+
+    <!-- Selected Career Pathway + 20-Year Timeline -->
+    <section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-outline-variant pb-5">
+        <h2 class="font-headline text-headline-md text-on-surface">The path to becoming a doctor.</h2>
+        <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg">Plan my path to doctor</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+        <div class="bg-surface border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">1. Class 11 &amp; 12</span><p class="text-body-sm mt-1">Science with Biology (PCB)</p></div>
+        <div class="bg-surface border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">2. Entrance</span><p class="text-body-sm mt-1">NEET-UG</p></div>
+        <div class="bg-surface border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">3. Degree in India</span><p class="text-body-sm mt-1">MBBS (5.5 yrs incl. internship)</p></div>
+        <div class="bg-surface border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">4. Or abroad</span><p class="text-body-sm mt-1">Verify NMC recognition for India practice</p></div>
+        <div class="bg-surface border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">5. Time to qualify</span><p class="text-body-sm mt-1">~5.5 yrs + ~3 yrs to specialise</p></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-surface-container-low rounded-md p-5"><span class="font-label text-label-md uppercase text-secondary">Years 1–6</span><p class="text-body-sm text-on-surface mt-2">MBBS and internship: anatomy to hospital wards, long study hours, first real patients.</p></div>
+        <div class="bg-surface-container-low rounded-md p-5"><span class="font-label text-label-md uppercase text-secondary">Years 6–10</span><p class="text-body-sm text-on-surface mt-2">Postgraduate entrance and specialisation (MD or MS) as a resident: demanding shifts, fast learning.</p></div>
+        <div class="bg-surface-container-low rounded-md p-5"><span class="font-label text-label-md uppercase text-secondary">Years 10–20</span><p class="text-body-sm text-on-surface mt-2">Specialist or consultant: your own patients, perhaps your own practice, teaching or hospital leadership.</p></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-outline-variant">
+        <div><span class="font-label text-label-md uppercase text-primary">A typical day</span><p class="text-body-md text-on-surface-variant mt-1">Ward rounds, seeing patients, decisions under pressure, and constant learning as medicine changes.</p></div>
+        <div><span class="font-label text-label-md uppercase text-tertiary">Worth knowing</span><p class="text-body-md text-on-surface-variant mt-1">The longest training of these paths, with irregular hours early on. Calm under pressure helps.</p></div>
+      </div>
+    </section>
+  </main>
+
+
+</body></html>

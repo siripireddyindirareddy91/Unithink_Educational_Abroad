@@ -1,0 +1,10 @@
+.git/
+.vercel/
+node_modules/
+**/__pycache__/
+**/*.pyc
+.env
+.env.*
+*.log
+portal-pages/fixture-preview.py
+preview.py

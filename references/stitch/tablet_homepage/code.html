@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unithink — Tablet Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- TABLET HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+    <div class="px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5">
+        <svg viewBox="-2 -14 46 58" class="w-7 h-9 text-on-surface" aria-hidden="true">
+          <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+          <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#A51217" stroke-width="6.4" stroke-linecap="round"></path>
+          <circle cx="34" cy="8.6" r="5.2" fill="#A51217"></circle>
+        </svg>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">unithink</span>
+      </a>
+      <div class="flex items-center gap-3">
+        <a href="../portal-login-tablet/PortalLoginTablet.html" class="px-3 py-2 font-label text-label-lg text-on-surface">Log in</a>
+        <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="rounded bg-primary text-on-primary px-4 py-2 font-label text-label-lg">Book a free call</a>
+        <button type="button" aria-label="Open menu" class="inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- HERO -->
+    <section class="px-6 py-12 bg-surface border-b border-outline-variant flex flex-col gap-8">
+      <div class="flex flex-col gap-4">
+        <span class="self-start rounded-full bg-primary-container text-on-primary-container px-3 py-1 font-label text-label-md uppercase">Unithink Education International</span>
+        <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance">Find your happy path.</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">We are counsellors first. We listen, plan with you in writing, and stay beside every student, from the first question to the first day.</p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="inline-flex items-center gap-2 rounded bg-primary text-on-primary px-6 py-3 font-label text-label-lg">Book a free call</a>
+          <a href="#happy-path" class="inline-flex items-center gap-2 rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-3 font-label text-label-lg">Take the Happy Path quiz →</a>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-3 flex flex-col gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48" alt="Unithink counselling session" class="w-full h-72 object-cover rounded-lg">
+        <div class="grid grid-cols-4 gap-3">
+          <div class="bg-surface-container-low rounded p-3">
+            <p class="font-headline text-title-lg text-primary tabular-nums">25+</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Years</p>
+          </div>
+          <div class="bg-surface-container-low rounded p-3">
+            <p class="font-headline text-title-lg text-primary tabular-nums">5,500+</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Students</p>
+          </div>
+          <div class="bg-surface-container-low rounded p-3">
+            <p class="font-headline text-title-lg text-secondary tabular-nums">712</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Universities</p>
+          </div>
+          <div class="bg-surface-container-low rounded p-3">
+            <p class="font-headline text-title-lg text-secondary tabular-nums">29</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Countries</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES 2-COL GRID ON TABLET -->
+    <section class="px-6 py-12 bg-surface-container-lowest border-b border-outline-variant flex flex-col gap-6">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Every happy path starts with one clear step.</h2>
+      <div class="grid grid-cols-2 gap-4 items-stretch">
+        <a href="#career-clarity" class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-on-surface-variant">Students &amp; professionals</span>
+            <h3 class="font-headline text-title-lg text-on-surface">Career clarity</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">A short quiz gives you a first direction.</p>
+          </div>
+          <span class="font-label text-label-lg text-primary">Find my direction →</span>
+        </a>
+        <a href="#india" class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-3 h-full">
+          <div class="flex flex-col gap-1.5">
+            <span class="font-label text-label-sm text-on-surface-variant">Students &amp; parents</span>
+            <h3 class="font-headline text-title-lg text-on-surface">Study in India</h3>
+            <p class="font-body text-body-sm text-on-surface-variant">See which colleges past ranks reached.</p>
+          </div>
+          <span class="font-label text-label-lg text-primary">Predict my colleges →</span>
+        </a>
+        <a href="#abroad" class="col-span-2 bg-surface border border-outline-variant rounded-md p-5 flex items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-on-surface-variant">29 countries · 712 universities</span>
+            <h3 class="font-headline text-title-lg text-on-surface">Study abroad with costs in rupees</h3>
+          </div>
+          <span class="font-label text-label-lg text-primary shrink-0">Find my country →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PLANS & PRICES -->
+    <section class="px-6 py-12 bg-surface border-b border-outline-variant flex flex-col gap-6">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Three ways we help.</h2>
+      <div class="grid grid-cols-2 gap-4 items-stretch">
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <div>
+            <span class="font-label text-label-sm uppercase text-secondary">Class 9 to professionals</span>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">Career Clarity Session</h3>
+            <p class="font-body text-body-sm text-on-surface-variant mt-1">Assessment + 1:1 with senior counsellor.</p>
+          </div>
+          <p class="font-headline text-title-lg text-on-surface tabular-nums">₹3,500 + GST</p>
+        </article>
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-4">
+          <div>
+            <span class="font-label text-label-sm uppercase text-secondary">Colleges in India</span>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">Study in India</h3>
+            <p class="font-body text-body-sm text-on-surface-variant mt-1">Smooth admission through one cycle.</p>
+          </div>
+          <p class="font-headline text-title-lg text-on-surface tabular-nums">₹25,000 + GST</p>
+        </article>
+        <article class="col-span-2 bg-surface-container-lowest border-2 border-primary rounded-md p-5 flex items-center justify-between gap-4">
+          <div>
+            <span class="font-label text-label-sm uppercase text-primary">Universities abroad</span>
+            <h3 class="font-headline text-title-lg text-on-surface mt-1">Study abroad (one counsellor throughout)</h3>
+            <p class="font-headline text-title-lg text-on-surface tabular-nums mt-1">From ₹48,500 + GST per intake</p>
+          </div>
+          <a href="#abroad" class="rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg shrink-0">See abroad plans →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONSULTATION FORM -->
+    <section class="px-6 py-12 bg-surface-container-lowest flex flex-col gap-6">
+      <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Start your happy path with a free call.</h2>
+      <form class="grid grid-cols-2 gap-4">
+        <input type="text" placeholder="Your name" class="rounded bg-surface border border-outline-variant px-4 py-3 text-body-md">
+        <input type="tel" placeholder="Phone or WhatsApp" class="rounded bg-surface border border-outline-variant px-4 py-3 text-body-md">
+        <button type="button" class="col-span-2 rounded bg-primary text-on-primary py-3.5 font-label text-label-lg">Request a callback</button>
+      </form>
+    </section>
+  </main>
+
+
+
+</body></html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Paper Mentorship — Unithink Education International</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- GLOBAL DESKTOP HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-6">
+      <a href="../homepage-desktop/HomepageDesktop.html" class="flex items-center gap-3 shrink-0">
+        <svg viewBox="-2 -14 46 58" class="w-8 h-10 text-on-surface" aria-hidden="true">
+          <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+          <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#A51217" stroke-width="6.4" stroke-linecap="round"></path>
+          <circle cx="34" cy="8.6" r="5.2" fill="#A51217"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-on-surface leading-none">unithink</span>
+          <span class="font-label text-label-sm text-on-surface-variant tracking-wider uppercase">Education International</span>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+        <a href="../career-clarity-desktop/CareerClarityDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Career clarity</a>
+        <a href="../study-in-india-desktop/StudyInIndiaDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">India</a>
+        <a href="../study-abroad-desktop/StudyAbroadDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Abroad</a>
+        <a href="../plans-prices-desktop/PlansPricesDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Plans &amp; prices</a>
+        <a href="ResearchPaperDesktop.html" aria-current="page" class="px-3 py-2 rounded font-label text-label-lg text-primary bg-primary-container">Research paper</a>
+        <a href="../free-tools-landing/FreeToolsLanding.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low">Free tools</a>
+      </nav>
+      <div class="flex items-center gap-3 shrink-0 min-w-0">
+        <a href="../login-desktop/LoginDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface hover:bg-surface-container-low">Log in</a>
+        <a href="#book" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-on-primary-container">Book a free fit call</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. HERO & 4 INTEGRITY PILLARS -->
+    <section class="bg-surface py-16 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-10">
+        <div class="flex flex-col gap-4 max-w-3xl">
+          <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-3.5 py-1.5 font-label text-label-md uppercase">Research Paper Mentorship</span>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md text-on-surface text-balance">Your research paper. Your words. Our mentorship.</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">Write your own research paper, one you understand inside out, guided one-to-one by an experienced academic, and get help submitting it to reputable journals and conferences.</p>
+          <div class="pt-1 flex items-center gap-4">
+            <a href="#book" class="rounded bg-primary text-on-primary px-6 py-3.5 font-label text-label-lg hover:bg-on-primary-container">Book a free fit call</a>
+            <a href="#timeline" class="rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-6 py-3.5 font-label text-label-lg">See 6-step timeline</a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-5"><h2 class="font-headline text-title-lg text-primary">You write</h2><p class="font-body text-body-md text-on-surface-variant mt-1">Every word is yours. No AI writing.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-5"><h2 class="font-headline text-title-lg text-primary">We mentor</h2><p class="font-body text-body-md text-on-surface-variant mt-1">One-to-one, every week.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-5"><h2 class="font-headline text-title-lg text-secondary">You defend</h2><p class="font-body text-body-md text-on-surface-variant mt-1">A mock viva before you submit.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-5"><h2 class="font-headline text-title-lg text-secondary">We help submit</h2><p class="font-body text-body-md text-on-surface-variant mt-1">Reputable venues only. No guarantees.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHY IT MATTERS & TOPIC DIRECTIONS -->
+    <section class="bg-surface-container-lowest py-16 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-12">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span class="font-label text-label-md uppercase text-primary">Why it matters</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Why universities value a research paper, especially abroad.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article class="bg-surface border border-outline-variant rounded-md p-6"><h3 class="font-headline text-title-lg text-on-surface">Shows real curiosity</h3><p class="font-body text-body-sm text-on-surface-variant mt-2">Universities look beyond marks for what you do on your own beyond the syllabus.</p></article>
+          <article class="bg-surface border border-outline-variant rounded-md p-6"><h3 class="font-headline text-title-lg text-on-surface">Proves university-level work</h3><p class="font-body text-body-sm text-on-surface-variant mt-2">Reading research, asking a sharp question, and working with evidence.</p></article>
+          <article class="bg-surface border border-outline-variant rounded-md p-6"><h3 class="font-headline text-title-lg text-on-surface">Makes interviews easier</h3><p class="font-body text-body-sm text-on-surface-variant mt-2">Talk about your own work with confidence and earn a strong mentor letter.</p></article>
+        </div>
+
+        <!-- Topic Categories + ORCID/Google Scholar -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <h3 class="font-headline text-headline-sm text-on-surface">Topic directions students explore</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-surface border border-outline-variant rounded-md p-4"><h4 class="font-title text-title-md text-on-surface">Business &amp; management</h4><p class="text-body-sm text-on-surface-variant mt-1">Consumer behaviour, start-ups, sustainability</p></div>
+              <div class="bg-surface border border-outline-variant rounded-md p-4"><h4 class="font-title text-title-md text-on-surface">Data &amp; AI</h4><p class="text-body-sm text-on-surface-variant mt-1">Public datasets, predictive models, AI in work</p></div>
+              <div class="bg-surface border border-outline-variant rounded-md p-4"><h4 class="font-title text-title-md text-on-surface">Economics &amp; policy</h4><p class="text-body-sm text-on-surface-variant mt-1">Household spending, skills, digital payments</p></div>
+              <div class="bg-surface border border-outline-variant rounded-md p-4"><h4 class="font-title text-title-md text-on-surface">Psychology &amp; education</h4><p class="text-body-sm text-on-surface-variant mt-1">Study habits, exam stress, career choices</p></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded-xl p-6 flex flex-col gap-4">
+            <span class="font-label text-label-md uppercase text-secondary">Citations, ORCID &amp; Google Scholar</span>
+            <h3 class="font-headline text-title-lg text-on-surface">Make your work easy to find</h3>
+            <p class="font-body text-body-md text-on-surface-variant">We help you set up a free ORCID iD and a Google Scholar profile, so your papers sit in one place and citations are counted. We match venues for Class 9–12, undergraduates (arXiv, SSRN), and graduates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 6-STEP TIMELINE & INTEGRITY RULES & FIT CALL -->
+    <section id="timeline" class="bg-surface py-16 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-12">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase text-primary">How it works</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Six steps, about 8 to 12 weeks.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-4 items-stretch">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">Step 1</span><h3 class="font-headline text-title-md mt-1">Discover</h3><p class="text-body-sm text-on-surface-variant mt-1">Choose a question worth asking.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">Step 2</span><h3 class="font-headline text-title-md mt-1">Method</h3><p class="text-body-sm text-on-surface-variant mt-1">Read papers &amp; cite properly.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">Step 3</span><h3 class="font-headline text-title-md mt-1">Research</h3><p class="text-body-sm text-on-surface-variant mt-1">Collect &amp; analyse your data.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">Step 4</span><h3 class="font-headline text-title-md mt-1">Write</h3><p class="text-body-sm text-on-surface-variant mt-1">Draft every section yourself.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">Step 5</span><h3 class="font-headline text-title-md mt-1">Defend</h3><p class="text-body-sm text-on-surface-variant mt-1">Complete a mock viva.</p></div>
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4"><span class="font-label text-label-sm text-primary">Step 6</span><h3 class="font-headline text-title-md mt-1">Submit</h3><p class="text-body-sm text-on-surface-variant mt-1">Submit to reputable venues.</p></div>
+        </div>
+
+        <div id="book" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-3">
+            <span class="font-label text-label-md uppercase text-primary">Our integrity rules</span>
+            <h2 class="font-headline text-headline-sm text-on-surface">Honest research is the only kind that helps you.</h2>
+            <p class="font-body text-body-md text-on-surface-variant">You are the author. No AI writing. Drafts live in a shared document with version history. We never use pay-to-publish journals and never guarantee publication.</p>
+          </div>
+          <form class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input type="text" placeholder="Your name" class="rounded bg-surface border border-outline-variant px-4 py-2.5 text-body-md">
+            <input type="tel" placeholder="Phone or WhatsApp" class="rounded bg-surface border border-outline-variant px-4 py-2.5 text-body-md">
+            <button type="button" class="sm:col-span-2 rounded bg-primary text-on-primary py-3 font-label text-label-lg hover:bg-on-primary-container">Book a 20-minute free fit call</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-inverse-surface text-inverse-on-surface py-10">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-inverse-on-surface/75">
+      <span>© 2026 Unithink Education International Pvt. Ltd.</span>
+      <div class="flex gap-6"><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#refunds">Refunds</a><a href="#disclaimer">Disclaimer</a></div>
+    </div>
+  </footer>
+
+
+</body></html>

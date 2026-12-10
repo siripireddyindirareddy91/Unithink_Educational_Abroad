@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unithink — First Viewport &amp; Hero</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- GLOBAL DESKTOP HEADER -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <svg viewBox="-2 -14 46 58" class="w-8 h-10 text-on-surface" aria-hidden="true">
+          <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+          <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#A51217" stroke-width="6.4" stroke-linecap="round"></path>
+          <circle cx="34" cy="8.6" r="5.2" fill="#A51217"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">unithink</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tracking-wider uppercase">Education International</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-1">
+        <a href="#career-clarity" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface">Career clarity</a>
+        <a href="#india" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface">India</a>
+        <a href="#abroad" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface">Abroad</a>
+        <a href="#plans" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface">Plans &amp; prices</a>
+        <a href="#research-paper" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface">Research paper</a>
+        <a href="#free-tools" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface">Free tools</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="../login-desktop/LoginDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface hover:bg-surface-container-low">Log in</a>
+        <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">Book a free call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- FIRST VIEWPORT HERO (FITS CLEANLY IN 1280x800) -->
+  <main class="flex-1 flex items-center bg-surface">
+    <div class="max-w-7xl mx-auto px-8 py-10 grid grid-cols-12 gap-10 items-center">
+      <div class="col-span-6 flex flex-col gap-5">
+        <div class="inline-flex items-center gap-2 self-start rounded-full bg-primary-container text-on-primary-container px-3.5 py-1.5">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wide">Unithink Education International</span>
+        </div>
+
+        <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-variant">
+          I want to become <a href="#india" class="text-primary underline decoration-primary/40 underline-offset-4">an engineer</a>
+        </p>
+
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+          Find your happy path.
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+          We are counsellors first. We listen, plan with you in writing, and stay beside every student, from the first question to the first day.
+        </p>
+
+        <div class="flex items-center gap-4 pt-1">
+          <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="inline-flex items-center gap-2 rounded bg-primary text-on-primary px-6 py-3.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+            <span>Book a free call</span>
+          </a>
+          <a href="#happy-path" class="inline-flex items-center gap-2 rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-6 py-3.5 font-label text-label-lg hover:bg-surface-container-low transition-colors">
+            <span>Take the free Happy Path quiz</span>
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="pt-4 flex items-center gap-4 border-t border-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY" alt="Dr. Sheelan Misra" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Dr. Sheelan Misra</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Founder &amp; CEO · Indo-Global Education &amp; Career Strategist</span>
+          </div>
+          <a href="#team" class="ml-auto font-label text-label-lg text-primary hover:underline">Meet the team →</a>
+        </div>
+      </div>
+
+      <div class="col-span-6">
+        <div class="rounded-xl border border-outline-variant bg-surface-container-lowest p-3 shadow-sm flex flex-col gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48" alt="Unithink senior counsellor guiding a student and parents" class="w-full h-80 object-cover rounded-lg">
+          <div class="grid grid-cols-4 gap-3">
+            <div class="bg-surface-container-low rounded p-3">
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">25+</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Years counselling</p>
+            </div>
+            <div class="bg-surface-container-low rounded p-3">
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">5,500+</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Students trained</p>
+            </div>
+            <div class="bg-surface-container-low rounded p-3">
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-secondary tabular-nums">712</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Universities</p>
+            </div>
+            <div class="bg-surface-container-low rounded p-3">
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-secondary tabular-nums">29</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Countries</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+
+</body></html>

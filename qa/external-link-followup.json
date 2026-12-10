@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://www.ugc.gov.in/",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 200
+  },
+  {
+    "url": "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/es/original/epub/OEBPS/document_1/document_1.html",
+    "status": 405,
+    "headStatus": 405,
+    "method": "GET-range",
+    "getStatus": 206
+  },
+  {
+    "url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.educationinireland.com/en/how-do-i-apply-/get-your-student-visa/for-higher-education/working-while-studying.html",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.ncirl.ie/",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.ncirl.ie/Students/International/Your-Country/India",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.ncirl.ie/Students/International/Fees-and-Funding/Fees",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.ncirl.ie/international-scholarships",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.ncirl.ie/how-to-apply-international",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://ethz.ch/en/studies/international/after-arrival/employment/non-eu.html",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/10872/ma-international-relations-standard/all-content/POLI72000",
+    "status": 404,
+    "headStatus": 404,
+    "method": "GET-range",
+    "getStatus": 404
+  },
+  {
+    "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
+    "status": 500,
+    "headStatus": 500,
+    "method": "GET-range",
+    "getStatus": 500
+  }
+]

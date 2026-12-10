@@ -1,0 +1,26 @@
+[
+  {
+    "check": "Published pricing contains ₹3,500",
+    "passed": true
+  },
+  {
+    "check": "Published pricing contains ₹25,000",
+    "passed": true
+  },
+  {
+    "check": "Published pricing contains ₹48,500",
+    "passed": true
+  },
+  {
+    "check": "Published pricing contains GST",
+    "passed": true
+  },
+  {
+    "check": "Published pricing contains Country-Focused",
+    "passed": true
+  },
+  {
+    "check": "Original payment order and verification paths preserved",
+    "passed": true
+  }
+]

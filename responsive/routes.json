@@ -1,0 +1,3587 @@
+{
+  "/": {
+    "source": "homepage/index.html",
+    "reference": "references/live-homepage.html",
+    "group": "home"
+  },
+  "/services/career-clarity": {
+    "source": "service-pages/career-clarity.html",
+    "reference": "references/services/career-clarity.html",
+    "group": "services"
+  },
+  "/study-in-india": {
+    "source": "service-pages/study-in-india.html",
+    "reference": "references/services/study-in-india.html",
+    "group": "services"
+  },
+  "/study-abroad": {
+    "source": "service-pages/study-abroad.html",
+    "reference": "references/services/study-abroad.html",
+    "group": "services"
+  },
+  "/research-paper": {
+    "source": "service-pages/research-paper.html",
+    "reference": "references/services/research-paper.html",
+    "group": "services"
+  },
+  "/services": {
+    "source": "service-pages/services.html",
+    "reference": "references/services/services.html",
+    "group": "services"
+  },
+  "/study-abroad/plan": {
+    "source": "service-pages/study-abroad-plan.html",
+    "reference": "references/services/study-abroad-plan.html",
+    "group": "services"
+  },
+  "/tools/career-assessment": {
+    "source": "tool-pages/career-assessment.html",
+    "reference": "references/tools/career-assessment.html",
+    "group": "tools"
+  },
+  "/career-profile": {
+    "source": "tool-pages/career-profile.html",
+    "reference": "references/tools/career-profile.html",
+    "group": "tools"
+  },
+  "/tools/college-predictor": {
+    "source": "tool-pages/college-predictor.html",
+    "reference": "references/tools/college-predictor.html",
+    "group": "tools"
+  },
+  "/tools/admit-chance-predictor": {
+    "source": "tool-pages/admit-chance-predictor.html",
+    "reference": "references/tools/admit-chance-predictor.html",
+    "group": "tools"
+  },
+  "/profile-evaluation": {
+    "source": "tool-pages/profile-evaluation.html",
+    "reference": "references/tools/profile-evaluation.html",
+    "group": "tools"
+  },
+  "/tools/study-abroad-cost-calculator": {
+    "source": "tool-pages/study-abroad-cost-calculator.html",
+    "reference": "references/tools/study-abroad-cost-calculator.html",
+    "group": "tools"
+  },
+  "/tools/education-loan-emi-calculator": {
+    "source": "tool-pages/education-loan-emi-calculator.html",
+    "reference": "references/tools/education-loan-emi-calculator.html",
+    "group": "tools"
+  },
+  "/happy-path": {
+    "source": "tool-pages/happy-path.html",
+    "reference": "references/tools/happy-path.html",
+    "group": "tools"
+  },
+  "/dream-to-degree": {
+    "source": "tool-pages/dream-to-degree.html",
+    "reference": "references/tools/dream-to-degree.html",
+    "group": "tools"
+  },
+  "/parents": {
+    "source": "content-pages/parents.html",
+    "reference": "references/content/parents.html",
+    "group": "content"
+  },
+  "/guides": {
+    "source": "content-pages/guides.html",
+    "reference": "references/content/guides.html",
+    "group": "content"
+  },
+  "/journal": {
+    "source": "content-pages/journal.html",
+    "reference": "references/content/journal.html",
+    "group": "content"
+  },
+  "/counsellors": {
+    "source": "content-pages/counsellors.html",
+    "reference": "references/content/counsellors.html",
+    "group": "content"
+  },
+  "/stories": {
+    "source": "content-pages/stories.html",
+    "reference": "references/content/stories.html",
+    "group": "content"
+  },
+  "/gallery": {
+    "source": "content-pages/gallery.html",
+    "reference": "references/content/gallery.html",
+    "group": "content"
+  },
+  "/guides/abroad-after-12th-or-after-graduation": {
+    "source": "content-pages/guides--abroad-after-12th-or-after-graduation.html",
+    "reference": "references/content/guides--abroad-after-12th-or-after-graduation.html",
+    "group": "content"
+  },
+  "/guides/aps-certificate-germany": {
+    "source": "content-pages/guides--aps-certificate-germany.html",
+    "reference": "references/content/guides--aps-certificate-germany.html",
+    "group": "content"
+  },
+  "/guides/australia-february-or-july-intake": {
+    "source": "content-pages/guides--australia-february-or-july-intake.html",
+    "reference": "references/content/guides--australia-february-or-july-intake.html",
+    "group": "content"
+  },
+  "/guides/australia-genuine-student-requirement": {
+    "source": "content-pages/guides--australia-genuine-student-requirement.html",
+    "reference": "references/content/guides--australia-genuine-student-requirement.html",
+    "group": "content"
+  },
+  "/guides/australia-student-visa-funds": {
+    "source": "content-pages/guides--australia-student-visa-funds.html",
+    "reference": "references/content/guides--australia-student-visa-funds.html",
+    "group": "content"
+  },
+  "/guides/average-marks-study-abroad": {
+    "source": "content-pages/guides--average-marks-study-abroad.html",
+    "reference": "references/content/guides--average-marks-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/backlogs-study-abroad": {
+    "source": "content-pages/guides--backlogs-study-abroad.html",
+    "reference": "references/content/guides--backlogs-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/bba-before-mba": {
+    "source": "content-pages/guides--bba-before-mba.html",
+    "reference": "references/content/guides--bba-before-mba.html",
+    "group": "content"
+  },
+  "/guides/bca-or-btech-cse": {
+    "source": "content-pages/guides--bca-or-btech-cse.html",
+    "reference": "references/content/guides--bca-or-btech-cse.html",
+    "group": "content"
+  },
+  "/guides/bds-bams-bpt-if-not-mbbs": {
+    "source": "content-pages/guides--bds-bams-bpt-if-not-mbbs.html",
+    "reference": "references/content/guides--bds-bams-bpt-if-not-mbbs.html",
+    "group": "content"
+  },
+  "/guides/best-engineering-branch": {
+    "source": "content-pages/guides--best-engineering-branch.html",
+    "reference": "references/content/guides--best-engineering-branch.html",
+    "group": "content"
+  },
+  "/guides/canada-college-or-university": {
+    "source": "content-pages/guides--canada-college-or-university.html",
+    "reference": "references/content/guides--canada-college-or-university.html",
+    "group": "content"
+  },
+  "/guides/canada-pgwp-eligible-courses": {
+    "source": "content-pages/guides--canada-pgwp-eligible-courses.html",
+    "reference": "references/content/guides--canada-pgwp-eligible-courses.html",
+    "group": "content"
+  },
+  "/guides/canada-proof-of-funds": {
+    "source": "content-pages/guides--canada-proof-of-funds.html",
+    "reference": "references/content/guides--canada-proof-of-funds.html",
+    "group": "content"
+  },
+  "/guides/canada-spouse-work-permit": {
+    "source": "content-pages/guides--canada-spouse-work-permit.html",
+    "reference": "references/content/guides--canada-spouse-work-permit.html",
+    "group": "content"
+  },
+  "/guides/careers-after-12th-arts-humanities": {
+    "source": "content-pages/guides--careers-after-12th-arts-humanities.html",
+    "reference": "references/content/guides--careers-after-12th-arts-humanities.html",
+    "group": "content"
+  },
+  "/guides/cat-percentile-for-iims": {
+    "source": "content-pages/guides--cat-percentile-for-iims.html",
+    "reference": "references/content/guides--cat-percentile-for-iims.html",
+    "group": "content"
+  },
+  "/guides/changing-field-for-masters": {
+    "source": "content-pages/guides--changing-field-for-masters.html",
+    "reference": "references/content/guides--changing-field-for-masters.html",
+    "group": "content"
+  },
+  "/guides/check-college-ugc-aicte-approved": {
+    "source": "content-pages/guides--check-college-ugc-aicte-approved.html",
+    "reference": "references/content/guides--check-college-ugc-aicte-approved.html",
+    "group": "content"
+  },
+  "/guides/chevening-commonwealth-who-can-apply": {
+    "source": "content-pages/guides--chevening-commonwealth-who-can-apply.html",
+    "reference": "references/content/guides--chevening-commonwealth-who-can-apply.html",
+    "group": "content"
+  },
+  "/guides/child-changes-mind-after-first-year": {
+    "source": "content-pages/guides--child-changes-mind-after-first-year.html",
+    "reference": "references/content/guides--child-changes-mind-after-first-year.html",
+    "group": "content"
+  },
+  "/guides/choose-mba-specialisation": {
+    "source": "content-pages/guides--choose-mba-specialisation.html",
+    "reference": "references/content/guides--choose-mba-specialisation.html",
+    "group": "content"
+  },
+  "/guides/coming-back-to-india-after-studies": {
+    "source": "content-pages/guides--coming-back-to-india-after-studies.html",
+    "reference": "references/content/guides--coming-back-to-india-after-studies.html",
+    "group": "content"
+  },
+  "/guides/commerce-careers-besides-ca": {
+    "source": "content-pages/guides--commerce-careers-besides-ca.html",
+    "reference": "references/content/guides--commerce-careers-besides-ca.html",
+    "group": "content"
+  },
+  "/guides/conditional-vs-unconditional-offer": {
+    "source": "content-pages/guides--conditional-vs-unconditional-offer.html",
+    "reference": "references/content/guides--conditional-vs-unconditional-offer.html",
+    "group": "content"
+  },
+  "/guides/confused-about-career": {
+    "source": "content-pages/guides--confused-about-career.html",
+    "reference": "references/content/guides--confused-about-career.html",
+    "group": "content"
+  },
+  "/guides/convincing-parents-study-abroad": {
+    "source": "content-pages/guides--convincing-parents-study-abroad.html",
+    "reference": "references/content/guides--convincing-parents-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/cuet-or-private-university-direct-admission": {
+    "source": "content-pages/guides--cuet-or-private-university-direct-admission.html",
+    "reference": "references/content/guides--cuet-or-private-university-direct-admission.html",
+    "group": "content"
+  },
+  "/guides/cuet-pg-for-central-universities": {
+    "source": "content-pages/guides--cuet-pg-for-central-universities.html",
+    "reference": "references/content/guides--cuet-pg-for-central-universities.html",
+    "group": "content"
+  },
+  "/guides/cuet-score-for-du-colleges": {
+    "source": "content-pages/guides--cuet-score-for-du-colleges.html",
+    "reference": "references/content/guides--cuet-score-for-du-colleges.html",
+    "group": "content"
+  },
+  "/guides/deferring-your-offer": {
+    "source": "content-pages/guides--deferring-your-offer.html",
+    "reference": "references/content/guides--deferring-your-offer.html",
+    "group": "content"
+  },
+  "/guides/design-career-nid-nift": {
+    "source": "content-pages/guides--design-career-nid-nift.html",
+    "reference": "references/content/guides--design-career-nid-nift.html",
+    "group": "content"
+  },
+  "/guides/documents-for-study-abroad": {
+    "source": "content-pages/guides--documents-for-study-abroad.html",
+    "reference": "references/content/guides--documents-for-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/du-csas-admission-after-cuet": {
+    "source": "content-pages/guides--du-csas-admission-after-cuet.html",
+    "reference": "references/content/guides--du-csas-admission-after-cuet.html",
+    "group": "content"
+  },
+  "/guides/education-loan-for-study-abroad": {
+    "source": "content-pages/guides--education-loan-for-study-abroad.html",
+    "reference": "references/content/guides--education-loan-for-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/engineering-without-jee": {
+    "source": "content-pages/guides--engineering-without-jee.html",
+    "reference": "references/content/guides--engineering-without-jee.html",
+    "group": "content"
+  },
+  "/guides/english-score-below-requirement": {
+    "source": "content-pages/guides--english-score-below-requirement.html",
+    "reference": "references/content/guides--english-score-below-requirement.html",
+    "group": "content"
+  },
+  "/guides/first-month-abroad": {
+    "source": "content-pages/guides--first-month-abroad.html",
+    "reference": "references/content/guides--first-month-abroad.html",
+    "group": "content"
+  },
+  "/guides/france-student-visa-funds": {
+    "source": "content-pages/guides--france-student-visa-funds.html",
+    "reference": "references/content/guides--france-student-visa-funds.html",
+    "group": "content"
+  },
+  "/guides/gaming-content-creation-career": {
+    "source": "content-pages/guides--gaming-content-creation-career.html",
+    "reference": "references/content/guides--gaming-content-creation-career.html",
+    "group": "content"
+  },
+  "/guides/gap-year-study-abroad": {
+    "source": "content-pages/guides--gap-year-study-abroad.html",
+    "reference": "references/content/guides--gap-year-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/germany-blocked-account-steps": {
+    "source": "content-pages/guides--germany-blocked-account-steps.html",
+    "reference": "references/content/guides--germany-blocked-account-steps.html",
+    "group": "content"
+  },
+  "/guides/germany-job-search-after-graduation": {
+    "source": "content-pages/guides--germany-job-search-after-graduation.html",
+    "reference": "references/content/guides--germany-job-search-after-graduation.html",
+    "group": "content"
+  },
+  "/guides/germany-public-vs-private-university-fees": {
+    "source": "content-pages/guides--germany-public-vs-private-university-fees.html",
+    "reference": "references/content/guides--germany-public-vs-private-university-fees.html",
+    "group": "content"
+  },
+  "/guides/germany-visa-appointment-planning": {
+    "source": "content-pages/guides--germany-visa-appointment-planning.html",
+    "reference": "references/content/guides--germany-visa-appointment-planning.html",
+    "group": "content"
+  },
+  "/guides/good-salary-courses-without-entrance-exams": {
+    "source": "content-pages/guides--good-salary-courses-without-entrance-exams.html",
+    "reference": "references/content/guides--good-salary-courses-without-entrance-exams.html",
+    "group": "content"
+  },
+  "/guides/gre-gmat-do-i-need-it": {
+    "source": "content-pages/guides--gre-gmat-do-i-need-it.html",
+    "reference": "references/content/guides--gre-gmat-do-i-need-it.html",
+    "group": "content"
+  },
+  "/guides/health-insurance-for-students-abroad": {
+    "source": "content-pages/guides--health-insurance-for-students-abroad.html",
+    "reference": "references/content/guides--health-insurance-for-students-abroad.html",
+    "group": "content"
+  },
+  "/guides/homesickness-abroad": {
+    "source": "content-pages/guides--homesickness-abroad.html",
+    "reference": "references/content/guides--homesickness-abroad.html",
+    "group": "content"
+  },
+  "/guides/how-to-choose-a-counsellor": {
+    "source": "content-pages/guides--how-to-choose-a-counsellor.html",
+    "reference": "references/content/guides--how-to-choose-a-counsellor.html",
+    "group": "content"
+  },
+  "/guides/how-to-choose-cuet-subjects": {
+    "source": "content-pages/guides--how-to-choose-cuet-subjects.html",
+    "reference": "references/content/guides--how-to-choose-cuet-subjects.html",
+    "group": "content"
+  },
+  "/guides/how-to-find-scholarships": {
+    "source": "content-pages/guides--how-to-find-scholarships.html",
+    "reference": "references/content/guides--how-to-find-scholarships.html",
+    "group": "content"
+  },
+  "/guides/how-to-shortlist-universities": {
+    "source": "content-pages/guides--how-to-shortlist-universities.html",
+    "reference": "references/content/guides--how-to-shortlist-universities.html",
+    "group": "content"
+  },
+  "/guides/how-to-write-an-sop": {
+    "source": "content-pages/guides--how-to-write-an-sop.html",
+    "reference": "references/content/guides--how-to-write-an-sop.html",
+    "group": "content"
+  },
+  "/guides/ielts-or-pte": {
+    "source": "content-pages/guides--ielts-or-pte.html",
+    "reference": "references/content/guides--ielts-or-pte.html",
+    "group": "content"
+  },
+  "/guides/india-vs-abroad-undergraduate": {
+    "source": "content-pages/guides--india-vs-abroad-undergraduate.html",
+    "reference": "references/content/guides--india-vs-abroad-undergraduate.html",
+    "group": "content"
+  },
+  "/guides/internships-while-studying-abroad": {
+    "source": "content-pages/guides--internships-while-studying-abroad.html",
+    "reference": "references/content/guides--internships-while-studying-abroad.html",
+    "group": "content"
+  },
+  "/guides/ireland-stay-back-after-masters": {
+    "source": "content-pages/guides--ireland-stay-back-after-masters.html",
+    "reference": "references/content/guides--ireland-stay-back-after-masters.html",
+    "group": "content"
+  },
+  "/guides/ireland-student-visa-funds": {
+    "source": "content-pages/guides--ireland-student-visa-funds.html",
+    "reference": "references/content/guides--ireland-student-visa-funds.html",
+    "group": "content"
+  },
+  "/guides/ireland-tech-jobs-after-masters": {
+    "source": "content-pages/guides--ireland-tech-jobs-after-masters.html",
+    "reference": "references/content/guides--ireland-tech-jobs-after-masters.html",
+    "group": "content"
+  },
+  "/guides/is-masters-abroad-worth-it": {
+    "source": "content-pages/guides--is-masters-abroad-worth-it.html",
+    "reference": "references/content/guides--is-masters-abroad-worth-it.html",
+    "group": "content"
+  },
+  "/guides/is-study-abroad-safe-for-my-daughter": {
+    "source": "content-pages/guides--is-study-abroad-safe-for-my-daughter.html",
+    "reference": "references/content/guides--is-study-abroad-safe-for-my-daughter.html",
+    "group": "content"
+  },
+  "/guides/january-intake-countries": {
+    "source": "content-pages/guides--january-intake-countries.html",
+    "reference": "references/content/guides--january-intake-countries.html",
+    "group": "content"
+  },
+  "/guides/josaa-counselling-rounds": {
+    "source": "content-pages/guides--josaa-counselling-rounds.html",
+    "reference": "references/content/guides--josaa-counselling-rounds.html",
+    "group": "content"
+  },
+  "/guides/karnataka-neet-state-counselling": {
+    "source": "content-pages/guides--karnataka-neet-state-counselling.html",
+    "reference": "references/content/guides--karnataka-neet-state-counselling.html",
+    "group": "content"
+  },
+  "/guides/kcet-counselling-engineering": {
+    "source": "content-pages/guides--kcet-counselling-engineering.html",
+    "reference": "references/content/guides--kcet-counselling-engineering.html",
+    "group": "content"
+  },
+  "/guides/law-after-12th-clat-or-direct": {
+    "source": "content-pages/guides--law-after-12th-clat-or-direct.html",
+    "reference": "references/content/guides--law-after-12th-clat-or-direct.html",
+    "group": "content"
+  },
+  "/guides/letter-of-recommendation-tips": {
+    "source": "content-pages/guides--letter-of-recommendation-tips.html",
+    "reference": "references/content/guides--letter-of-recommendation-tips.html",
+    "group": "content"
+  },
+  "/guides/low-board-marks-options": {
+    "source": "content-pages/guides--low-board-marks-options.html",
+    "reference": "references/content/guides--low-board-marks-options.html",
+    "group": "content"
+  },
+  "/guides/low-neet-rank-options": {
+    "source": "content-pages/guides--low-neet-rank-options.html",
+    "reference": "references/content/guides--low-neet-rank-options.html",
+    "group": "content"
+  },
+  "/guides/management-quota-engineering": {
+    "source": "content-pages/guides--management-quota-engineering.html",
+    "reference": "references/content/guides--management-quota-engineering.html",
+    "group": "content"
+  },
+  "/guides/mba-abroad-on-a-budget": {
+    "source": "content-pages/guides--mba-abroad-on-a-budget.html",
+    "reference": "references/content/guides--mba-abroad-on-a-budget.html",
+    "group": "content"
+  },
+  "/guides/mba-admission-without-cat": {
+    "source": "content-pages/guides--mba-admission-without-cat.html",
+    "reference": "references/content/guides--mba-admission-without-cat.html",
+    "group": "content"
+  },
+  "/guides/mba-vs-pgdm-difference": {
+    "source": "content-pages/guides--mba-vs-pgdm-difference.html",
+    "reference": "references/content/guides--mba-vs-pgdm-difference.html",
+    "group": "content"
+  },
+  "/guides/mbbs-abroad-nmc-rules": {
+    "source": "content-pages/guides--mbbs-abroad-nmc-rules.html",
+    "reference": "references/content/guides--mbbs-abroad-nmc-rules.html",
+    "group": "content"
+  },
+  "/guides/mbbs-fees-private-deemed": {
+    "source": "content-pages/guides--mbbs-fees-private-deemed.html",
+    "reference": "references/content/guides--mbbs-fees-private-deemed.html",
+    "group": "content"
+  },
+  "/guides/mcc-neet-counselling": {
+    "source": "content-pages/guides--mcc-neet-counselling.html",
+    "reference": "references/content/guides--mcc-neet-counselling.html",
+    "group": "content"
+  },
+  "/guides/monthly-budget-student-abroad": {
+    "source": "content-pages/guides--monthly-budget-student-abroad.html",
+    "reference": "references/content/guides--monthly-budget-student-abroad.html",
+    "group": "content"
+  },
+  "/guides/ms-abroad-or-mba-india": {
+    "source": "content-pages/guides--ms-abroad-or-mba-india.html",
+    "reference": "references/content/guides--ms-abroad-or-mba-india.html",
+    "group": "content"
+  },
+  "/guides/naac-or-nirf-which-matters": {
+    "source": "content-pages/guides--naac-or-nirf-which-matters.html",
+    "reference": "references/content/guides--naac-or-nirf-which-matters.html",
+    "group": "content"
+  },
+  "/guides/neet-seat-agents-risks": {
+    "source": "content-pages/guides--neet-seat-agents-risks.html",
+    "reference": "references/content/guides--neet-seat-agents-risks.html",
+    "group": "content"
+  },
+  "/guides/netherlands-study-funds": {
+    "source": "content-pages/guides--netherlands-study-funds.html",
+    "reference": "references/content/guides--netherlands-study-funds.html",
+    "group": "content"
+  },
+  "/guides/new-zealand-student-visa-funds": {
+    "source": "content-pages/guides--new-zealand-student-visa-funds.html",
+    "reference": "references/content/guides--new-zealand-student-visa-funds.html",
+    "group": "content"
+  },
+  "/guides/online-executive-mba-recognition": {
+    "source": "content-pages/guides--online-executive-mba-recognition.html",
+    "reference": "references/content/guides--online-executive-mba-recognition.html",
+    "group": "content"
+  },
+  "/guides/opening-a-bank-account-abroad": {
+    "source": "content-pages/guides--opening-a-bank-account-abroad.html",
+    "reference": "references/content/guides--opening-a-bank-account-abroad.html",
+    "group": "content"
+  },
+  "/guides/parents-visiting-on-visitor-visa": {
+    "source": "content-pages/guides--parents-visiting-on-visitor-visa.html",
+    "reference": "references/content/guides--parents-visiting-on-visitor-visa.html",
+    "group": "content"
+  },
+  "/guides/part-time-work-while-studying": {
+    "source": "content-pages/guides--part-time-work-while-studying.html",
+    "reference": "references/content/guides--part-time-work-while-studying.html",
+    "group": "content"
+  },
+  "/guides/pcm-careers-without-engineering": {
+    "source": "content-pages/guides--pcm-careers-without-engineering.html",
+    "reference": "references/content/guides--pcm-careers-without-engineering.html",
+    "group": "content"
+  },
+  "/guides/private-mba-roi-india": {
+    "source": "content-pages/guides--private-mba-roi-india.html",
+    "reference": "references/content/guides--private-mba-roi-india.html",
+    "group": "content"
+  },
+  "/guides/private-vs-government-college-degree": {
+    "source": "content-pages/guides--private-vs-government-college-degree.html",
+    "reference": "references/content/guides--private-vs-government-college-degree.html",
+    "group": "content"
+  },
+  "/guides/sending-money-abroad-for-fees": {
+    "source": "content-pages/guides--sending-money-abroad-for-fees.html",
+    "reference": "references/content/guides--sending-money-abroad-for-fees.html",
+    "group": "content"
+  },
+  "/guides/sop-for-mba": {
+    "source": "content-pages/guides--sop-for-mba.html",
+    "reference": "references/content/guides--sop-for-mba.html",
+    "group": "content"
+  },
+  "/guides/student-accommodation-abroad": {
+    "source": "content-pages/guides--student-accommodation-abroad.html",
+    "reference": "references/content/guides--student-accommodation-abroad.html",
+    "group": "content"
+  },
+  "/guides/student-visa-interview-preparation": {
+    "source": "content-pages/guides--student-visa-interview-preparation.html",
+    "reference": "references/content/guides--student-visa-interview-preparation.html",
+    "group": "content"
+  },
+  "/guides/student-visa-refused-what-next": {
+    "source": "content-pages/guides--student-visa-refused-what-next.html",
+    "reference": "references/content/guides--student-visa-refused-what-next.html",
+    "group": "content"
+  },
+  "/guides/studienkolleg-after-indian-12th": {
+    "source": "content-pages/guides--studienkolleg-after-indian-12th.html",
+    "reference": "references/content/guides--studienkolleg-after-indian-12th.html",
+    "group": "content"
+  },
+  "/guides/study-abroad-courses-and-pr": {
+    "source": "content-pages/guides--study-abroad-courses-and-pr.html",
+    "reference": "references/content/guides--study-abroad-courses-and-pr.html",
+    "group": "content"
+  },
+  "/guides/study-abroad-timeline": {
+    "source": "content-pages/guides--study-abroad-timeline.html",
+    "reference": "references/content/guides--study-abroad-timeline.html",
+    "group": "content"
+  },
+  "/guides/studying-in-germany-without-german": {
+    "source": "content-pages/guides--studying-in-germany-without-german.html",
+    "reference": "references/content/guides--studying-in-germany-without-german.html",
+    "group": "content"
+  },
+  "/guides/switch-commerce-to-science-later": {
+    "source": "content-pages/guides--switch-commerce-to-science-later.html",
+    "reference": "references/content/guides--switch-commerce-to-science-later.html",
+    "group": "content"
+  },
+  "/guides/three-year-degree-masters-abroad": {
+    "source": "content-pages/guides--three-year-degree-masters-abroad.html",
+    "reference": "references/content/guides--three-year-degree-masters-abroad.html",
+    "group": "content"
+  },
+  "/guides/tier-2-private-college-cse": {
+    "source": "content-pages/guides--tier-2-private-college-cse.html",
+    "reference": "references/content/guides--tier-2-private-college-cse.html",
+    "group": "content"
+  },
+  "/guides/uk-cas-explained": {
+    "source": "content-pages/guides--uk-cas-explained.html",
+    "reference": "references/content/guides--uk-cas-explained.html",
+    "group": "content"
+  },
+  "/guides/uk-immigration-health-surcharge": {
+    "source": "content-pages/guides--uk-immigration-health-surcharge.html",
+    "reference": "references/content/guides--uk-immigration-health-surcharge.html",
+    "group": "content"
+  },
+  "/guides/uk-one-year-masters-value-in-india": {
+    "source": "content-pages/guides--uk-one-year-masters-value-in-india.html",
+    "reference": "references/content/guides--uk-one-year-masters-value-in-india.html",
+    "group": "content"
+  },
+  "/guides/uk-student-visa-dependants": {
+    "source": "content-pages/guides--uk-student-visa-dependants.html",
+    "reference": "references/content/guides--uk-student-visa-dependants.html",
+    "group": "content"
+  },
+  "/guides/uk-student-visa-funds-28-days": {
+    "source": "content-pages/guides--uk-student-visa-funds-28-days.html",
+    "reference": "references/content/guides--uk-student-visa-funds-28-days.html",
+    "group": "content"
+  },
+  "/guides/us-fall-or-spring-intake": {
+    "source": "content-pages/guides--us-fall-or-spring-intake.html",
+    "reference": "references/content/guides--us-fall-or-spring-intake.html",
+    "group": "content"
+  },
+  "/guides/us-opt-and-stem-opt": {
+    "source": "content-pages/guides--us-opt-and-stem-opt.html",
+    "reference": "references/content/guides--us-opt-and-stem-opt.html",
+    "group": "content"
+  },
+  "/guides/usa-after-12th-with-sat": {
+    "source": "content-pages/guides--usa-after-12th-with-sat.html",
+    "reference": "references/content/guides--usa-after-12th-with-sat.html",
+    "group": "content"
+  },
+  "/guides/which-country-to-study-abroad": {
+    "source": "content-pages/guides--which-country-to-study-abroad.html",
+    "reference": "references/content/guides--which-country-to-study-abroad.html",
+    "group": "content"
+  },
+  "/guides/will-ai-replace-my-childs-career": {
+    "source": "content-pages/guides--will-ai-replace-my-childs-career.html",
+    "reference": "references/content/guides--will-ai-replace-my-childs-career.html",
+    "group": "content"
+  },
+  "/guides/work-experience-before-masters": {
+    "source": "content-pages/guides--work-experience-before-masters.html",
+    "reference": "references/content/guides--work-experience-before-masters.html",
+    "group": "content"
+  },
+  "/journal/australia-2026-national-planning-level": {
+    "source": "content-pages/journal--australia-2026-national-planning-level.html",
+    "reference": "references/content/journal--australia-2026-national-planning-level.html",
+    "group": "content"
+  },
+  "/journal/canada-study-permits-2026-masters-pal-exemption": {
+    "source": "content-pages/journal--canada-study-permits-2026-masters-pal-exemption.html",
+    "reference": "references/content/journal--canada-study-permits-2026-masters-pal-exemption.html",
+    "group": "content"
+  },
+  "/journal/uk-graduate-route-18-months-2027": {
+    "source": "content-pages/journal--uk-graduate-route-18-months-2027.html",
+    "reference": "references/content/journal--uk-graduate-route-18-months-2027.html",
+    "group": "content"
+  },
+  "/journal/us-student-visa-online-presence-review": {
+    "source": "content-pages/journal--us-student-visa-online-presence-review.html",
+    "reference": "references/content/journal--us-student-visa-online-presence-review.html",
+    "group": "content"
+  },
+  "/guides/australia-post-study-work-visa": {
+    "source": "content-pages/guides--australia-post-study-work-visa.html",
+    "reference": "references/content/guides--australia-post-study-work-visa.html",
+    "group": "content"
+  },
+  "/login": {
+    "source": "portal-pages/login.html",
+    "reference": "references/portals/login.html",
+    "group": "portals"
+  },
+  "/portal": {
+    "source": "portal-pages/portal.html",
+    "reference": "references/portals/portal.html",
+    "group": "portals"
+  },
+  "/portal/documents": {
+    "source": "portal-pages/documents.html",
+    "reference": "references/portals/documents.html",
+    "group": "portals"
+  },
+  "/partner": {
+    "source": "portal-pages/partner.html",
+    "reference": "references/portals/partner.html",
+    "group": "portals"
+  },
+  "/partners": {
+    "source": "portal-pages/partners.html",
+    "reference": "references/portals/partners.html",
+    "group": "portals"
+  },
+  "/study-abroad/australia": {
+    "source": "references/responsive/study-abroad--australia.html",
+    "reference": "references/responsive/study-abroad--australia.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/cost-of-studying": {
+    "source": "references/responsive/study-abroad--australia--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--australia--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/part-time-work": {
+    "source": "references/responsive/study-abroad--australia--part-time-work.html",
+    "reference": "references/responsive/study-abroad--australia--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/post-study-work": {
+    "source": "references/responsive/study-abroad--australia--post-study-work.html",
+    "reference": "references/responsive/study-abroad--australia--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/scholarships": {
+    "source": "references/responsive/study-abroad--australia--scholarships.html",
+    "reference": "references/responsive/study-abroad--australia--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/student-visa": {
+    "source": "references/responsive/study-abroad--australia--student-visa.html",
+    "reference": "references/responsive/study-abroad--australia--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities": {
+    "source": "references/responsive/study-abroad--australia--universities.html",
+    "reference": "references/responsive/study-abroad--australia--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/cquniversity-australia-sydney": {
+    "source": "references/responsive/study-abroad--australia--universities--cquniversity-australia-sydney.html",
+    "reference": "references/responsive/study-abroad--australia--universities--cquniversity-australia-sydney.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/curtin-university-perth": {
+    "source": "references/responsive/study-abroad--australia--universities--curtin-university-perth.html",
+    "reference": "references/responsive/study-abroad--australia--universities--curtin-university-perth.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/flinders-university-adelaide": {
+    "source": "references/responsive/study-abroad--australia--universities--flinders-university-adelaide.html",
+    "reference": "references/responsive/study-abroad--australia--universities--flinders-university-adelaide.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/monash-university-melbourne": {
+    "source": "references/responsive/study-abroad--australia--universities--monash-university-melbourne.html",
+    "reference": "references/responsive/study-abroad--australia--universities--monash-university-melbourne.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/rmit-university-melbourne": {
+    "source": "references/responsive/study-abroad--australia--universities--rmit-university-melbourne.html",
+    "reference": "references/responsive/study-abroad--australia--universities--rmit-university-melbourne.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/swinburne-university-of-technology-melbourne": {
+    "source": "references/responsive/study-abroad--australia--universities--swinburne-university-of-technology-melbourne.html",
+    "reference": "references/responsive/study-abroad--australia--universities--swinburne-university-of-technology-melbourne.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/the-university-of-adelaide": {
+    "source": "references/responsive/study-abroad--australia--universities--the-university-of-adelaide.html",
+    "reference": "references/responsive/study-abroad--australia--universities--the-university-of-adelaide.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/the-university-of-new-south-wales-sydney": {
+    "source": "references/responsive/study-abroad--australia--universities--the-university-of-new-south-wales-sydney.html",
+    "reference": "references/responsive/study-abroad--australia--universities--the-university-of-new-south-wales-sydney.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/the-university-of-queensland-brisbane": {
+    "source": "references/responsive/study-abroad--australia--universities--the-university-of-queensland-brisbane.html",
+    "reference": "references/responsive/study-abroad--australia--universities--the-university-of-queensland-brisbane.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/torrens-university-adelaide": {
+    "source": "references/responsive/study-abroad--australia--universities--torrens-university-adelaide.html",
+    "reference": "references/responsive/study-abroad--australia--universities--torrens-university-adelaide.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/university-of-south-australia-adelaide": {
+    "source": "references/responsive/study-abroad--australia--universities--university-of-south-australia-adelaide.html",
+    "reference": "references/responsive/study-abroad--australia--universities--university-of-south-australia-adelaide.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/university-of-southern-queensland-toowoomba": {
+    "source": "references/responsive/study-abroad--australia--universities--university-of-southern-queensland-toowoomba.html",
+    "reference": "references/responsive/study-abroad--australia--universities--university-of-southern-queensland-toowoomba.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/university-of-technology-sydney": {
+    "source": "references/responsive/study-abroad--australia--universities--university-of-technology-sydney.html",
+    "reference": "references/responsive/study-abroad--australia--universities--university-of-technology-sydney.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/university-of-wollongong": {
+    "source": "references/responsive/study-abroad--australia--universities--university-of-wollongong.html",
+    "reference": "references/responsive/study-abroad--australia--universities--university-of-wollongong.html",
+    "group": "additional"
+  },
+  "/study-abroad/australia/universities/western-sydney-university": {
+    "source": "references/responsive/study-abroad--australia--universities--western-sydney-university.html",
+    "reference": "references/responsive/study-abroad--australia--universities--western-sydney-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/austria/universities": {
+    "source": "references/responsive/study-abroad--austria--universities.html",
+    "reference": "references/responsive/study-abroad--austria--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada": {
+    "source": "references/responsive/study-abroad--canada.html",
+    "reference": "references/responsive/study-abroad--canada.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/part-time-work": {
+    "source": "references/responsive/study-abroad--canada--part-time-work.html",
+    "reference": "references/responsive/study-abroad--canada--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/post-study-work": {
+    "source": "references/responsive/study-abroad--canada--post-study-work.html",
+    "reference": "references/responsive/study-abroad--canada--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/scholarships": {
+    "source": "references/responsive/study-abroad--canada--scholarships.html",
+    "reference": "references/responsive/study-abroad--canada--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/student-visa": {
+    "source": "references/responsive/study-abroad--canada--student-visa.html",
+    "reference": "references/responsive/study-abroad--canada--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities": {
+    "source": "references/responsive/study-abroad--canada--universities.html",
+    "reference": "references/responsive/study-abroad--canada--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/acadia-university-wolfville": {
+    "source": "references/responsive/study-abroad--canada--universities--acadia-university-wolfville.html",
+    "reference": "references/responsive/study-abroad--canada--universities--acadia-university-wolfville.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/dalhousie-university-halifax": {
+    "source": "references/responsive/study-abroad--canada--universities--dalhousie-university-halifax.html",
+    "reference": "references/responsive/study-abroad--canada--universities--dalhousie-university-halifax.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/lakehead-university-through-georgian-college-barrie": {
+    "source": "references/responsive/study-abroad--canada--universities--lakehead-university-through-georgian-college-barrie.html",
+    "reference": "references/responsive/study-abroad--canada--universities--lakehead-university-through-georgian-college-barrie.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/lakehead-university-thunder-bay": {
+    "source": "references/responsive/study-abroad--canada--universities--lakehead-university-thunder-bay.html",
+    "reference": "references/responsive/study-abroad--canada--universities--lakehead-university-thunder-bay.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/memorial-university-of-newfoundland-grenfell-campus": {
+    "source": "references/responsive/study-abroad--canada--universities--memorial-university-of-newfoundland-grenfell-campus.html",
+    "reference": "references/responsive/study-abroad--canada--universities--memorial-university-of-newfoundland-grenfell-campus.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/memorial-university-of-newfoundland-st-john-s": {
+    "source": "references/responsive/study-abroad--canada--universities--memorial-university-of-newfoundland-st-john-s.html",
+    "reference": "references/responsive/study-abroad--canada--universities--memorial-university-of-newfoundland-st-john-s.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/mount-saint-vincent-university-halifax": {
+    "source": "references/responsive/study-abroad--canada--universities--mount-saint-vincent-university-halifax.html",
+    "reference": "references/responsive/study-abroad--canada--universities--mount-saint-vincent-university-halifax.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/ontario-tech-university-oshawa": {
+    "source": "references/responsive/study-abroad--canada--universities--ontario-tech-university-oshawa.html",
+    "reference": "references/responsive/study-abroad--canada--universities--ontario-tech-university-oshawa.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/queen-s-university-kingston": {
+    "source": "references/responsive/study-abroad--canada--universities--queen-s-university-kingston.html",
+    "reference": "references/responsive/study-abroad--canada--universities--queen-s-university-kingston.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/thompson-rivers-university-kamloops": {
+    "source": "references/responsive/study-abroad--canada--universities--thompson-rivers-university-kamloops.html",
+    "reference": "references/responsive/study-abroad--canada--universities--thompson-rivers-university-kamloops.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/toronto-metropolitan-university": {
+    "source": "references/responsive/study-abroad--canada--universities--toronto-metropolitan-university.html",
+    "reference": "references/responsive/study-abroad--canada--universities--toronto-metropolitan-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/trent-university-peterborough": {
+    "source": "references/responsive/study-abroad--canada--universities--trent-university-peterborough.html",
+    "reference": "references/responsive/study-abroad--canada--universities--trent-university-peterborough.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/trinity-western-university-langley": {
+    "source": "references/responsive/study-abroad--canada--universities--trinity-western-university-langley.html",
+    "reference": "references/responsive/study-abroad--canada--universities--trinity-western-university-langley.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-guelph": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-guelph.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-guelph.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-lethbridge": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-lethbridge.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-lethbridge.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-new-brunswick-fredericton": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-new-brunswick-fredericton.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-new-brunswick-fredericton.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-northern-british-columbia-prince-george": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-northern-british-columbia-prince-george.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-northern-british-columbia-prince-george.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-prince-edward-island-charlottetown": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-prince-edward-island-charlottetown.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-prince-edward-island-charlottetown.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-regina": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-regina.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-regina.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-victoria": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-victoria.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-victoria.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/university-of-waterloo": {
+    "source": "references/responsive/study-abroad--canada--universities--university-of-waterloo.html",
+    "reference": "references/responsive/study-abroad--canada--universities--university-of-waterloo.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/wilfrid-laurier-university-waterloo": {
+    "source": "references/responsive/study-abroad--canada--universities--wilfrid-laurier-university-waterloo.html",
+    "reference": "references/responsive/study-abroad--canada--universities--wilfrid-laurier-university-waterloo.html",
+    "group": "additional"
+  },
+  "/study-abroad/canada/universities/york-university-school-of-continuing-education": {
+    "source": "references/responsive/study-abroad--canada--universities--york-university-school-of-continuing-education.html",
+    "reference": "references/responsive/study-abroad--canada--universities--york-university-school-of-continuing-education.html",
+    "group": "additional"
+  },
+  "/study-abroad/china": {
+    "source": "references/responsive/study-abroad--china.html",
+    "reference": "references/responsive/study-abroad--china.html",
+    "group": "additional"
+  },
+  "/study-abroad/china/cost-of-studying": {
+    "source": "references/responsive/study-abroad--china--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--china--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/china/proof-of-funds": {
+    "source": "references/responsive/study-abroad--china--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--china--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/china/scholarships": {
+    "source": "references/responsive/study-abroad--china--scholarships.html",
+    "reference": "references/responsive/study-abroad--china--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/china/student-visa": {
+    "source": "references/responsive/study-abroad--china--student-visa.html",
+    "reference": "references/responsive/study-abroad--china--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/china/universities": {
+    "source": "references/responsive/study-abroad--china--universities.html",
+    "reference": "references/responsive/study-abroad--china--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/cyprus/universities": {
+    "source": "references/responsive/study-abroad--cyprus--universities.html",
+    "reference": "references/responsive/study-abroad--cyprus--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/czech-republic/universities": {
+    "source": "references/responsive/study-abroad--czech-republic--universities.html",
+    "reference": "references/responsive/study-abroad--czech-republic--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/denmark/universities": {
+    "source": "references/responsive/study-abroad--denmark--universities.html",
+    "reference": "references/responsive/study-abroad--denmark--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/finland/universities": {
+    "source": "references/responsive/study-abroad--finland--universities.html",
+    "reference": "references/responsive/study-abroad--finland--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/france": {
+    "source": "references/responsive/study-abroad--france.html",
+    "reference": "references/responsive/study-abroad--france.html",
+    "group": "additional"
+  },
+  "/study-abroad/france/cost-of-studying": {
+    "source": "references/responsive/study-abroad--france--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--france--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/france/part-time-work": {
+    "source": "references/responsive/study-abroad--france--part-time-work.html",
+    "reference": "references/responsive/study-abroad--france--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/france/post-study-work": {
+    "source": "references/responsive/study-abroad--france--post-study-work.html",
+    "reference": "references/responsive/study-abroad--france--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/france/scholarships": {
+    "source": "references/responsive/study-abroad--france--scholarships.html",
+    "reference": "references/responsive/study-abroad--france--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/france/student-visa": {
+    "source": "references/responsive/study-abroad--france--student-visa.html",
+    "reference": "references/responsive/study-abroad--france--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/france/universities": {
+    "source": "references/responsive/study-abroad--france--universities.html",
+    "reference": "references/responsive/study-abroad--france--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/georgia": {
+    "source": "references/responsive/study-abroad--georgia.html",
+    "reference": "references/responsive/study-abroad--georgia.html",
+    "group": "additional"
+  },
+  "/study-abroad/georgia/cost-of-studying": {
+    "source": "references/responsive/study-abroad--georgia--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--georgia--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/georgia/proof-of-funds": {
+    "source": "references/responsive/study-abroad--georgia--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--georgia--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/georgia/student-visa": {
+    "source": "references/responsive/study-abroad--georgia--student-visa.html",
+    "reference": "references/responsive/study-abroad--georgia--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany": {
+    "source": "references/responsive/study-abroad--germany.html",
+    "reference": "references/responsive/study-abroad--germany.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/cost-of-studying": {
+    "source": "references/responsive/study-abroad--germany--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--germany--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/part-time-work": {
+    "source": "references/responsive/study-abroad--germany--part-time-work.html",
+    "reference": "references/responsive/study-abroad--germany--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/post-study-work": {
+    "source": "references/responsive/study-abroad--germany--post-study-work.html",
+    "reference": "references/responsive/study-abroad--germany--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/proof-of-funds": {
+    "source": "references/responsive/study-abroad--germany--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--germany--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/scholarships": {
+    "source": "references/responsive/study-abroad--germany--scholarships.html",
+    "reference": "references/responsive/study-abroad--germany--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/student-visa": {
+    "source": "references/responsive/study-abroad--germany--student-visa.html",
+    "reference": "references/responsive/study-abroad--germany--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/germany/universities": {
+    "source": "references/responsive/study-abroad--germany--universities.html",
+    "reference": "references/responsive/study-abroad--germany--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/hungary/universities": {
+    "source": "references/responsive/study-abroad--hungary--universities.html",
+    "reference": "references/responsive/study-abroad--hungary--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland": {
+    "source": "references/responsive/study-abroad--ireland.html",
+    "reference": "references/responsive/study-abroad--ireland.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/cost-of-studying": {
+    "source": "references/responsive/study-abroad--ireland--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--ireland--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/part-time-work": {
+    "source": "references/responsive/study-abroad--ireland--part-time-work.html",
+    "reference": "references/responsive/study-abroad--ireland--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/post-study-work": {
+    "source": "references/responsive/study-abroad--ireland--post-study-work.html",
+    "reference": "references/responsive/study-abroad--ireland--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/scholarships": {
+    "source": "references/responsive/study-abroad--ireland--scholarships.html",
+    "reference": "references/responsive/study-abroad--ireland--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/student-visa": {
+    "source": "references/responsive/study-abroad--ireland--student-visa.html",
+    "reference": "references/responsive/study-abroad--ireland--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities": {
+    "source": "references/responsive/study-abroad--ireland--universities.html",
+    "reference": "references/responsive/study-abroad--ireland--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/atlantic-technological-university-galway-and-letterkenny-campus": {
+    "source": "references/responsive/study-abroad--ireland--universities--atlantic-technological-university-galway-and-letterkenny-campus.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--atlantic-technological-university-galway-and-letterkenny-campus.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/cct-college-dublin": {
+    "source": "references/responsive/study-abroad--ireland--universities--cct-college-dublin.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--cct-college-dublin.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/dublin-business-school": {
+    "source": "references/responsive/study-abroad--ireland--universities--dublin-business-school.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--dublin-business-school.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/dublin-city-university": {
+    "source": "references/responsive/study-abroad--ireland--universities--dublin-city-university.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--dublin-city-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/griffith-college-dublin": {
+    "source": "references/responsive/study-abroad--ireland--universities--griffith-college-dublin.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--griffith-college-dublin.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/national-college-of-ireland-dublin": {
+    "source": "references/responsive/study-abroad--ireland--universities--national-college-of-ireland-dublin.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--national-college-of-ireland-dublin.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/technological-university-dublin": {
+    "source": "references/responsive/study-abroad--ireland--universities--technological-university-dublin.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--technological-university-dublin.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/technological-university-of-the-shannon-midlands-midwest": {
+    "source": "references/responsive/study-abroad--ireland--universities--technological-university-of-the-shannon-midlands-midwest.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--technological-university-of-the-shannon-midlands-midwest.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/the-national-university-of-ireland-galway": {
+    "source": "references/responsive/study-abroad--ireland--universities--the-national-university-of-ireland-galway.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--the-national-university-of-ireland-galway.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/trinity-college-dublin": {
+    "source": "references/responsive/study-abroad--ireland--universities--trinity-college-dublin.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--trinity-college-dublin.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/university-college-cork": {
+    "source": "references/responsive/study-abroad--ireland--universities--university-college-cork.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--university-college-cork.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/university-college-dublin": {
+    "source": "references/responsive/study-abroad--ireland--universities--university-college-dublin.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--university-college-dublin.html",
+    "group": "additional"
+  },
+  "/study-abroad/ireland/universities/university-of-limerick": {
+    "source": "references/responsive/study-abroad--ireland--universities--university-of-limerick.html",
+    "reference": "references/responsive/study-abroad--ireland--universities--university-of-limerick.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy": {
+    "source": "references/responsive/study-abroad--italy.html",
+    "reference": "references/responsive/study-abroad--italy.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/cost-of-studying": {
+    "source": "references/responsive/study-abroad--italy--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--italy--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/part-time-work": {
+    "source": "references/responsive/study-abroad--italy--part-time-work.html",
+    "reference": "references/responsive/study-abroad--italy--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/post-study-work": {
+    "source": "references/responsive/study-abroad--italy--post-study-work.html",
+    "reference": "references/responsive/study-abroad--italy--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/proof-of-funds": {
+    "source": "references/responsive/study-abroad--italy--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--italy--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/scholarships": {
+    "source": "references/responsive/study-abroad--italy--scholarships.html",
+    "reference": "references/responsive/study-abroad--italy--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/student-visa": {
+    "source": "references/responsive/study-abroad--italy--student-visa.html",
+    "reference": "references/responsive/study-abroad--italy--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/italy/universities": {
+    "source": "references/responsive/study-abroad--italy--universities.html",
+    "reference": "references/responsive/study-abroad--italy--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan": {
+    "source": "references/responsive/study-abroad--japan.html",
+    "reference": "references/responsive/study-abroad--japan.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/cost-of-studying": {
+    "source": "references/responsive/study-abroad--japan--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--japan--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/part-time-work": {
+    "source": "references/responsive/study-abroad--japan--part-time-work.html",
+    "reference": "references/responsive/study-abroad--japan--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/post-study-work": {
+    "source": "references/responsive/study-abroad--japan--post-study-work.html",
+    "reference": "references/responsive/study-abroad--japan--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/proof-of-funds": {
+    "source": "references/responsive/study-abroad--japan--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--japan--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/scholarships": {
+    "source": "references/responsive/study-abroad--japan--scholarships.html",
+    "reference": "references/responsive/study-abroad--japan--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/student-visa": {
+    "source": "references/responsive/study-abroad--japan--student-visa.html",
+    "reference": "references/responsive/study-abroad--japan--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/japan/universities": {
+    "source": "references/responsive/study-abroad--japan--universities.html",
+    "reference": "references/responsive/study-abroad--japan--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/kazakhstan": {
+    "source": "references/responsive/study-abroad--kazakhstan.html",
+    "reference": "references/responsive/study-abroad--kazakhstan.html",
+    "group": "additional"
+  },
+  "/study-abroad/kazakhstan/part-time-work": {
+    "source": "references/responsive/study-abroad--kazakhstan--part-time-work.html",
+    "reference": "references/responsive/study-abroad--kazakhstan--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/kazakhstan/proof-of-funds": {
+    "source": "references/responsive/study-abroad--kazakhstan--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--kazakhstan--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/kazakhstan/student-visa": {
+    "source": "references/responsive/study-abroad--kazakhstan--student-visa.html",
+    "reference": "references/responsive/study-abroad--kazakhstan--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/lithuania/universities": {
+    "source": "references/responsive/study-abroad--lithuania--universities.html",
+    "reference": "references/responsive/study-abroad--lithuania--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia": {
+    "source": "references/responsive/study-abroad--malaysia.html",
+    "reference": "references/responsive/study-abroad--malaysia.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia/part-time-work": {
+    "source": "references/responsive/study-abroad--malaysia--part-time-work.html",
+    "reference": "references/responsive/study-abroad--malaysia--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia/post-study-work": {
+    "source": "references/responsive/study-abroad--malaysia--post-study-work.html",
+    "reference": "references/responsive/study-abroad--malaysia--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia/proof-of-funds": {
+    "source": "references/responsive/study-abroad--malaysia--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--malaysia--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia/scholarships": {
+    "source": "references/responsive/study-abroad--malaysia--scholarships.html",
+    "reference": "references/responsive/study-abroad--malaysia--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia/student-visa": {
+    "source": "references/responsive/study-abroad--malaysia--student-visa.html",
+    "reference": "references/responsive/study-abroad--malaysia--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/malaysia/universities": {
+    "source": "references/responsive/study-abroad--malaysia--universities.html",
+    "reference": "references/responsive/study-abroad--malaysia--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/malta/universities": {
+    "source": "references/responsive/study-abroad--malta--universities.html",
+    "reference": "references/responsive/study-abroad--malta--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/mauritius/universities": {
+    "source": "references/responsive/study-abroad--mauritius--universities.html",
+    "reference": "references/responsive/study-abroad--mauritius--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands": {
+    "source": "references/responsive/study-abroad--netherlands.html",
+    "reference": "references/responsive/study-abroad--netherlands.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands/cost-of-studying": {
+    "source": "references/responsive/study-abroad--netherlands--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--netherlands--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands/part-time-work": {
+    "source": "references/responsive/study-abroad--netherlands--part-time-work.html",
+    "reference": "references/responsive/study-abroad--netherlands--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands/post-study-work": {
+    "source": "references/responsive/study-abroad--netherlands--post-study-work.html",
+    "reference": "references/responsive/study-abroad--netherlands--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands/scholarships": {
+    "source": "references/responsive/study-abroad--netherlands--scholarships.html",
+    "reference": "references/responsive/study-abroad--netherlands--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands/student-visa": {
+    "source": "references/responsive/study-abroad--netherlands--student-visa.html",
+    "reference": "references/responsive/study-abroad--netherlands--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/netherlands/universities": {
+    "source": "references/responsive/study-abroad--netherlands--universities.html",
+    "reference": "references/responsive/study-abroad--netherlands--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand": {
+    "source": "references/responsive/study-abroad--new-zealand.html",
+    "reference": "references/responsive/study-abroad--new-zealand.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/cost-of-studying": {
+    "source": "references/responsive/study-abroad--new-zealand--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--new-zealand--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/part-time-work": {
+    "source": "references/responsive/study-abroad--new-zealand--part-time-work.html",
+    "reference": "references/responsive/study-abroad--new-zealand--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/post-study-work": {
+    "source": "references/responsive/study-abroad--new-zealand--post-study-work.html",
+    "reference": "references/responsive/study-abroad--new-zealand--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/scholarships": {
+    "source": "references/responsive/study-abroad--new-zealand--scholarships.html",
+    "reference": "references/responsive/study-abroad--new-zealand--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/student-visa": {
+    "source": "references/responsive/study-abroad--new-zealand--student-visa.html",
+    "reference": "references/responsive/study-abroad--new-zealand--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities": {
+    "source": "references/responsive/study-abroad--new-zealand--universities.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/ara-institute-of-canterbury-te-pukenga-christchurch": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--ara-institute-of-canterbury-te-pukenga-christchurch.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--ara-institute-of-canterbury-te-pukenga-christchurch.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/manukau-institute-of-technology-te-pukenga-auckland": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--manukau-institute-of-technology-te-pukenga-auckland.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--manukau-institute-of-technology-te-pukenga-auckland.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/massey-university-palmerston-north": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--massey-university-palmerston-north.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--massey-university-palmerston-north.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/unitec-institute-of-technology-te-pukenga-auckland": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--unitec-institute-of-technology-te-pukenga-auckland.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--unitec-institute-of-technology-te-pukenga-auckland.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/university-of-auckland": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--university-of-auckland.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--university-of-auckland.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/university-of-canterbury-christchurch": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--university-of-canterbury-christchurch.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--university-of-canterbury-christchurch.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/university-of-waikato-hamilton": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--university-of-waikato-hamilton.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--university-of-waikato-hamilton.html",
+    "group": "additional"
+  },
+  "/study-abroad/new-zealand/universities/victoria-university-of-wellington": {
+    "source": "references/responsive/study-abroad--new-zealand--universities--victoria-university-of-wellington.html",
+    "reference": "references/responsive/study-abroad--new-zealand--universities--victoria-university-of-wellington.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland": {
+    "source": "references/responsive/study-abroad--poland.html",
+    "reference": "references/responsive/study-abroad--poland.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland/part-time-work": {
+    "source": "references/responsive/study-abroad--poland--part-time-work.html",
+    "reference": "references/responsive/study-abroad--poland--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland/post-study-work": {
+    "source": "references/responsive/study-abroad--poland--post-study-work.html",
+    "reference": "references/responsive/study-abroad--poland--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland/proof-of-funds": {
+    "source": "references/responsive/study-abroad--poland--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--poland--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland/scholarships": {
+    "source": "references/responsive/study-abroad--poland--scholarships.html",
+    "reference": "references/responsive/study-abroad--poland--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland/student-visa": {
+    "source": "references/responsive/study-abroad--poland--student-visa.html",
+    "reference": "references/responsive/study-abroad--poland--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/poland/universities": {
+    "source": "references/responsive/study-abroad--poland--universities.html",
+    "reference": "references/responsive/study-abroad--poland--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/russia": {
+    "source": "references/responsive/study-abroad--russia.html",
+    "reference": "references/responsive/study-abroad--russia.html",
+    "group": "additional"
+  },
+  "/study-abroad/russia/cost-of-studying": {
+    "source": "references/responsive/study-abroad--russia--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--russia--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/russia/part-time-work": {
+    "source": "references/responsive/study-abroad--russia--part-time-work.html",
+    "reference": "references/responsive/study-abroad--russia--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/russia/proof-of-funds": {
+    "source": "references/responsive/study-abroad--russia--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--russia--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/russia/student-visa": {
+    "source": "references/responsive/study-abroad--russia--student-visa.html",
+    "reference": "references/responsive/study-abroad--russia--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore": {
+    "source": "references/responsive/study-abroad--singapore.html",
+    "reference": "references/responsive/study-abroad--singapore.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore/cost-of-studying": {
+    "source": "references/responsive/study-abroad--singapore--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--singapore--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore/part-time-work": {
+    "source": "references/responsive/study-abroad--singapore--part-time-work.html",
+    "reference": "references/responsive/study-abroad--singapore--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore/proof-of-funds": {
+    "source": "references/responsive/study-abroad--singapore--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--singapore--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore/scholarships": {
+    "source": "references/responsive/study-abroad--singapore--scholarships.html",
+    "reference": "references/responsive/study-abroad--singapore--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore/student-visa": {
+    "source": "references/responsive/study-abroad--singapore--student-visa.html",
+    "reference": "references/responsive/study-abroad--singapore--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/singapore/universities": {
+    "source": "references/responsive/study-abroad--singapore--universities.html",
+    "reference": "references/responsive/study-abroad--singapore--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/south-korea": {
+    "source": "references/responsive/study-abroad--south-korea.html",
+    "reference": "references/responsive/study-abroad--south-korea.html",
+    "group": "additional"
+  },
+  "/study-abroad/south-korea/part-time-work": {
+    "source": "references/responsive/study-abroad--south-korea--part-time-work.html",
+    "reference": "references/responsive/study-abroad--south-korea--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/south-korea/post-study-work": {
+    "source": "references/responsive/study-abroad--south-korea--post-study-work.html",
+    "reference": "references/responsive/study-abroad--south-korea--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/south-korea/proof-of-funds": {
+    "source": "references/responsive/study-abroad--south-korea--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--south-korea--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/south-korea/scholarships": {
+    "source": "references/responsive/study-abroad--south-korea--scholarships.html",
+    "reference": "references/responsive/study-abroad--south-korea--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/south-korea/student-visa": {
+    "source": "references/responsive/study-abroad--south-korea--student-visa.html",
+    "reference": "references/responsive/study-abroad--south-korea--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain": {
+    "source": "references/responsive/study-abroad--spain.html",
+    "reference": "references/responsive/study-abroad--spain.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/cost-of-studying": {
+    "source": "references/responsive/study-abroad--spain--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--spain--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/part-time-work": {
+    "source": "references/responsive/study-abroad--spain--part-time-work.html",
+    "reference": "references/responsive/study-abroad--spain--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/post-study-work": {
+    "source": "references/responsive/study-abroad--spain--post-study-work.html",
+    "reference": "references/responsive/study-abroad--spain--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/proof-of-funds": {
+    "source": "references/responsive/study-abroad--spain--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--spain--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/scholarships": {
+    "source": "references/responsive/study-abroad--spain--scholarships.html",
+    "reference": "references/responsive/study-abroad--spain--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/student-visa": {
+    "source": "references/responsive/study-abroad--spain--student-visa.html",
+    "reference": "references/responsive/study-abroad--spain--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/spain/universities": {
+    "source": "references/responsive/study-abroad--spain--universities.html",
+    "reference": "references/responsive/study-abroad--spain--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden": {
+    "source": "references/responsive/study-abroad--sweden.html",
+    "reference": "references/responsive/study-abroad--sweden.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/cost-of-studying": {
+    "source": "references/responsive/study-abroad--sweden--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--sweden--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/part-time-work": {
+    "source": "references/responsive/study-abroad--sweden--part-time-work.html",
+    "reference": "references/responsive/study-abroad--sweden--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/post-study-work": {
+    "source": "references/responsive/study-abroad--sweden--post-study-work.html",
+    "reference": "references/responsive/study-abroad--sweden--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/proof-of-funds": {
+    "source": "references/responsive/study-abroad--sweden--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--sweden--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/scholarships": {
+    "source": "references/responsive/study-abroad--sweden--scholarships.html",
+    "reference": "references/responsive/study-abroad--sweden--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/student-visa": {
+    "source": "references/responsive/study-abroad--sweden--student-visa.html",
+    "reference": "references/responsive/study-abroad--sweden--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/sweden/universities": {
+    "source": "references/responsive/study-abroad--sweden--universities.html",
+    "reference": "references/responsive/study-abroad--sweden--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland": {
+    "source": "references/responsive/study-abroad--switzerland.html",
+    "reference": "references/responsive/study-abroad--switzerland.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/cost-of-studying": {
+    "source": "references/responsive/study-abroad--switzerland--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--switzerland--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/part-time-work": {
+    "source": "references/responsive/study-abroad--switzerland--part-time-work.html",
+    "reference": "references/responsive/study-abroad--switzerland--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/post-study-work": {
+    "source": "references/responsive/study-abroad--switzerland--post-study-work.html",
+    "reference": "references/responsive/study-abroad--switzerland--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/proof-of-funds": {
+    "source": "references/responsive/study-abroad--switzerland--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--switzerland--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/scholarships": {
+    "source": "references/responsive/study-abroad--switzerland--scholarships.html",
+    "reference": "references/responsive/study-abroad--switzerland--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/student-visa": {
+    "source": "references/responsive/study-abroad--switzerland--student-visa.html",
+    "reference": "references/responsive/study-abroad--switzerland--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/switzerland/universities": {
+    "source": "references/responsive/study-abroad--switzerland--universities.html",
+    "reference": "references/responsive/study-abroad--switzerland--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk": {
+    "source": "references/responsive/study-abroad--uk.html",
+    "reference": "references/responsive/study-abroad--uk.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/cost-of-studying": {
+    "source": "references/responsive/study-abroad--uk--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--uk--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/part-time-work": {
+    "source": "references/responsive/study-abroad--uk--part-time-work.html",
+    "reference": "references/responsive/study-abroad--uk--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/post-study-work": {
+    "source": "references/responsive/study-abroad--uk--post-study-work.html",
+    "reference": "references/responsive/study-abroad--uk--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/scholarships": {
+    "source": "references/responsive/study-abroad--uk--scholarships.html",
+    "reference": "references/responsive/study-abroad--uk--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/student-visa": {
+    "source": "references/responsive/study-abroad--uk--student-visa.html",
+    "reference": "references/responsive/study-abroad--uk--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities": {
+    "source": "references/responsive/study-abroad--uk--universities.html",
+    "reference": "references/responsive/study-abroad--uk--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/aberystwyth-university": {
+    "source": "references/responsive/study-abroad--uk--universities--aberystwyth-university.html",
+    "reference": "references/responsive/study-abroad--uk--universities--aberystwyth-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/brunel-university-london": {
+    "source": "references/responsive/study-abroad--uk--universities--brunel-university-london.html",
+    "reference": "references/responsive/study-abroad--uk--universities--brunel-university-london.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/cranfield-university": {
+    "source": "references/responsive/study-abroad--uk--universities--cranfield-university.html",
+    "reference": "references/responsive/study-abroad--uk--universities--cranfield-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/lancaster-university": {
+    "source": "references/responsive/study-abroad--uk--universities--lancaster-university.html",
+    "reference": "references/responsive/study-abroad--uk--universities--lancaster-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/loughborough-university-loughborough-london": {
+    "source": "references/responsive/study-abroad--uk--universities--loughborough-university-loughborough-london.html",
+    "reference": "references/responsive/study-abroad--uk--universities--loughborough-university-loughborough-london.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/oxford-brookes-university": {
+    "source": "references/responsive/study-abroad--uk--universities--oxford-brookes-university.html",
+    "reference": "references/responsive/study-abroad--uk--universities--oxford-brookes-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/queen-mary-university-of-london": {
+    "source": "references/responsive/study-abroad--uk--universities--queen-mary-university-of-london.html",
+    "reference": "references/responsive/study-abroad--uk--universities--queen-mary-university-of-london.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/royal-holloway-university-of-london": {
+    "source": "references/responsive/study-abroad--uk--universities--royal-holloway-university-of-london.html",
+    "reference": "references/responsive/study-abroad--uk--universities--royal-holloway-university-of-london.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/swansea-university": {
+    "source": "references/responsive/study-abroad--uk--universities--swansea-university.html",
+    "reference": "references/responsive/study-abroad--uk--universities--swansea-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/the-university-of-exeter": {
+    "source": "references/responsive/study-abroad--uk--universities--the-university-of-exeter.html",
+    "reference": "references/responsive/study-abroad--uk--universities--the-university-of-exeter.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-aberdeen": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-aberdeen.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-aberdeen.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-bath": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-bath.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-bath.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-birmingham": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-birmingham.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-birmingham.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-bristol": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-bristol.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-bristol.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-dundee": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-dundee.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-dundee.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-leeds": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-leeds.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-leeds.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-liverpool": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-liverpool.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-liverpool.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-nottingham": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-nottingham.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-nottingham.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-sheffield": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-sheffield.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-sheffield.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-southampton": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-southampton.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-southampton.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-stirling": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-stirling.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-stirling.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-strathclyde-glasgow": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-strathclyde-glasgow.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-strathclyde-glasgow.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-surrey-guildford": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-surrey-guildford.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-surrey-guildford.html",
+    "group": "additional"
+  },
+  "/study-abroad/uk/universities/university-of-york": {
+    "source": "references/responsive/study-abroad--uk--universities--university-of-york.html",
+    "reference": "references/responsive/study-abroad--uk--universities--university-of-york.html",
+    "group": "additional"
+  },
+  "/study-abroad/united-arab-emirates": {
+    "source": "references/responsive/study-abroad--united-arab-emirates.html",
+    "reference": "references/responsive/study-abroad--united-arab-emirates.html",
+    "group": "additional"
+  },
+  "/study-abroad/united-arab-emirates/post-study-work": {
+    "source": "references/responsive/study-abroad--united-arab-emirates--post-study-work.html",
+    "reference": "references/responsive/study-abroad--united-arab-emirates--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/united-arab-emirates/scholarships": {
+    "source": "references/responsive/study-abroad--united-arab-emirates--scholarships.html",
+    "reference": "references/responsive/study-abroad--united-arab-emirates--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/united-arab-emirates/student-visa": {
+    "source": "references/responsive/study-abroad--united-arab-emirates--student-visa.html",
+    "reference": "references/responsive/study-abroad--united-arab-emirates--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/united-arab-emirates/universities": {
+    "source": "references/responsive/study-abroad--united-arab-emirates--universities.html",
+    "reference": "references/responsive/study-abroad--united-arab-emirates--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa": {
+    "source": "references/responsive/study-abroad--usa.html",
+    "reference": "references/responsive/study-abroad--usa.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/cost-of-studying": {
+    "source": "references/responsive/study-abroad--usa--cost-of-studying.html",
+    "reference": "references/responsive/study-abroad--usa--cost-of-studying.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/part-time-work": {
+    "source": "references/responsive/study-abroad--usa--part-time-work.html",
+    "reference": "references/responsive/study-abroad--usa--part-time-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/post-study-work": {
+    "source": "references/responsive/study-abroad--usa--post-study-work.html",
+    "reference": "references/responsive/study-abroad--usa--post-study-work.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/proof-of-funds": {
+    "source": "references/responsive/study-abroad--usa--proof-of-funds.html",
+    "reference": "references/responsive/study-abroad--usa--proof-of-funds.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/scholarships": {
+    "source": "references/responsive/study-abroad--usa--scholarships.html",
+    "reference": "references/responsive/study-abroad--usa--scholarships.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/student-visa": {
+    "source": "references/responsive/study-abroad--usa--student-visa.html",
+    "reference": "references/responsive/study-abroad--usa--student-visa.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities": {
+    "source": "references/responsive/study-abroad--usa--universities.html",
+    "reference": "references/responsive/study-abroad--usa--universities.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/adelphi-university-new-york-garden-city-and-manhattan-campus": {
+    "source": "references/responsive/study-abroad--usa--universities--adelphi-university-new-york-garden-city-and-manhattan-campus.html",
+    "reference": "references/responsive/study-abroad--usa--universities--adelphi-university-new-york-garden-city-and-manhattan-campus.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/american-university-washington-d-c": {
+    "source": "references/responsive/study-abroad--usa--universities--american-university-washington-d-c.html",
+    "reference": "references/responsive/study-abroad--usa--universities--american-university-washington-d-c.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/auburn-university-alabama": {
+    "source": "references/responsive/study-abroad--usa--universities--auburn-university-alabama.html",
+    "reference": "references/responsive/study-abroad--usa--universities--auburn-university-alabama.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/baylor-university-waco": {
+    "source": "references/responsive/study-abroad--usa--universities--baylor-university-waco.html",
+    "reference": "references/responsive/study-abroad--usa--universities--baylor-university-waco.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/claremont-graduate-university": {
+    "source": "references/responsive/study-abroad--usa--universities--claremont-graduate-university.html",
+    "reference": "references/responsive/study-abroad--usa--universities--claremont-graduate-university.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/colorado-state-university-fort-collins": {
+    "source": "references/responsive/study-abroad--usa--universities--colorado-state-university-fort-collins.html",
+    "reference": "references/responsive/study-abroad--usa--universities--colorado-state-university-fort-collins.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/culinary-institute-of-america-only-ug": {
+    "source": "references/responsive/study-abroad--usa--universities--culinary-institute-of-america-only-ug.html",
+    "reference": "references/responsive/study-abroad--usa--universities--culinary-institute-of-america-only-ug.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/drexel-university-philadelphia": {
+    "source": "references/responsive/study-abroad--usa--universities--drexel-university-philadelphia.html",
+    "reference": "references/responsive/study-abroad--usa--universities--drexel-university-philadelphia.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/duke-university-durham": {
+    "source": "references/responsive/study-abroad--usa--universities--duke-university-durham.html",
+    "reference": "references/responsive/study-abroad--usa--universities--duke-university-durham.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/george-mason-university-fairfax-county": {
+    "source": "references/responsive/study-abroad--usa--universities--george-mason-university-fairfax-county.html",
+    "reference": "references/responsive/study-abroad--usa--universities--george-mason-university-fairfax-county.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/louisiana-state-university-baton-rouge": {
+    "source": "references/responsive/study-abroad--usa--universities--louisiana-state-university-baton-rouge.html",
+    "reference": "references/responsive/study-abroad--usa--universities--louisiana-state-university-baton-rouge.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/massachusetts-college-of-pharmacy-and-health-sciences-boston": {
+    "source": "references/responsive/study-abroad--usa--universities--massachusetts-college-of-pharmacy-and-health-sciences-boston.html",
+    "reference": "references/responsive/study-abroad--usa--universities--massachusetts-college-of-pharmacy-and-health-sciences-boston.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/missouri-university-of-science-and-technology-rolla": {
+    "source": "references/responsive/study-abroad--usa--universities--missouri-university-of-science-and-technology-rolla.html",
+    "reference": "references/responsive/study-abroad--usa--universities--missouri-university-of-science-and-technology-rolla.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/ohio-university-athens": {
+    "source": "references/responsive/study-abroad--usa--universities--ohio-university-athens.html",
+    "reference": "references/responsive/study-abroad--usa--universities--ohio-university-athens.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/oregon-state-university-corvallis": {
+    "source": "references/responsive/study-abroad--usa--universities--oregon-state-university-corvallis.html",
+    "reference": "references/responsive/study-abroad--usa--universities--oregon-state-university-corvallis.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/queens-college-of-the-city-university-of-new-york": {
+    "source": "references/responsive/study-abroad--usa--universities--queens-college-of-the-city-university-of-new-york.html",
+    "reference": "references/responsive/study-abroad--usa--universities--queens-college-of-the-city-university-of-new-york.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/saint-louis-university-st-louis": {
+    "source": "references/responsive/study-abroad--usa--universities--saint-louis-university-st-louis.html",
+    "reference": "references/responsive/study-abroad--usa--universities--saint-louis-university-st-louis.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/state-university-of-new-york-at-fredonia": {
+    "source": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-at-fredonia.html",
+    "reference": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-at-fredonia.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/state-university-of-new-york-at-geneseo": {
+    "source": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-at-geneseo.html",
+    "reference": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-at-geneseo.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/state-university-of-new-york-college-at-old-westbury": {
+    "source": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-college-at-old-westbury.html",
+    "reference": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-college-at-old-westbury.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/state-university-of-new-york-oswego": {
+    "source": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-oswego.html",
+    "reference": "references/responsive/study-abroad--usa--universities--state-university-of-new-york-oswego.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/suffolk-university-boston": {
+    "source": "references/responsive/study-abroad--usa--universities--suffolk-university-boston.html",
+    "reference": "references/responsive/study-abroad--usa--universities--suffolk-university-boston.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/the-state-university-of-new-york-at-new-paltz": {
+    "source": "references/responsive/study-abroad--usa--universities--the-state-university-of-new-york-at-new-paltz.html",
+    "reference": "references/responsive/study-abroad--usa--universities--the-state-university-of-new-york-at-new-paltz.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/the-university-of-alabama-tuscaloosa": {
+    "source": "references/responsive/study-abroad--usa--universities--the-university-of-alabama-tuscaloosa.html",
+    "reference": "references/responsive/study-abroad--usa--universities--the-university-of-alabama-tuscaloosa.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-alabama-at-birmingham": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-alabama-at-birmingham.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-alabama-at-birmingham.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-albany-the-state-university-of-new-york": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-albany-the-state-university-of-new-york.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-albany-the-state-university-of-new-york.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-arizona-tucson": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-arizona-tucson.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-arizona-tucson.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-california-riverside": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-california-riverside.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-california-riverside.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-cincinnati-ohio": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-cincinnati-ohio.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-cincinnati-ohio.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-colorado-denver": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-colorado-denver.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-colorado-denver.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-connecticut": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-connecticut.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-connecticut.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-dayton": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-dayton.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-dayton.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-delaware-newark": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-delaware-newark.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-delaware-newark.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-illinois-at-chicago": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-illinois-at-chicago.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-illinois-at-chicago.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-kansas-lawrence": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-kansas-lawrence.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-kansas-lawrence.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-maryland-baltimore-county": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-maryland-baltimore-county.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-maryland-baltimore-county.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-massachusetts-boston": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-massachusetts-boston.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-massachusetts-boston.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-massachusetts-dartmouth": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-massachusetts-dartmouth.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-massachusetts-dartmouth.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-massachusetts-lowell": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-massachusetts-lowell.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-massachusetts-lowell.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-new-hampshire-durham": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-new-hampshire-durham.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-new-hampshire-durham.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-oregon-eugene": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-oregon-eugene.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-oregon-eugene.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-south-carolina-columbia": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-south-carolina-columbia.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-south-carolina-columbia.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-the-pacific-stockton": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-the-pacific-stockton.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-the-pacific-stockton.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/university-of-utah-salt-lake-city": {
+    "source": "references/responsive/study-abroad--usa--universities--university-of-utah-salt-lake-city.html",
+    "reference": "references/responsive/study-abroad--usa--universities--university-of-utah-salt-lake-city.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/virginia-tech-language-and-culture-institute-blacksburg": {
+    "source": "references/responsive/study-abroad--usa--universities--virginia-tech-language-and-culture-institute-blacksburg.html",
+    "reference": "references/responsive/study-abroad--usa--universities--virginia-tech-language-and-culture-institute-blacksburg.html",
+    "group": "additional"
+  },
+  "/study-abroad/usa/universities/washington-state-university-pullman-tri-cities": {
+    "source": "references/responsive/study-abroad--usa--universities--washington-state-university-pullman-tri-cities.html",
+    "reference": "references/responsive/study-abroad--usa--universities--washington-state-university-pullman-tri-cities.html",
+    "group": "additional"
+  },
+  "/study-abroad/vietnam/universities": {
+    "source": "references/responsive/study-abroad--vietnam--universities.html",
+    "reference": "references/responsive/study-abroad--vietnam--universities.html",
+    "group": "additional"
+  },
+  "/universities": {
+    "source": "references/responsive/universities.html",
+    "reference": "references/responsive/universities.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/agartala-tripura": {
+    "source": "references/responsive/study-in-india--cities--agartala-tripura.html",
+    "reference": "references/responsive/study-in-india--cities--agartala-tripura.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/agra-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--agra-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--agra-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ahmedabad-gujarat": {
+    "source": "references/responsive/study-in-india--cities--ahmedabad-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--ahmedabad-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ahmednagar-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--ahmednagar-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--ahmednagar-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/aizawl-mizoram": {
+    "source": "references/responsive/study-in-india--cities--aizawl-mizoram.html",
+    "reference": "references/responsive/study-in-india--cities--aizawl-mizoram.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ajmer-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--ajmer-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--ajmer-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/aligarh-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--aligarh-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--aligarh-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/allahabad-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--allahabad-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--allahabad-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/alwar-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--alwar-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--alwar-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ambala-haryana": {
+    "source": "references/responsive/study-in-india--cities--ambala-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--ambala-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/amravati-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--amravati-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--amravati-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/amritsar-punjab": {
+    "source": "references/responsive/study-in-india--cities--amritsar-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--amritsar-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/anand-gujarat": {
+    "source": "references/responsive/study-in-india--cities--anand-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--anand-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/aurangabad-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--aurangabad-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--aurangabad-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ayodhya-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--ayodhya-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--ayodhya-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/banglore-karnataka": {
+    "source": "references/responsive/study-in-india--cities--banglore-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--banglore-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/barabanki-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--barabanki-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--barabanki-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bareilly-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--bareilly-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--bareilly-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/barpeta-assam": {
+    "source": "references/responsive/study-in-india--cities--barpeta-assam.html",
+    "reference": "references/responsive/study-in-india--cities--barpeta-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bathinda-punjab": {
+    "source": "references/responsive/study-in-india--cities--bathinda-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--bathinda-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/belagavi-karnataka": {
+    "source": "references/responsive/study-in-india--cities--belagavi-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--belagavi-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bengaluru-karnataka": {
+    "source": "references/responsive/study-in-india--cities--bengaluru-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--bengaluru-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bengaluru-rural-karnataka": {
+    "source": "references/responsive/study-in-india--cities--bengaluru-rural-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--bengaluru-rural-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/berhampur-odisha": {
+    "source": "references/responsive/study-in-india--cities--berhampur-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--berhampur-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bhagalpur-bihar": {
+    "source": "references/responsive/study-in-india--cities--bhagalpur-bihar.html",
+    "reference": "references/responsive/study-in-india--cities--bhagalpur-bihar.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bhavnagar-gujarat": {
+    "source": "references/responsive/study-in-india--cities--bhavnagar-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--bhavnagar-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bhopal-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--bhopal-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--bhopal-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bhubaneswar-odisha": {
+    "source": "references/responsive/study-in-india--cities--bhubaneswar-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--bhubaneswar-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bikaner-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--bikaner-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--bikaner-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bilaspur-chhattisgarh": {
+    "source": "references/responsive/study-in-india--cities--bilaspur-chhattisgarh.html",
+    "reference": "references/responsive/study-in-india--cities--bilaspur-chhattisgarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/birbhum-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--birbhum-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--birbhum-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/bodh-gaya-bihar": {
+    "source": "references/responsive/study-in-india--cities--bodh-gaya-bihar.html",
+    "reference": "references/responsive/study-in-india--cities--bodh-gaya-bihar.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/cachar-assam": {
+    "source": "references/responsive/study-in-india--cities--cachar-assam.html",
+    "reference": "references/responsive/study-in-india--cities--cachar-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/chandigarh": {
+    "source": "references/responsive/study-in-india--cities--chandigarh.html",
+    "reference": "references/responsive/study-in-india--cities--chandigarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/chennai-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--chennai-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--chennai-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/chhatarpur-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--chhatarpur-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--chhatarpur-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/chhindwara-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--chhindwara-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--chhindwara-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/chittoor-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--chittoor-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--chittoor-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/chittorgarh-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--chittorgarh-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--chittorgarh-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/coimbatore-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--coimbatore-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--coimbatore-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/cooch-behar-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--cooch-behar-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--cooch-behar-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/cuttack-odisha": {
+    "source": "references/responsive/study-in-india--cities--cuttack-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--cuttack-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/darbhanga-bihar": {
+    "source": "references/responsive/study-in-india--cities--darbhanga-bihar.html",
+    "reference": "references/responsive/study-in-india--cities--darbhanga-bihar.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/darjeeling-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--darjeeling-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--darjeeling-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/dehradun-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--dehradun-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--dehradun-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/delhi": {
+    "source": "references/responsive/study-in-india--cities--delhi.html",
+    "reference": "references/responsive/study-in-india--cities--delhi.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/deoghar-jharkhand": {
+    "source": "references/responsive/study-in-india--cities--deoghar-jharkhand.html",
+    "reference": "references/responsive/study-in-india--cities--deoghar-jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/dhanbad-jharkhand": {
+    "source": "references/responsive/study-in-india--cities--dhanbad-jharkhand.html",
+    "reference": "references/responsive/study-in-india--cities--dhanbad-jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/dharwad-karnataka": {
+    "source": "references/responsive/study-in-india--cities--dharwad-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--dharwad-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/dibrugarh-assam": {
+    "source": "references/responsive/study-in-india--cities--dibrugarh-assam.html",
+    "reference": "references/responsive/study-in-india--cities--dibrugarh-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/dimapur-nagaland": {
+    "source": "references/responsive/study-in-india--cities--dimapur-nagaland.html",
+    "reference": "references/responsive/study-in-india--cities--dimapur-nagaland.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/durg-chhattisgarh": {
+    "source": "references/responsive/study-in-india--cities--durg-chhattisgarh.html",
+    "reference": "references/responsive/study-in-india--cities--durg-chhattisgarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/east-sikkim-sikkim": {
+    "source": "references/responsive/study-in-india--cities--east-sikkim-sikkim.html",
+    "reference": "references/responsive/study-in-india--cities--east-sikkim-sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/faridabad-haryana": {
+    "source": "references/responsive/study-in-india--cities--faridabad-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--faridabad-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/farmagudi-goa": {
+    "source": "references/responsive/study-in-india--cities--farmagudi-goa.html",
+    "reference": "references/responsive/study-in-india--cities--farmagudi-goa.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/firozabad-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--firozabad-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--firozabad-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gandhinagar-gujarat": {
+    "source": "references/responsive/study-in-india--cities--gandhinagar-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--gandhinagar-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gangtok-sikkim": {
+    "source": "references/responsive/study-in-india--cities--gangtok-sikkim.html",
+    "reference": "references/responsive/study-in-india--cities--gangtok-sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ganjam-odisha": {
+    "source": "references/responsive/study-in-india--cities--ganjam-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--ganjam-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gautam-budh-nagar-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--gautam-budh-nagar-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--gautam-budh-nagar-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ghaziabad-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--ghaziabad-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--ghaziabad-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gorakhpur-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--gorakhpur-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--gorakhpur-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/greater-noida-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--greater-noida-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--greater-noida-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gulbarga-karnataka": {
+    "source": "references/responsive/study-in-india--cities--gulbarga-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--gulbarga-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/guna-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--guna-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--guna-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/guntur-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--guntur-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--guntur-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gurugram-haryana": {
+    "source": "references/responsive/study-in-india--cities--gurugram-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--gurugram-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/guwahati-assam": {
+    "source": "references/responsive/study-in-india--cities--guwahati-assam.html",
+    "reference": "references/responsive/study-in-india--cities--guwahati-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/gwalior-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--gwalior-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--gwalior-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/haldwani-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--haldwani-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--haldwani-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/hamirpur-himachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--hamirpur-himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--hamirpur-himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/hapur-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--hapur-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--hapur-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/haridwar-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--haridwar-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--haridwar-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/hazaribagh-jharkhand": {
+    "source": "references/responsive/study-in-india--cities--hazaribagh-jharkhand.html",
+    "reference": "references/responsive/study-in-india--cities--hazaribagh-jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/hisar-haryana": {
+    "source": "references/responsive/study-in-india--cities--hisar-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--hisar-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/hoshiarpur-punjab": {
+    "source": "references/responsive/study-in-india--cities--hoshiarpur-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--hoshiarpur-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/howrah-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--howrah-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--howrah-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/hyderabad-telangana": {
+    "source": "references/responsive/study-in-india--cities--hyderabad-telangana.html",
+    "reference": "references/responsive/study-in-india--cities--hyderabad-telangana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/imphal-east-manipur": {
+    "source": "references/responsive/study-in-india--cities--imphal-east-manipur.html",
+    "reference": "references/responsive/study-in-india--cities--imphal-east-manipur.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/imphal-manipur": {
+    "source": "references/responsive/study-in-india--cities--imphal-manipur.html",
+    "reference": "references/responsive/study-in-india--cities--imphal-manipur.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/imphal-west-manipur": {
+    "source": "references/responsive/study-in-india--cities--imphal-west-manipur.html",
+    "reference": "references/responsive/study-in-india--cities--imphal-west-manipur.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/indore-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--indore-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--indore-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/itanagar-arunachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--itanagar-arunachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--itanagar-arunachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jabalpur-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--jabalpur-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--jabalpur-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jaipur-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--jaipur-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--jaipur-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jalandhar-punjab": {
+    "source": "references/responsive/study-in-india--cities--jalandhar-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--jalandhar-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jammu-jammu-and-kashmir": {
+    "source": "references/responsive/study-in-india--cities--jammu-jammu-and-kashmir.html",
+    "reference": "references/responsive/study-in-india--cities--jammu-jammu-and-kashmir.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jamnagar-gujarat": {
+    "source": "references/responsive/study-in-india--cities--jamnagar-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--jamnagar-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jamshedpur-jharkhand": {
+    "source": "references/responsive/study-in-india--cities--jamshedpur-jharkhand.html",
+    "reference": "references/responsive/study-in-india--cities--jamshedpur-jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jhajjar-haryana": {
+    "source": "references/responsive/study-in-india--cities--jhajjar-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--jhajjar-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jhansi-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--jhansi-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--jhansi-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jhunjhunu-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--jhunjhunu-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--jhunjhunu-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jodhpur-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--jodhpur-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--jodhpur-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/jorhat-assam": {
+    "source": "references/responsive/study-in-india--cities--jorhat-assam.html",
+    "reference": "references/responsive/study-in-india--cities--jorhat-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/junagadh-gujarat": {
+    "source": "references/responsive/study-in-india--cities--junagadh-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--junagadh-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/junagarh-gujarat": {
+    "source": "references/responsive/study-in-india--cities--junagarh-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--junagarh-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kaithal-haryana": {
+    "source": "references/responsive/study-in-india--cities--kaithal-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--kaithal-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kalyani-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--kalyani-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--kalyani-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kanchipuram-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--kanchipuram-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--kanchipuram-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kangra-himachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--kangra-himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--kangra-himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kanpur-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--kanpur-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--kanpur-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kapurthala-punjab": {
+    "source": "references/responsive/study-in-india--cities--kapurthala-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--kapurthala-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/karnal-haryana": {
+    "source": "references/responsive/study-in-india--cities--karnal-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--karnal-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/khargone-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--khargone-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--khargone-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kokrajhar-assam": {
+    "source": "references/responsive/study-in-india--cities--kokrajhar-assam.html",
+    "reference": "references/responsive/study-in-india--cities--kokrajhar-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kolhapur-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--kolhapur-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--kolhapur-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kolkata-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--kolkata-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--kolkata-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/koraput-odisha": {
+    "source": "references/responsive/study-in-india--cities--koraput-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--koraput-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kota-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--kota-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--kota-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kottayam-kerala": {
+    "source": "references/responsive/study-in-india--cities--kottayam-kerala.html",
+    "reference": "references/responsive/study-in-india--cities--kottayam-kerala.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kozhikode-kerala": {
+    "source": "references/responsive/study-in-india--cities--kozhikode-kerala.html",
+    "reference": "references/responsive/study-in-india--cities--kozhikode-kerala.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/krishna-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--krishna-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--krishna-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kurnool-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--kurnool-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--kurnool-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/kurukshetra-haryana": {
+    "source": "references/responsive/study-in-india--cities--kurukshetra-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--kurukshetra-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/lakhimpur-assam": {
+    "source": "references/responsive/study-in-india--cities--lakhimpur-assam.html",
+    "reference": "references/responsive/study-in-india--cities--lakhimpur-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/leh-ladakh": {
+    "source": "references/responsive/study-in-india--cities--leh-ladakh.html",
+    "reference": "references/responsive/study-in-india--cities--leh-ladakh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/lucknow-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--lucknow-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--lucknow-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ludhiana-punjab": {
+    "source": "references/responsive/study-in-india--cities--ludhiana-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--ludhiana-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mandi-gobindgarh-punjab": {
+    "source": "references/responsive/study-in-india--cities--mandi-gobindgarh-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--mandi-gobindgarh-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mandi-himachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--mandi-himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--mandi-himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mandya-karnataka": {
+    "source": "references/responsive/study-in-india--cities--mandya-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--mandya-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mangalore-karnataka": {
+    "source": "references/responsive/study-in-india--cities--mangalore-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--mangalore-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mathura-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--mathura-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--mathura-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/meerut-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--meerut-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--meerut-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mehsana-gujarat": {
+    "source": "references/responsive/study-in-india--cities--mehsana-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--mehsana-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mohali-punjab": {
+    "source": "references/responsive/study-in-india--cities--mohali-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--mohali-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/moradabad-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--moradabad-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--moradabad-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mumbai-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--mumbai-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--mumbai-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/mysore-karnataka": {
+    "source": "references/responsive/study-in-india--cities--mysore-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--mysore-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nadia-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--nadia-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--nadia-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nadiad-gujarat": {
+    "source": "references/responsive/study-in-india--cities--nadiad-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--nadiad-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nagaon-assam": {
+    "source": "references/responsive/study-in-india--cities--nagaon-assam.html",
+    "reference": "references/responsive/study-in-india--cities--nagaon-assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nagpur-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--nagpur-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--nagpur-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nainital-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--nainital-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--nainital-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nalanda-bihar": {
+    "source": "references/responsive/study-in-india--cities--nalanda-bihar.html",
+    "reference": "references/responsive/study-in-india--cities--nalanda-bihar.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/namchi-sikkim": {
+    "source": "references/responsive/study-in-india--cities--namchi-sikkim.html",
+    "reference": "references/responsive/study-in-india--cities--namchi-sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/nashik-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--nashik-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--nashik-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/navi-mumbai-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--navi-mumbai-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--navi-mumbai-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/naya-raipur-chhattisgarh": {
+    "source": "references/responsive/study-in-india--cities--naya-raipur-chhattisgarh.html",
+    "reference": "references/responsive/study-in-india--cities--naya-raipur-chhattisgarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/new-delhi-delhi": {
+    "source": "references/responsive/study-in-india--cities--new-delhi-delhi.html",
+    "reference": "references/responsive/study-in-india--cities--new-delhi-delhi.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/palamu-jharkhand": {
+    "source": "references/responsive/study-in-india--cities--palamu-jharkhand.html",
+    "reference": "references/responsive/study-in-india--cities--palamu-jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/palwal-haryana": {
+    "source": "references/responsive/study-in-india--cities--palwal-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--palwal-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/papum-pare-arunachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--papum-pare-arunachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--papum-pare-arunachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/parganas-west-bengal": {
+    "source": "references/responsive/study-in-india--cities--parganas-west-bengal.html",
+    "reference": "references/responsive/study-in-india--cities--parganas-west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/patiala-punjab": {
+    "source": "references/responsive/study-in-india--cities--patiala-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--patiala-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/patna-bihar": {
+    "source": "references/responsive/study-in-india--cities--patna-bihar.html",
+    "reference": "references/responsive/study-in-india--cities--patna-bihar.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/pauri-garhwal-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--pauri-garhwal-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--pauri-garhwal-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/perambalur-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--perambalur-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--perambalur-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/pilani-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--pilani-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--pilani-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/pondicherry-puducherry": {
+    "source": "references/responsive/study-in-india--cities--pondicherry-puducherry.html",
+    "reference": "references/responsive/study-in-india--cities--pondicherry-puducherry.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/prayagraj-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--prayagraj-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--prayagraj-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/puducherry": {
+    "source": "references/responsive/study-in-india--cities--puducherry.html",
+    "reference": "references/responsive/study-in-india--cities--puducherry.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/pune-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--pune-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--pune-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/puri-odisha": {
+    "source": "references/responsive/study-in-india--cities--puri-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--puri-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/raebareli-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--raebareli-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--raebareli-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/raichur-karnataka": {
+    "source": "references/responsive/study-in-india--cities--raichur-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--raichur-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/raigad-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--raigad-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--raigad-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/raigarh-chhattisgarh": {
+    "source": "references/responsive/study-in-india--cities--raigarh-chhattisgarh.html",
+    "reference": "references/responsive/study-in-india--cities--raigarh-chhattisgarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/raipur-chhattisgarh": {
+    "source": "references/responsive/study-in-india--cities--raipur-chhattisgarh.html",
+    "reference": "references/responsive/study-in-india--cities--raipur-chhattisgarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/rajamahendravaram-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--rajamahendravaram-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--rajamahendravaram-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/rajkot-gujarat": {
+    "source": "references/responsive/study-in-india--cities--rajkot-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--rajkot-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ranchi-jharkhand": {
+    "source": "references/responsive/study-in-india--cities--ranchi-jharkhand.html",
+    "reference": "references/responsive/study-in-india--cities--ranchi-jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ri-bhoi-meghalaya": {
+    "source": "references/responsive/study-in-india--cities--ri-bhoi-meghalaya.html",
+    "reference": "references/responsive/study-in-india--cities--ri-bhoi-meghalaya.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/rohtak-haryana": {
+    "source": "references/responsive/study-in-india--cities--rohtak-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--rohtak-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/roorkee-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--roorkee-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--roorkee-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ropar-punjab": {
+    "source": "references/responsive/study-in-india--cities--ropar-punjab.html",
+    "reference": "references/responsive/study-in-india--cities--ropar-punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/rourkela-odisha": {
+    "source": "references/responsive/study-in-india--cities--rourkela-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--rourkela-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sagar-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--sagar-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--sagar-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/saharanpur-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--saharanpur-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--saharanpur-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/salem-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--salem-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--salem-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sambalpur-odisha": {
+    "source": "references/responsive/study-in-india--cities--sambalpur-odisha.html",
+    "reference": "references/responsive/study-in-india--cities--sambalpur-odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/satara-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--satara-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--satara-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/satna-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--satna-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--satna-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sehore-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--sehore-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--sehore-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/shillong-meghalaya": {
+    "source": "references/responsive/study-in-india--cities--shillong-meghalaya.html",
+    "reference": "references/responsive/study-in-india--cities--shillong-meghalaya.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/shimla-himachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--shimla-himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--shimla-himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/shivamogga-karnataka": {
+    "source": "references/responsive/study-in-india--cities--shivamogga-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--shivamogga-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/shivpuri-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--shivpuri-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--shivpuri-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sikar-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--sikar-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--sikar-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/solan-himachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--solan-himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--solan-himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/solapur-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--solapur-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--solapur-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sonepat-haryana": {
+    "source": "references/responsive/study-in-india--cities--sonepat-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--sonepat-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sonipat-haryana": {
+    "source": "references/responsive/study-in-india--cities--sonipat-haryana.html",
+    "reference": "references/responsive/study-in-india--cities--sonipat-haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/soreng-sikkim": {
+    "source": "references/responsive/study-in-india--cities--soreng-sikkim.html",
+    "reference": "references/responsive/study-in-india--cities--soreng-sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/south-sikkim-sikkim": {
+    "source": "references/responsive/study-in-india--cities--south-sikkim-sikkim.html",
+    "reference": "references/responsive/study-in-india--cities--south-sikkim-sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/sri-city-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--sri-city-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--sri-city-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/srinagar-jammu-and-kashmir": {
+    "source": "references/responsive/study-in-india--cities--srinagar-jammu-and-kashmir.html",
+    "reference": "references/responsive/study-in-india--cities--srinagar-jammu-and-kashmir.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/surat-gujarat": {
+    "source": "references/responsive/study-in-india--cities--surat-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--surat-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/thanjavur-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--thanjavur-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--thanjavur-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/thiruvananthapuram-kerala": {
+    "source": "references/responsive/study-in-india--cities--thiruvananthapuram-kerala.html",
+    "reference": "references/responsive/study-in-india--cities--thiruvananthapuram-kerala.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/thrissur-kerala": {
+    "source": "references/responsive/study-in-india--cities--thrissur-kerala.html",
+    "reference": "references/responsive/study-in-india--cities--thrissur-kerala.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/tiruchirapalli-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--tiruchirapalli-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--tiruchirapalli-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/tiruchirappalli-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--tiruchirappalli-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--tiruchirappalli-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/tirunelveli-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--tirunelveli-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--tirunelveli-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/tirupati-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--tirupati-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--tirupati-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/tumkur-karnataka": {
+    "source": "references/responsive/study-in-india--cities--tumkur-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--tumkur-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/udaipur-rajasthan": {
+    "source": "references/responsive/study-in-india--cities--udaipur-rajasthan.html",
+    "reference": "references/responsive/study-in-india--cities--udaipur-rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/udham-singh-nagar-uttarakhand": {
+    "source": "references/responsive/study-in-india--cities--udham-singh-nagar-uttarakhand.html",
+    "reference": "references/responsive/study-in-india--cities--udham-singh-nagar-uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/ujjain-madhya-pradesh": {
+    "source": "references/responsive/study-in-india--cities--ujjain-madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--ujjain-madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/una-himachal-pradesh": {
+    "source": "references/responsive/study-in-india--cities--una-himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--una-himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/vadodara-gujarat": {
+    "source": "references/responsive/study-in-india--cities--vadodara-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--vadodara-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/valsad-gujarat": {
+    "source": "references/responsive/study-in-india--cities--valsad-gujarat.html",
+    "reference": "references/responsive/study-in-india--cities--valsad-gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/varanasi-uttar-pradesh": {
+    "source": "references/responsive/study-in-india--cities--varanasi-uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--varanasi-uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/vellore-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--vellore-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--vellore-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/vijayapura-karnataka": {
+    "source": "references/responsive/study-in-india--cities--vijayapura-karnataka.html",
+    "reference": "references/responsive/study-in-india--cities--vijayapura-karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/vijayawada-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--vijayawada-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--vijayawada-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/villupuram-tamil-nadu": {
+    "source": "references/responsive/study-in-india--cities--villupuram-tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--cities--villupuram-tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/visakhapatnam-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--visakhapatnam-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--visakhapatnam-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/vizianagaram-andhra-pradesh": {
+    "source": "references/responsive/study-in-india--cities--vizianagaram-andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--cities--vizianagaram-andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/warangal-telangana": {
+    "source": "references/responsive/study-in-india--cities--warangal-telangana.html",
+    "reference": "references/responsive/study-in-india--cities--warangal-telangana.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/wardha-maharashtra": {
+    "source": "references/responsive/study-in-india--cities--wardha-maharashtra.html",
+    "reference": "references/responsive/study-in-india--cities--wardha-maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/west-sikkim-sikkim": {
+    "source": "references/responsive/study-in-india--cities--west-sikkim-sikkim.html",
+    "reference": "references/responsive/study-in-india--cities--west-sikkim-sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/cities/west-tripura-tripura": {
+    "source": "references/responsive/study-in-india--cities--west-tripura-tripura.html",
+    "reference": "references/responsive/study-in-india--cities--west-tripura-tripura.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/andaman-and-nicobar-islands": {
+    "source": "references/responsive/study-in-india--states--andaman-and-nicobar-islands.html",
+    "reference": "references/responsive/study-in-india--states--andaman-and-nicobar-islands.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/andhra-pradesh": {
+    "source": "references/responsive/study-in-india--states--andhra-pradesh.html",
+    "reference": "references/responsive/study-in-india--states--andhra-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/arunachal-pradesh": {
+    "source": "references/responsive/study-in-india--states--arunachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--states--arunachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/assam": {
+    "source": "references/responsive/study-in-india--states--assam.html",
+    "reference": "references/responsive/study-in-india--states--assam.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/bihar": {
+    "source": "references/responsive/study-in-india--states--bihar.html",
+    "reference": "references/responsive/study-in-india--states--bihar.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/chandigarh": {
+    "source": "references/responsive/study-in-india--states--chandigarh.html",
+    "reference": "references/responsive/study-in-india--states--chandigarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/chhattisgarh": {
+    "source": "references/responsive/study-in-india--states--chhattisgarh.html",
+    "reference": "references/responsive/study-in-india--states--chhattisgarh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/delhi": {
+    "source": "references/responsive/study-in-india--states--delhi.html",
+    "reference": "references/responsive/study-in-india--states--delhi.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/goa": {
+    "source": "references/responsive/study-in-india--states--goa.html",
+    "reference": "references/responsive/study-in-india--states--goa.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/gujarat": {
+    "source": "references/responsive/study-in-india--states--gujarat.html",
+    "reference": "references/responsive/study-in-india--states--gujarat.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/haryana": {
+    "source": "references/responsive/study-in-india--states--haryana.html",
+    "reference": "references/responsive/study-in-india--states--haryana.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/himachal-pradesh": {
+    "source": "references/responsive/study-in-india--states--himachal-pradesh.html",
+    "reference": "references/responsive/study-in-india--states--himachal-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/jammu-and-kashmir": {
+    "source": "references/responsive/study-in-india--states--jammu-and-kashmir.html",
+    "reference": "references/responsive/study-in-india--states--jammu-and-kashmir.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/jharkhand": {
+    "source": "references/responsive/study-in-india--states--jharkhand.html",
+    "reference": "references/responsive/study-in-india--states--jharkhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/karnataka": {
+    "source": "references/responsive/study-in-india--states--karnataka.html",
+    "reference": "references/responsive/study-in-india--states--karnataka.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/kerala": {
+    "source": "references/responsive/study-in-india--states--kerala.html",
+    "reference": "references/responsive/study-in-india--states--kerala.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/ladakh": {
+    "source": "references/responsive/study-in-india--states--ladakh.html",
+    "reference": "references/responsive/study-in-india--states--ladakh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/madhya-pradesh": {
+    "source": "references/responsive/study-in-india--states--madhya-pradesh.html",
+    "reference": "references/responsive/study-in-india--states--madhya-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/maharashtra": {
+    "source": "references/responsive/study-in-india--states--maharashtra.html",
+    "reference": "references/responsive/study-in-india--states--maharashtra.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/manipur": {
+    "source": "references/responsive/study-in-india--states--manipur.html",
+    "reference": "references/responsive/study-in-india--states--manipur.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/meghalaya": {
+    "source": "references/responsive/study-in-india--states--meghalaya.html",
+    "reference": "references/responsive/study-in-india--states--meghalaya.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/mizoram": {
+    "source": "references/responsive/study-in-india--states--mizoram.html",
+    "reference": "references/responsive/study-in-india--states--mizoram.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/nagaland": {
+    "source": "references/responsive/study-in-india--states--nagaland.html",
+    "reference": "references/responsive/study-in-india--states--nagaland.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/odisha": {
+    "source": "references/responsive/study-in-india--states--odisha.html",
+    "reference": "references/responsive/study-in-india--states--odisha.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/puducherry": {
+    "source": "references/responsive/study-in-india--states--puducherry.html",
+    "reference": "references/responsive/study-in-india--states--puducherry.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/punjab": {
+    "source": "references/responsive/study-in-india--states--punjab.html",
+    "reference": "references/responsive/study-in-india--states--punjab.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/rajasthan": {
+    "source": "references/responsive/study-in-india--states--rajasthan.html",
+    "reference": "references/responsive/study-in-india--states--rajasthan.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/sikkim": {
+    "source": "references/responsive/study-in-india--states--sikkim.html",
+    "reference": "references/responsive/study-in-india--states--sikkim.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/tamil-nadu": {
+    "source": "references/responsive/study-in-india--states--tamil-nadu.html",
+    "reference": "references/responsive/study-in-india--states--tamil-nadu.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/telangana": {
+    "source": "references/responsive/study-in-india--states--telangana.html",
+    "reference": "references/responsive/study-in-india--states--telangana.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/tripura": {
+    "source": "references/responsive/study-in-india--states--tripura.html",
+    "reference": "references/responsive/study-in-india--states--tripura.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/uttar-pradesh": {
+    "source": "references/responsive/study-in-india--states--uttar-pradesh.html",
+    "reference": "references/responsive/study-in-india--states--uttar-pradesh.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/uttarakhand": {
+    "source": "references/responsive/study-in-india--states--uttarakhand.html",
+    "reference": "references/responsive/study-in-india--states--uttarakhand.html",
+    "group": "additional"
+  },
+  "/study-in-india/states/west-bengal": {
+    "source": "references/responsive/study-in-india--states--west-bengal.html",
+    "reference": "references/responsive/study-in-india--states--west-bengal.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities": {
+    "source": "references/responsive/study-in-india--universities.html",
+    "reference": "references/responsive/study-in-india--universities.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/all-india-institute-of-medical-sciences-new-delhi": {
+    "source": "references/responsive/study-in-india--universities--all-india-institute-of-medical-sciences-new-delhi.html",
+    "reference": "references/responsive/study-in-india--universities--all-india-institute-of-medical-sciences-new-delhi.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/indian-institute-of-management-ahmedabad": {
+    "source": "references/responsive/study-in-india--universities--indian-institute-of-management-ahmedabad.html",
+    "reference": "references/responsive/study-in-india--universities--indian-institute-of-management-ahmedabad.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/indian-institute-of-science": {
+    "source": "references/responsive/study-in-india--universities--indian-institute-of-science.html",
+    "reference": "references/responsive/study-in-india--universities--indian-institute-of-science.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/indian-institute-of-technology-bombay": {
+    "source": "references/responsive/study-in-india--universities--indian-institute-of-technology-bombay.html",
+    "reference": "references/responsive/study-in-india--universities--indian-institute-of-technology-bombay.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/indian-institute-of-technology-delhi": {
+    "source": "references/responsive/study-in-india--universities--indian-institute-of-technology-delhi.html",
+    "reference": "references/responsive/study-in-india--universities--indian-institute-of-technology-delhi.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/indian-institute-of-technology-kanpur": {
+    "source": "references/responsive/study-in-india--universities--indian-institute-of-technology-kanpur.html",
+    "reference": "references/responsive/study-in-india--universities--indian-institute-of-technology-kanpur.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/indian-institute-of-technology-kharagpur": {
+    "source": "references/responsive/study-in-india--universities--indian-institute-of-technology-kharagpur.html",
+    "reference": "references/responsive/study-in-india--universities--indian-institute-of-technology-kharagpur.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/manipal-academy-of-higher-education": {
+    "source": "references/responsive/study-in-india--universities--manipal-academy-of-higher-education.html",
+    "reference": "references/responsive/study-in-india--universities--manipal-academy-of-higher-education.html",
+    "group": "additional"
+  },
+  "/study-in-india/universities/national-institute-of-technology-tiruchirappalli": {
+    "source": "references/responsive/study-in-india--universities--national-institute-of-technology-tiruchirappalli.html",
+    "reference": "references/responsive/study-in-india--universities--national-institute-of-technology-tiruchirappalli.html",
+    "group": "additional"
+  },
+  "/tools": {
+    "source": "references/responsive/tools.html",
+    "reference": "references/responsive/tools.html",
+    "group": "additional"
+  },
+  "/assessments": {
+    "source": "references/responsive/assessments.html",
+    "reference": "references/responsive/assessments.html",
+    "group": "additional"
+  },
+  "/compare": {
+    "source": "references/responsive/compare.html",
+    "reference": "references/responsive/compare.html",
+    "group": "additional"
+  },
+  "/competency-assessment": {
+    "source": "references/responsive/competency-assessment.html",
+    "reference": "references/responsive/competency-assessment.html",
+    "group": "additional"
+  },
+  "/credits": {
+    "source": "references/responsive/credits.html",
+    "reference": "references/responsive/credits.html",
+    "group": "additional"
+  },
+  "/disclaimer": {
+    "source": "references/responsive/disclaimer.html",
+    "reference": "references/responsive/disclaimer.html",
+    "group": "additional"
+  },
+  "/germany-summer-intake": {
+    "source": "references/responsive/germany-summer-intake.html",
+    "reference": "references/responsive/germany-summer-intake.html",
+    "group": "additional"
+  },
+  "/mba-admissions-india": {
+    "source": "references/responsive/mba-admissions-india.html",
+    "reference": "references/responsive/mba-admissions-india.html",
+    "group": "additional"
+  },
+  "/mba-in-bengaluru": {
+    "source": "references/responsive/mba-in-bengaluru.html",
+    "reference": "references/responsive/mba-in-bengaluru.html",
+    "group": "additional"
+  },
+  "/privacy": {
+    "source": "references/responsive/privacy.html",
+    "reference": "references/responsive/privacy.html",
+    "group": "additional"
+  },
+  "/refund-policy": {
+    "source": "references/responsive/refund-policy.html",
+    "reference": "references/responsive/refund-policy.html",
+    "group": "additional"
+  },
+  "/services/application-admission-support": {
+    "source": "references/responsive/services--application-admission-support.html",
+    "reference": "references/responsive/services--application-admission-support.html",
+    "group": "additional"
+  },
+  "/services/comprehensive-counselling": {
+    "source": "references/responsive/services--comprehensive-counselling.html",
+    "reference": "references/responsive/services--comprehensive-counselling.html",
+    "group": "additional"
+  },
+  "/services/country-focused-admission-support": {
+    "source": "references/responsive/services--country-focused-admission-support.html",
+    "reference": "references/responsive/services--country-focused-admission-support.html",
+    "group": "additional"
+  },
+  "/services/india-admission-guidance": {
+    "source": "references/responsive/services--india-admission-guidance.html",
+    "reference": "references/responsive/services--india-admission-guidance.html",
+    "group": "additional"
+  },
+  "/study-work-dubai": {
+    "source": "references/responsive/study-work-dubai.html",
+    "reference": "references/responsive/study-work-dubai.html",
+    "group": "additional"
+  },
+  "/team/dr-sheelan-misra": {
+    "source": "references/responsive/team--dr-sheelan-misra.html",
+    "reference": "references/responsive/team--dr-sheelan-misra.html",
+    "group": "additional"
+  },
+  "/terms": {
+    "source": "references/responsive/terms.html",
+    "reference": "references/responsive/terms.html",
+    "group": "additional"
+  },
+  "/uk-january-intake": {
+    "source": "references/responsive/uk-january-intake.html",
+    "reference": "references/responsive/uk-january-intake.html",
+    "group": "additional"
+  },
+  "/shortlist": {
+    "source": "references/responsive/shortlist.html",
+    "reference": "references/responsive/shortlist.html",
+    "group": "additional"
+  }
+}

@@ -1,0 +1,2862 @@
+[
+  {
+    "route": "/study-abroad/australia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia"
+  },
+  {
+    "route": "/study-abroad/australia/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/australia/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/part-time-work"
+  },
+  {
+    "route": "/study-abroad/australia/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/post-study-work"
+  },
+  {
+    "route": "/study-abroad/australia/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/scholarships"
+  },
+  {
+    "route": "/study-abroad/australia/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/student-visa"
+  },
+  {
+    "route": "/study-abroad/australia/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities"
+  },
+  {
+    "route": "/study-abroad/australia/universities/cquniversity-australia-sydney",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/cquniversity-australia-sydney"
+  },
+  {
+    "route": "/study-abroad/australia/universities/curtin-university-perth",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/curtin-university-perth"
+  },
+  {
+    "route": "/study-abroad/australia/universities/flinders-university-adelaide",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/flinders-university-adelaide"
+  },
+  {
+    "route": "/study-abroad/australia/universities/monash-university-melbourne",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/monash-university-melbourne"
+  },
+  {
+    "route": "/study-abroad/australia/universities/rmit-university-melbourne",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/rmit-university-melbourne"
+  },
+  {
+    "route": "/study-abroad/australia/universities/swinburne-university-of-technology-melbourne",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/swinburne-university-of-technology-melbourne"
+  },
+  {
+    "route": "/study-abroad/australia/universities/the-university-of-adelaide",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/the-university-of-adelaide"
+  },
+  {
+    "route": "/study-abroad/australia/universities/the-university-of-new-south-wales-sydney",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/the-university-of-new-south-wales-sydney"
+  },
+  {
+    "route": "/study-abroad/australia/universities/the-university-of-queensland-brisbane",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/the-university-of-queensland-brisbane"
+  },
+  {
+    "route": "/study-abroad/australia/universities/torrens-university-adelaide",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/torrens-university-adelaide"
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-south-australia-adelaide",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/university-of-south-australia-adelaide"
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-southern-queensland-toowoomba",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/university-of-southern-queensland-toowoomba"
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-technology-sydney",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/university-of-technology-sydney"
+  },
+  {
+    "route": "/study-abroad/australia/universities/university-of-wollongong",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/university-of-wollongong"
+  },
+  {
+    "route": "/study-abroad/australia/universities/western-sydney-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/australia/universities/western-sydney-university"
+  },
+  {
+    "route": "/study-abroad/austria/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/austria/universities"
+  },
+  {
+    "route": "/study-abroad/canada",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada"
+  },
+  {
+    "route": "/study-abroad/canada/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/part-time-work"
+  },
+  {
+    "route": "/study-abroad/canada/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/post-study-work"
+  },
+  {
+    "route": "/study-abroad/canada/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/scholarships"
+  },
+  {
+    "route": "/study-abroad/canada/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/student-visa"
+  },
+  {
+    "route": "/study-abroad/canada/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities"
+  },
+  {
+    "route": "/study-abroad/canada/universities/acadia-university-wolfville",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/acadia-university-wolfville"
+  },
+  {
+    "route": "/study-abroad/canada/universities/dalhousie-university-halifax",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/dalhousie-university-halifax"
+  },
+  {
+    "route": "/study-abroad/canada/universities/lakehead-university-through-georgian-college-barrie",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/lakehead-university-through-georgian-college-barrie"
+  },
+  {
+    "route": "/study-abroad/canada/universities/lakehead-university-thunder-bay",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/lakehead-university-thunder-bay"
+  },
+  {
+    "route": "/study-abroad/canada/universities/memorial-university-of-newfoundland-grenfell-campus",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/memorial-university-of-newfoundland-grenfell-campus"
+  },
+  {
+    "route": "/study-abroad/canada/universities/memorial-university-of-newfoundland-st-john-s",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/memorial-university-of-newfoundland-st-john-s"
+  },
+  {
+    "route": "/study-abroad/canada/universities/mount-saint-vincent-university-halifax",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/mount-saint-vincent-university-halifax"
+  },
+  {
+    "route": "/study-abroad/canada/universities/ontario-tech-university-oshawa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/ontario-tech-university-oshawa"
+  },
+  {
+    "route": "/study-abroad/canada/universities/queen-s-university-kingston",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/queen-s-university-kingston"
+  },
+  {
+    "route": "/study-abroad/canada/universities/thompson-rivers-university-kamloops",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/thompson-rivers-university-kamloops"
+  },
+  {
+    "route": "/study-abroad/canada/universities/toronto-metropolitan-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/toronto-metropolitan-university"
+  },
+  {
+    "route": "/study-abroad/canada/universities/trent-university-peterborough",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/trent-university-peterborough"
+  },
+  {
+    "route": "/study-abroad/canada/universities/trinity-western-university-langley",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/trinity-western-university-langley"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-guelph",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-guelph"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-lethbridge",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-lethbridge"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-new-brunswick-fredericton",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-new-brunswick-fredericton"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-northern-british-columbia-prince-george",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-northern-british-columbia-prince-george"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-prince-edward-island-charlottetown",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-prince-edward-island-charlottetown"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-regina",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-regina"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-victoria",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-victoria"
+  },
+  {
+    "route": "/study-abroad/canada/universities/university-of-waterloo",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/university-of-waterloo"
+  },
+  {
+    "route": "/study-abroad/canada/universities/wilfrid-laurier-university-waterloo",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/wilfrid-laurier-university-waterloo"
+  },
+  {
+    "route": "/study-abroad/canada/universities/york-university-school-of-continuing-education",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/canada/universities/york-university-school-of-continuing-education"
+  },
+  {
+    "route": "/study-abroad/china",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/china"
+  },
+  {
+    "route": "/study-abroad/china/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/china/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/china/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/china/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/china/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/china/scholarships"
+  },
+  {
+    "route": "/study-abroad/china/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/china/student-visa"
+  },
+  {
+    "route": "/study-abroad/china/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/china/universities"
+  },
+  {
+    "route": "/study-abroad/cyprus/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/cyprus/universities"
+  },
+  {
+    "route": "/study-abroad/czech-republic/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/czech-republic/universities"
+  },
+  {
+    "route": "/study-abroad/denmark/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/denmark/universities"
+  },
+  {
+    "route": "/study-abroad/finland/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/finland/universities"
+  },
+  {
+    "route": "/study-abroad/france",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france"
+  },
+  {
+    "route": "/study-abroad/france/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/france/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france/part-time-work"
+  },
+  {
+    "route": "/study-abroad/france/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france/post-study-work"
+  },
+  {
+    "route": "/study-abroad/france/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france/scholarships"
+  },
+  {
+    "route": "/study-abroad/france/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france/student-visa"
+  },
+  {
+    "route": "/study-abroad/france/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/france/universities"
+  },
+  {
+    "route": "/study-abroad/georgia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/georgia"
+  },
+  {
+    "route": "/study-abroad/georgia/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/georgia/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/georgia/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/georgia/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/georgia/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/georgia/student-visa"
+  },
+  {
+    "route": "/study-abroad/germany",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany"
+  },
+  {
+    "route": "/study-abroad/germany/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/germany/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/part-time-work"
+  },
+  {
+    "route": "/study-abroad/germany/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/post-study-work"
+  },
+  {
+    "route": "/study-abroad/germany/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/germany/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/scholarships"
+  },
+  {
+    "route": "/study-abroad/germany/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/student-visa"
+  },
+  {
+    "route": "/study-abroad/germany/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/germany/universities"
+  },
+  {
+    "route": "/study-abroad/hungary/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/hungary/universities"
+  },
+  {
+    "route": "/study-abroad/ireland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland"
+  },
+  {
+    "route": "/study-abroad/ireland/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/ireland/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/part-time-work"
+  },
+  {
+    "route": "/study-abroad/ireland/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/post-study-work"
+  },
+  {
+    "route": "/study-abroad/ireland/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/scholarships"
+  },
+  {
+    "route": "/study-abroad/ireland/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/student-visa"
+  },
+  {
+    "route": "/study-abroad/ireland/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/atlantic-technological-university-galway-and-letterkenny-campus",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/atlantic-technological-university-galway-and-letterkenny-campus"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/cct-college-dublin",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/cct-college-dublin"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/dublin-business-school",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/dublin-business-school"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/dublin-city-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/dublin-city-university"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/griffith-college-dublin",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/griffith-college-dublin"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/national-college-of-ireland-dublin",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/national-college-of-ireland-dublin"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/technological-university-dublin",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/technological-university-dublin"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/technological-university-of-the-shannon-midlands-midwest",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/technological-university-of-the-shannon-midlands-midwest"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/the-national-university-of-ireland-galway",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/the-national-university-of-ireland-galway"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/trinity-college-dublin",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/trinity-college-dublin"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/university-college-cork",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/university-college-cork"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/university-college-dublin",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/university-college-dublin"
+  },
+  {
+    "route": "/study-abroad/ireland/universities/university-of-limerick",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/ireland/universities/university-of-limerick"
+  },
+  {
+    "route": "/study-abroad/italy",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy"
+  },
+  {
+    "route": "/study-abroad/italy/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/italy/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/part-time-work"
+  },
+  {
+    "route": "/study-abroad/italy/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/post-study-work"
+  },
+  {
+    "route": "/study-abroad/italy/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/italy/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/scholarships"
+  },
+  {
+    "route": "/study-abroad/italy/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/student-visa"
+  },
+  {
+    "route": "/study-abroad/italy/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/italy/universities"
+  },
+  {
+    "route": "/study-abroad/japan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan"
+  },
+  {
+    "route": "/study-abroad/japan/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/japan/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/part-time-work"
+  },
+  {
+    "route": "/study-abroad/japan/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/post-study-work"
+  },
+  {
+    "route": "/study-abroad/japan/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/japan/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/scholarships"
+  },
+  {
+    "route": "/study-abroad/japan/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/student-visa"
+  },
+  {
+    "route": "/study-abroad/japan/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/japan/universities"
+  },
+  {
+    "route": "/study-abroad/kazakhstan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/kazakhstan"
+  },
+  {
+    "route": "/study-abroad/kazakhstan/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/kazakhstan/part-time-work"
+  },
+  {
+    "route": "/study-abroad/kazakhstan/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/kazakhstan/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/kazakhstan/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/kazakhstan/student-visa"
+  },
+  {
+    "route": "/study-abroad/lithuania/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/lithuania/universities"
+  },
+  {
+    "route": "/study-abroad/malaysia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia"
+  },
+  {
+    "route": "/study-abroad/malaysia/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia/part-time-work"
+  },
+  {
+    "route": "/study-abroad/malaysia/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia/post-study-work"
+  },
+  {
+    "route": "/study-abroad/malaysia/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/malaysia/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia/scholarships"
+  },
+  {
+    "route": "/study-abroad/malaysia/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia/student-visa"
+  },
+  {
+    "route": "/study-abroad/malaysia/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malaysia/universities"
+  },
+  {
+    "route": "/study-abroad/malta/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/malta/universities"
+  },
+  {
+    "route": "/study-abroad/mauritius/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/mauritius/universities"
+  },
+  {
+    "route": "/study-abroad/netherlands",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands"
+  },
+  {
+    "route": "/study-abroad/netherlands/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/netherlands/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands/part-time-work"
+  },
+  {
+    "route": "/study-abroad/netherlands/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands/post-study-work"
+  },
+  {
+    "route": "/study-abroad/netherlands/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands/scholarships"
+  },
+  {
+    "route": "/study-abroad/netherlands/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands/student-visa"
+  },
+  {
+    "route": "/study-abroad/netherlands/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/netherlands/universities"
+  },
+  {
+    "route": "/study-abroad/new-zealand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand"
+  },
+  {
+    "route": "/study-abroad/new-zealand/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/new-zealand/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/part-time-work"
+  },
+  {
+    "route": "/study-abroad/new-zealand/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/post-study-work"
+  },
+  {
+    "route": "/study-abroad/new-zealand/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/scholarships"
+  },
+  {
+    "route": "/study-abroad/new-zealand/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/student-visa"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/ara-institute-of-canterbury-te-pukenga-christchurch",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/ara-institute-of-canterbury-te-pukenga-christchurch"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/manukau-institute-of-technology-te-pukenga-auckland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/manukau-institute-of-technology-te-pukenga-auckland"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/massey-university-palmerston-north",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/massey-university-palmerston-north"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/unitec-institute-of-technology-te-pukenga-auckland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/unitec-institute-of-technology-te-pukenga-auckland"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/university-of-auckland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/university-of-auckland"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/university-of-canterbury-christchurch",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/university-of-canterbury-christchurch"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/university-of-waikato-hamilton",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/university-of-waikato-hamilton"
+  },
+  {
+    "route": "/study-abroad/new-zealand/universities/victoria-university-of-wellington",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/new-zealand/universities/victoria-university-of-wellington"
+  },
+  {
+    "route": "/study-abroad/poland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland"
+  },
+  {
+    "route": "/study-abroad/poland/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland/part-time-work"
+  },
+  {
+    "route": "/study-abroad/poland/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland/post-study-work"
+  },
+  {
+    "route": "/study-abroad/poland/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/poland/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland/scholarships"
+  },
+  {
+    "route": "/study-abroad/poland/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland/student-visa"
+  },
+  {
+    "route": "/study-abroad/poland/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/poland/universities"
+  },
+  {
+    "route": "/study-abroad/russia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/russia"
+  },
+  {
+    "route": "/study-abroad/russia/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/russia/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/russia/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/russia/part-time-work"
+  },
+  {
+    "route": "/study-abroad/russia/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/russia/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/russia/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/russia/student-visa"
+  },
+  {
+    "route": "/study-abroad/singapore",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore"
+  },
+  {
+    "route": "/study-abroad/singapore/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/singapore/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore/part-time-work"
+  },
+  {
+    "route": "/study-abroad/singapore/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/singapore/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore/scholarships"
+  },
+  {
+    "route": "/study-abroad/singapore/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore/student-visa"
+  },
+  {
+    "route": "/study-abroad/singapore/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/singapore/universities"
+  },
+  {
+    "route": "/study-abroad/south-korea",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/south-korea"
+  },
+  {
+    "route": "/study-abroad/south-korea/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/south-korea/part-time-work"
+  },
+  {
+    "route": "/study-abroad/south-korea/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/south-korea/post-study-work"
+  },
+  {
+    "route": "/study-abroad/south-korea/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/south-korea/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/south-korea/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/south-korea/scholarships"
+  },
+  {
+    "route": "/study-abroad/south-korea/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/south-korea/student-visa"
+  },
+  {
+    "route": "/study-abroad/spain",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain"
+  },
+  {
+    "route": "/study-abroad/spain/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/spain/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/part-time-work"
+  },
+  {
+    "route": "/study-abroad/spain/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/post-study-work"
+  },
+  {
+    "route": "/study-abroad/spain/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/spain/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/scholarships"
+  },
+  {
+    "route": "/study-abroad/spain/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/student-visa"
+  },
+  {
+    "route": "/study-abroad/spain/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/spain/universities"
+  },
+  {
+    "route": "/study-abroad/sweden",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden"
+  },
+  {
+    "route": "/study-abroad/sweden/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/sweden/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/part-time-work"
+  },
+  {
+    "route": "/study-abroad/sweden/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/post-study-work"
+  },
+  {
+    "route": "/study-abroad/sweden/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/sweden/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/scholarships"
+  },
+  {
+    "route": "/study-abroad/sweden/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/student-visa"
+  },
+  {
+    "route": "/study-abroad/sweden/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/sweden/universities"
+  },
+  {
+    "route": "/study-abroad/switzerland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland"
+  },
+  {
+    "route": "/study-abroad/switzerland/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/switzerland/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/part-time-work"
+  },
+  {
+    "route": "/study-abroad/switzerland/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/post-study-work"
+  },
+  {
+    "route": "/study-abroad/switzerland/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/switzerland/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/scholarships"
+  },
+  {
+    "route": "/study-abroad/switzerland/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/student-visa"
+  },
+  {
+    "route": "/study-abroad/switzerland/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/switzerland/universities"
+  },
+  {
+    "route": "/study-abroad/uk",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk"
+  },
+  {
+    "route": "/study-abroad/uk/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/uk/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/part-time-work"
+  },
+  {
+    "route": "/study-abroad/uk/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/post-study-work"
+  },
+  {
+    "route": "/study-abroad/uk/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/scholarships"
+  },
+  {
+    "route": "/study-abroad/uk/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/student-visa"
+  },
+  {
+    "route": "/study-abroad/uk/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities"
+  },
+  {
+    "route": "/study-abroad/uk/universities/aberystwyth-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/aberystwyth-university"
+  },
+  {
+    "route": "/study-abroad/uk/universities/brunel-university-london",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/brunel-university-london"
+  },
+  {
+    "route": "/study-abroad/uk/universities/cranfield-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/cranfield-university"
+  },
+  {
+    "route": "/study-abroad/uk/universities/lancaster-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/lancaster-university"
+  },
+  {
+    "route": "/study-abroad/uk/universities/loughborough-university-loughborough-london",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/loughborough-university-loughborough-london"
+  },
+  {
+    "route": "/study-abroad/uk/universities/oxford-brookes-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/oxford-brookes-university"
+  },
+  {
+    "route": "/study-abroad/uk/universities/queen-mary-university-of-london",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/queen-mary-university-of-london"
+  },
+  {
+    "route": "/study-abroad/uk/universities/royal-holloway-university-of-london",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/royal-holloway-university-of-london"
+  },
+  {
+    "route": "/study-abroad/uk/universities/swansea-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/swansea-university"
+  },
+  {
+    "route": "/study-abroad/uk/universities/the-university-of-exeter",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/the-university-of-exeter"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-aberdeen",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-aberdeen"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-bath",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-bath"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-birmingham",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-birmingham"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-bristol",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-bristol"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-dundee",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-dundee"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-leeds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-leeds"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-liverpool",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-liverpool"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-nottingham",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-nottingham"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-sheffield",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-sheffield"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-southampton",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-southampton"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-stirling",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-stirling"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-strathclyde-glasgow",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-strathclyde-glasgow"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-surrey-guildford",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-surrey-guildford"
+  },
+  {
+    "route": "/study-abroad/uk/universities/university-of-york",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/uk/universities/university-of-york"
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/united-arab-emirates"
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/united-arab-emirates/post-study-work"
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/united-arab-emirates/scholarships"
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/united-arab-emirates/student-visa"
+  },
+  {
+    "route": "/study-abroad/united-arab-emirates/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/united-arab-emirates/universities"
+  },
+  {
+    "route": "/study-abroad/usa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa"
+  },
+  {
+    "route": "/study-abroad/usa/cost-of-studying",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/cost-of-studying"
+  },
+  {
+    "route": "/study-abroad/usa/part-time-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/part-time-work"
+  },
+  {
+    "route": "/study-abroad/usa/post-study-work",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/post-study-work"
+  },
+  {
+    "route": "/study-abroad/usa/proof-of-funds",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/proof-of-funds"
+  },
+  {
+    "route": "/study-abroad/usa/scholarships",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/scholarships"
+  },
+  {
+    "route": "/study-abroad/usa/student-visa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/student-visa"
+  },
+  {
+    "route": "/study-abroad/usa/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities"
+  },
+  {
+    "route": "/study-abroad/usa/universities/adelphi-university-new-york-garden-city-and-manhattan-campus",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/adelphi-university-new-york-garden-city-and-manhattan-campus"
+  },
+  {
+    "route": "/study-abroad/usa/universities/american-university-washington-d-c",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/american-university-washington-d-c"
+  },
+  {
+    "route": "/study-abroad/usa/universities/auburn-university-alabama",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/auburn-university-alabama"
+  },
+  {
+    "route": "/study-abroad/usa/universities/baylor-university-waco",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/baylor-university-waco"
+  },
+  {
+    "route": "/study-abroad/usa/universities/claremont-graduate-university",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/claremont-graduate-university"
+  },
+  {
+    "route": "/study-abroad/usa/universities/colorado-state-university-fort-collins",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/colorado-state-university-fort-collins"
+  },
+  {
+    "route": "/study-abroad/usa/universities/culinary-institute-of-america-only-ug",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/culinary-institute-of-america-only-ug"
+  },
+  {
+    "route": "/study-abroad/usa/universities/drexel-university-philadelphia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/drexel-university-philadelphia"
+  },
+  {
+    "route": "/study-abroad/usa/universities/duke-university-durham",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/duke-university-durham"
+  },
+  {
+    "route": "/study-abroad/usa/universities/george-mason-university-fairfax-county",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/george-mason-university-fairfax-county"
+  },
+  {
+    "route": "/study-abroad/usa/universities/louisiana-state-university-baton-rouge",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/louisiana-state-university-baton-rouge"
+  },
+  {
+    "route": "/study-abroad/usa/universities/massachusetts-college-of-pharmacy-and-health-sciences-boston",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/massachusetts-college-of-pharmacy-and-health-sciences-boston"
+  },
+  {
+    "route": "/study-abroad/usa/universities/missouri-university-of-science-and-technology-rolla",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/missouri-university-of-science-and-technology-rolla"
+  },
+  {
+    "route": "/study-abroad/usa/universities/ohio-university-athens",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/ohio-university-athens"
+  },
+  {
+    "route": "/study-abroad/usa/universities/oregon-state-university-corvallis",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/oregon-state-university-corvallis"
+  },
+  {
+    "route": "/study-abroad/usa/universities/queens-college-of-the-city-university-of-new-york",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/queens-college-of-the-city-university-of-new-york"
+  },
+  {
+    "route": "/study-abroad/usa/universities/saint-louis-university-st-louis",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/saint-louis-university-st-louis"
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-at-fredonia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/state-university-of-new-york-at-fredonia"
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-at-geneseo",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/state-university-of-new-york-at-geneseo"
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-college-at-old-westbury",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/state-university-of-new-york-college-at-old-westbury"
+  },
+  {
+    "route": "/study-abroad/usa/universities/state-university-of-new-york-oswego",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/state-university-of-new-york-oswego"
+  },
+  {
+    "route": "/study-abroad/usa/universities/suffolk-university-boston",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/suffolk-university-boston"
+  },
+  {
+    "route": "/study-abroad/usa/universities/the-state-university-of-new-york-at-new-paltz",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/the-state-university-of-new-york-at-new-paltz"
+  },
+  {
+    "route": "/study-abroad/usa/universities/the-university-of-alabama-tuscaloosa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/the-university-of-alabama-tuscaloosa"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-alabama-at-birmingham",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-alabama-at-birmingham"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-albany-the-state-university-of-new-york",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-albany-the-state-university-of-new-york"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-arizona-tucson",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-arizona-tucson"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-california-riverside",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-california-riverside"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-cincinnati-ohio",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-cincinnati-ohio"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-colorado-denver",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-colorado-denver"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-connecticut",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-connecticut"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-dayton",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-dayton"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-delaware-newark",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-delaware-newark"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-illinois-at-chicago",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-illinois-at-chicago"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-kansas-lawrence",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-kansas-lawrence"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-maryland-baltimore-county",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-maryland-baltimore-county"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-massachusetts-boston",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-massachusetts-boston"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-massachusetts-dartmouth",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-massachusetts-dartmouth"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-massachusetts-lowell",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-massachusetts-lowell"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-new-hampshire-durham",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-new-hampshire-durham"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-oregon-eugene",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-oregon-eugene"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-south-carolina-columbia",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-south-carolina-columbia"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-the-pacific-stockton",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-the-pacific-stockton"
+  },
+  {
+    "route": "/study-abroad/usa/universities/university-of-utah-salt-lake-city",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/university-of-utah-salt-lake-city"
+  },
+  {
+    "route": "/study-abroad/usa/universities/virginia-tech-language-and-culture-institute-blacksburg",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/virginia-tech-language-and-culture-institute-blacksburg"
+  },
+  {
+    "route": "/study-abroad/usa/universities/washington-state-university-pullman-tri-cities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/usa/universities/washington-state-university-pullman-tri-cities"
+  },
+  {
+    "route": "/study-abroad/vietnam/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-abroad/vietnam/universities"
+  },
+  {
+    "route": "/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/universities"
+  },
+  {
+    "route": "/study-in-india/cities/agartala-tripura",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/agartala-tripura"
+  },
+  {
+    "route": "/study-in-india/cities/agra-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/agra-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/ahmedabad-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ahmedabad-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/ahmednagar-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ahmednagar-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/aizawl-mizoram",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/aizawl-mizoram"
+  },
+  {
+    "route": "/study-in-india/cities/ajmer-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ajmer-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/aligarh-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/aligarh-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/allahabad-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/allahabad-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/alwar-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/alwar-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/ambala-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ambala-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/amravati-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/amravati-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/amritsar-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/amritsar-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/anand-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/anand-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/aurangabad-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/aurangabad-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/ayodhya-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ayodhya-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/banglore-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/banglore-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/barabanki-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/barabanki-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/bareilly-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bareilly-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/barpeta-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/barpeta-assam"
+  },
+  {
+    "route": "/study-in-india/cities/bathinda-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bathinda-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/belagavi-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/belagavi-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/bengaluru-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bengaluru-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/bengaluru-rural-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bengaluru-rural-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/berhampur-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/berhampur-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/bhagalpur-bihar",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bhagalpur-bihar"
+  },
+  {
+    "route": "/study-in-india/cities/bhavnagar-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bhavnagar-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/bhopal-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bhopal-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/bhubaneswar-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bhubaneswar-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/bikaner-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bikaner-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/bilaspur-chhattisgarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bilaspur-chhattisgarh"
+  },
+  {
+    "route": "/study-in-india/cities/birbhum-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/birbhum-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/bodh-gaya-bihar",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/bodh-gaya-bihar"
+  },
+  {
+    "route": "/study-in-india/cities/cachar-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/cachar-assam"
+  },
+  {
+    "route": "/study-in-india/cities/chandigarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/chandigarh"
+  },
+  {
+    "route": "/study-in-india/cities/chennai-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/chennai-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/chhatarpur-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/chhatarpur-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/chhindwara-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/chhindwara-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/chittoor-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/chittoor-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/chittorgarh-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/chittorgarh-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/coimbatore-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/coimbatore-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/cooch-behar-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/cooch-behar-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/cuttack-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/cuttack-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/darbhanga-bihar",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/darbhanga-bihar"
+  },
+  {
+    "route": "/study-in-india/cities/darjeeling-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/darjeeling-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/dehradun-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/dehradun-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/delhi",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/delhi"
+  },
+  {
+    "route": "/study-in-india/cities/deoghar-jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/deoghar-jharkhand"
+  },
+  {
+    "route": "/study-in-india/cities/dhanbad-jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/dhanbad-jharkhand"
+  },
+  {
+    "route": "/study-in-india/cities/dharwad-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/dharwad-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/dibrugarh-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/dibrugarh-assam"
+  },
+  {
+    "route": "/study-in-india/cities/dimapur-nagaland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/dimapur-nagaland"
+  },
+  {
+    "route": "/study-in-india/cities/durg-chhattisgarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/durg-chhattisgarh"
+  },
+  {
+    "route": "/study-in-india/cities/east-sikkim-sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/east-sikkim-sikkim"
+  },
+  {
+    "route": "/study-in-india/cities/faridabad-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/faridabad-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/farmagudi-goa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/farmagudi-goa"
+  },
+  {
+    "route": "/study-in-india/cities/firozabad-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/firozabad-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/gandhinagar-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gandhinagar-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/gangtok-sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gangtok-sikkim"
+  },
+  {
+    "route": "/study-in-india/cities/ganjam-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ganjam-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/gautam-budh-nagar-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gautam-budh-nagar-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/ghaziabad-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ghaziabad-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/gorakhpur-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gorakhpur-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/greater-noida-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/greater-noida-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/gulbarga-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gulbarga-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/guna-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/guna-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/guntur-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/guntur-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/gurugram-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gurugram-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/guwahati-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/guwahati-assam"
+  },
+  {
+    "route": "/study-in-india/cities/gwalior-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/gwalior-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/haldwani-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/haldwani-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/hamirpur-himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/hamirpur-himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/hapur-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/hapur-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/haridwar-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/haridwar-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/hazaribagh-jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/hazaribagh-jharkhand"
+  },
+  {
+    "route": "/study-in-india/cities/hisar-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/hisar-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/hoshiarpur-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/hoshiarpur-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/howrah-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/howrah-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/hyderabad-telangana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/hyderabad-telangana"
+  },
+  {
+    "route": "/study-in-india/cities/imphal-east-manipur",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/imphal-east-manipur"
+  },
+  {
+    "route": "/study-in-india/cities/imphal-manipur",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/imphal-manipur"
+  },
+  {
+    "route": "/study-in-india/cities/imphal-west-manipur",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/imphal-west-manipur"
+  },
+  {
+    "route": "/study-in-india/cities/indore-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/indore-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/itanagar-arunachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/itanagar-arunachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/jabalpur-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jabalpur-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/jaipur-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jaipur-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/jalandhar-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jalandhar-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/jammu-jammu-and-kashmir",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jammu-jammu-and-kashmir"
+  },
+  {
+    "route": "/study-in-india/cities/jamnagar-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jamnagar-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/jamshedpur-jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jamshedpur-jharkhand"
+  },
+  {
+    "route": "/study-in-india/cities/jhajjar-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jhajjar-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/jhansi-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jhansi-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/jhunjhunu-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jhunjhunu-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/jodhpur-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jodhpur-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/jorhat-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/jorhat-assam"
+  },
+  {
+    "route": "/study-in-india/cities/junagadh-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/junagadh-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/junagarh-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/junagarh-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/kaithal-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kaithal-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/kalyani-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kalyani-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/kanchipuram-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kanchipuram-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/kangra-himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kangra-himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/kanpur-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kanpur-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/kapurthala-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kapurthala-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/karnal-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/karnal-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/khargone-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/khargone-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/kokrajhar-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kokrajhar-assam"
+  },
+  {
+    "route": "/study-in-india/cities/kolhapur-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kolhapur-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/kolkata-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kolkata-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/koraput-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/koraput-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/kota-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kota-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/kottayam-kerala",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kottayam-kerala"
+  },
+  {
+    "route": "/study-in-india/cities/kozhikode-kerala",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kozhikode-kerala"
+  },
+  {
+    "route": "/study-in-india/cities/krishna-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/krishna-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/kurnool-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kurnool-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/kurukshetra-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/kurukshetra-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/lakhimpur-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/lakhimpur-assam"
+  },
+  {
+    "route": "/study-in-india/cities/leh-ladakh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/leh-ladakh"
+  },
+  {
+    "route": "/study-in-india/cities/lucknow-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/lucknow-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/ludhiana-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ludhiana-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/mandi-gobindgarh-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mandi-gobindgarh-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/mandi-himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mandi-himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/mandya-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mandya-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/mangalore-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mangalore-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/mathura-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mathura-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/meerut-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/meerut-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/mehsana-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mehsana-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/mohali-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mohali-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/moradabad-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/moradabad-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/mumbai-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mumbai-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/mysore-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/mysore-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/nadia-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nadia-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/nadiad-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nadiad-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/nagaon-assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nagaon-assam"
+  },
+  {
+    "route": "/study-in-india/cities/nagpur-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nagpur-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/nainital-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nainital-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/nalanda-bihar",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nalanda-bihar"
+  },
+  {
+    "route": "/study-in-india/cities/namchi-sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/namchi-sikkim"
+  },
+  {
+    "route": "/study-in-india/cities/nashik-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/nashik-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/navi-mumbai-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/navi-mumbai-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/naya-raipur-chhattisgarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/naya-raipur-chhattisgarh"
+  },
+  {
+    "route": "/study-in-india/cities/new-delhi-delhi",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/new-delhi-delhi"
+  },
+  {
+    "route": "/study-in-india/cities/palamu-jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/palamu-jharkhand"
+  },
+  {
+    "route": "/study-in-india/cities/palwal-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/palwal-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/papum-pare-arunachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/papum-pare-arunachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/parganas-west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/parganas-west-bengal"
+  },
+  {
+    "route": "/study-in-india/cities/patiala-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/patiala-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/patna-bihar",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/patna-bihar"
+  },
+  {
+    "route": "/study-in-india/cities/pauri-garhwal-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/pauri-garhwal-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/perambalur-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/perambalur-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/pilani-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/pilani-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/pondicherry-puducherry",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/pondicherry-puducherry"
+  },
+  {
+    "route": "/study-in-india/cities/prayagraj-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/prayagraj-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/puducherry",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/puducherry"
+  },
+  {
+    "route": "/study-in-india/cities/pune-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/pune-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/puri-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/puri-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/raebareli-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/raebareli-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/raichur-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/raichur-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/raigad-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/raigad-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/raigarh-chhattisgarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/raigarh-chhattisgarh"
+  },
+  {
+    "route": "/study-in-india/cities/raipur-chhattisgarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/raipur-chhattisgarh"
+  },
+  {
+    "route": "/study-in-india/cities/rajamahendravaram-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/rajamahendravaram-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/rajkot-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/rajkot-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/ranchi-jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ranchi-jharkhand"
+  },
+  {
+    "route": "/study-in-india/cities/ri-bhoi-meghalaya",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ri-bhoi-meghalaya"
+  },
+  {
+    "route": "/study-in-india/cities/rohtak-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/rohtak-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/roorkee-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/roorkee-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/ropar-punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ropar-punjab"
+  },
+  {
+    "route": "/study-in-india/cities/rourkela-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/rourkela-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/sagar-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sagar-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/saharanpur-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/saharanpur-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/salem-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/salem-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/sambalpur-odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sambalpur-odisha"
+  },
+  {
+    "route": "/study-in-india/cities/satara-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/satara-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/satna-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/satna-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/sehore-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sehore-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/shillong-meghalaya",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/shillong-meghalaya"
+  },
+  {
+    "route": "/study-in-india/cities/shimla-himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/shimla-himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/shivamogga-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/shivamogga-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/shivpuri-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/shivpuri-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/sikar-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sikar-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/solan-himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/solan-himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/solapur-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/solapur-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/sonepat-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sonepat-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/sonipat-haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sonipat-haryana"
+  },
+  {
+    "route": "/study-in-india/cities/soreng-sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/soreng-sikkim"
+  },
+  {
+    "route": "/study-in-india/cities/south-sikkim-sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/south-sikkim-sikkim"
+  },
+  {
+    "route": "/study-in-india/cities/sri-city-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/sri-city-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/srinagar-jammu-and-kashmir",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/srinagar-jammu-and-kashmir"
+  },
+  {
+    "route": "/study-in-india/cities/surat-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/surat-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/thanjavur-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/thanjavur-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/thiruvananthapuram-kerala",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/thiruvananthapuram-kerala"
+  },
+  {
+    "route": "/study-in-india/cities/thrissur-kerala",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/thrissur-kerala"
+  },
+  {
+    "route": "/study-in-india/cities/tiruchirapalli-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/tiruchirapalli-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/tiruchirappalli-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/tiruchirappalli-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/tirunelveli-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/tirunelveli-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/tirupati-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/tirupati-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/tumkur-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/tumkur-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/udaipur-rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/udaipur-rajasthan"
+  },
+  {
+    "route": "/study-in-india/cities/udham-singh-nagar-uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/udham-singh-nagar-uttarakhand"
+  },
+  {
+    "route": "/study-in-india/cities/ujjain-madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/ujjain-madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/una-himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/una-himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/vadodara-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/vadodara-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/valsad-gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/valsad-gujarat"
+  },
+  {
+    "route": "/study-in-india/cities/varanasi-uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/varanasi-uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/vellore-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/vellore-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/vijayapura-karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/vijayapura-karnataka"
+  },
+  {
+    "route": "/study-in-india/cities/vijayawada-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/vijayawada-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/villupuram-tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/villupuram-tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/cities/visakhapatnam-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/visakhapatnam-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/vizianagaram-andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/vizianagaram-andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/cities/warangal-telangana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/warangal-telangana"
+  },
+  {
+    "route": "/study-in-india/cities/wardha-maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/wardha-maharashtra"
+  },
+  {
+    "route": "/study-in-india/cities/west-sikkim-sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/west-sikkim-sikkim"
+  },
+  {
+    "route": "/study-in-india/cities/west-tripura-tripura",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/cities/west-tripura-tripura"
+  },
+  {
+    "route": "/study-in-india/states/andaman-and-nicobar-islands",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/andaman-and-nicobar-islands"
+  },
+  {
+    "route": "/study-in-india/states/andhra-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/andhra-pradesh"
+  },
+  {
+    "route": "/study-in-india/states/arunachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/arunachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/states/assam",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/assam"
+  },
+  {
+    "route": "/study-in-india/states/bihar",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/bihar"
+  },
+  {
+    "route": "/study-in-india/states/chandigarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/chandigarh"
+  },
+  {
+    "route": "/study-in-india/states/chhattisgarh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/chhattisgarh"
+  },
+  {
+    "route": "/study-in-india/states/delhi",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/delhi"
+  },
+  {
+    "route": "/study-in-india/states/goa",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/goa"
+  },
+  {
+    "route": "/study-in-india/states/gujarat",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/gujarat"
+  },
+  {
+    "route": "/study-in-india/states/haryana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/haryana"
+  },
+  {
+    "route": "/study-in-india/states/himachal-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/himachal-pradesh"
+  },
+  {
+    "route": "/study-in-india/states/jammu-and-kashmir",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/jammu-and-kashmir"
+  },
+  {
+    "route": "/study-in-india/states/jharkhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/jharkhand"
+  },
+  {
+    "route": "/study-in-india/states/karnataka",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/karnataka"
+  },
+  {
+    "route": "/study-in-india/states/kerala",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/kerala"
+  },
+  {
+    "route": "/study-in-india/states/ladakh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/ladakh"
+  },
+  {
+    "route": "/study-in-india/states/madhya-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/madhya-pradesh"
+  },
+  {
+    "route": "/study-in-india/states/maharashtra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/maharashtra"
+  },
+  {
+    "route": "/study-in-india/states/manipur",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/manipur"
+  },
+  {
+    "route": "/study-in-india/states/meghalaya",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/meghalaya"
+  },
+  {
+    "route": "/study-in-india/states/mizoram",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/mizoram"
+  },
+  {
+    "route": "/study-in-india/states/nagaland",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/nagaland"
+  },
+  {
+    "route": "/study-in-india/states/odisha",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/odisha"
+  },
+  {
+    "route": "/study-in-india/states/puducherry",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/puducherry"
+  },
+  {
+    "route": "/study-in-india/states/punjab",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/punjab"
+  },
+  {
+    "route": "/study-in-india/states/rajasthan",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/rajasthan"
+  },
+  {
+    "route": "/study-in-india/states/sikkim",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/sikkim"
+  },
+  {
+    "route": "/study-in-india/states/tamil-nadu",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/tamil-nadu"
+  },
+  {
+    "route": "/study-in-india/states/telangana",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/telangana"
+  },
+  {
+    "route": "/study-in-india/states/tripura",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/tripura"
+  },
+  {
+    "route": "/study-in-india/states/uttar-pradesh",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/uttar-pradesh"
+  },
+  {
+    "route": "/study-in-india/states/uttarakhand",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/uttarakhand"
+  },
+  {
+    "route": "/study-in-india/states/west-bengal",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/states/west-bengal"
+  },
+  {
+    "route": "/study-in-india/universities",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities"
+  },
+  {
+    "route": "/study-in-india/universities/all-india-institute-of-medical-sciences-new-delhi",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/all-india-institute-of-medical-sciences-new-delhi"
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-management-ahmedabad",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/indian-institute-of-management-ahmedabad"
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-science",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/indian-institute-of-science"
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-bombay",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/indian-institute-of-technology-bombay"
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-delhi",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/indian-institute-of-technology-delhi"
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-kanpur",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/indian-institute-of-technology-kanpur"
+  },
+  {
+    "route": "/study-in-india/universities/indian-institute-of-technology-kharagpur",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/indian-institute-of-technology-kharagpur"
+  },
+  {
+    "route": "/study-in-india/universities/manipal-academy-of-higher-education",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/manipal-academy-of-higher-education"
+  },
+  {
+    "route": "/study-in-india/universities/national-institute-of-technology-tiruchirappalli",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-in-india/universities/national-institute-of-technology-tiruchirappalli"
+  },
+  {
+    "route": "/tools",
+    "status": 200,
+    "finalUrl": "https://unithink.in/tools"
+  },
+  {
+    "route": "/assessments",
+    "status": 200,
+    "finalUrl": "https://unithink.in/assessments"
+  },
+  {
+    "route": "/compare",
+    "status": 200,
+    "finalUrl": "https://unithink.in/compare"
+  },
+  {
+    "route": "/competency-assessment",
+    "status": 200,
+    "finalUrl": "https://unithink.in/competency-assessment"
+  },
+  {
+    "route": "/credits",
+    "status": 200,
+    "finalUrl": "https://unithink.in/credits"
+  },
+  {
+    "route": "/disclaimer",
+    "status": 200,
+    "finalUrl": "https://unithink.in/disclaimer"
+  },
+  {
+    "route": "/germany-summer-intake",
+    "status": 200,
+    "finalUrl": "https://unithink.in/germany-summer-intake"
+  },
+  {
+    "route": "/mba-admissions-india",
+    "status": 200,
+    "finalUrl": "https://unithink.in/mba-admissions-india"
+  },
+  {
+    "route": "/mba-in-bengaluru",
+    "status": 200,
+    "finalUrl": "https://unithink.in/mba-in-bengaluru"
+  },
+  {
+    "route": "/privacy",
+    "status": 200,
+    "finalUrl": "https://unithink.in/privacy"
+  },
+  {
+    "route": "/refund-policy",
+    "status": 200,
+    "finalUrl": "https://unithink.in/refund-policy"
+  },
+  {
+    "route": "/services/application-admission-support",
+    "status": 200,
+    "finalUrl": "https://unithink.in/services/application-admission-support"
+  },
+  {
+    "route": "/services/comprehensive-counselling",
+    "status": 200,
+    "finalUrl": "https://unithink.in/services/comprehensive-counselling"
+  },
+  {
+    "route": "/services/country-focused-admission-support",
+    "status": 200,
+    "finalUrl": "https://unithink.in/services/country-focused-admission-support"
+  },
+  {
+    "route": "/services/india-admission-guidance",
+    "status": 200,
+    "finalUrl": "https://unithink.in/services/india-admission-guidance"
+  },
+  {
+    "route": "/study-work-dubai",
+    "status": 200,
+    "finalUrl": "https://unithink.in/study-work-dubai"
+  },
+  {
+    "route": "/team/dr-sheelan-misra",
+    "status": 200,
+    "finalUrl": "https://unithink.in/team/dr-sheelan-misra"
+  },
+  {
+    "route": "/terms",
+    "status": 200,
+    "finalUrl": "https://unithink.in/terms"
+  },
+  {
+    "route": "/uk-january-intake",
+    "status": 200,
+    "finalUrl": "https://unithink.in/uk-january-intake"
+  },
+  {
+    "route": "/shortlist",
+    "status": 200,
+    "finalUrl": "https://unithink.in/shortlist"
+  }
+]

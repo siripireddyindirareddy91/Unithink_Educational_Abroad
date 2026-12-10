@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unithink — Free Tools &amp; Research Mentorship</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col justify-center py-16" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <div class="max-w-7xl mx-auto px-8 flex flex-col gap-16">
+    <!-- FREE TOOLS SECTION -->
+    <section class="flex flex-col gap-8">
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Explore your future</span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Three free ways to find your direction.</h1>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <a href="#happy-path" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+          <div class="flex flex-col gap-2">
+            <span class="self-start rounded-full bg-primary-container text-on-primary-container px-3 py-1 font-label text-label-sm">2 MIN</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Your Happy Path report</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Nine quick questions, a first direction for your career and where to study.</p>
+          </div>
+          <span class="font-label text-label-lg text-primary">Take the quiz →</span>
+        </a>
+
+        <a href="#dream-to-degree" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+          <div class="flex flex-col gap-2">
+            <span class="self-start rounded-full bg-secondary-container text-on-secondary-container px-3 py-1 font-label text-label-sm">8 CAREERS</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Dream to degree</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pick a dream and see the path, the exams, and your life in 20 years.</p>
+          </div>
+          <span class="font-label text-label-lg text-primary">Show me the way →</span>
+        </a>
+
+        <a href="#parents" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+          <div class="flex flex-col gap-2">
+            <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-3 py-1 font-label text-label-sm">FOR PARENTS</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Parents&#39; corner</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">How to help without pressure, questions to ask, and keeping your money safe.</p>
+          </div>
+          <span class="font-label text-label-lg text-primary">Read the guide →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- RESEARCH PAPER MENTORSHIP -->
+    <section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 flex flex-col gap-5">
+        <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-3.5 py-1 font-label text-label-md">NEW · RESEARCH PAPER MENTORSHIP</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Write a research paper that opens doors.</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          Universities, especially abroad, look for students who go beyond the syllabus. A research paper you wrote and can defend sets your application apart, in India too, and teaches you your subject deeply. You write it, in your own words. Dr. Sheelan and our mentors guide you every week and help you submit it to reputable journals and conferences.
+        </p>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>You write every word, no AI writing</li>
+          <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>One-to-one mentoring, every week</li>
+          <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>A mock viva so you can defend it</li>
+          <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>Help submitting, no guarantees</li>
+        </ul>
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#research-paper" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-3 font-label text-label-lg hover:bg-on-primary-container transition-colors">Explore research paper mentorship</a>
+          <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="font-label text-label-lg text-primary hover:underline">Book a free fit call →</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">Research paper · Draft 3</span>
+        <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">How do first-generation students choose a career?</p>
+        <div class="bg-surface-container-lowest border border-outline-variant rounded p-4 flex items-start gap-3">
+          <span class="material-symbols-outlined text-primary mt-0.5" aria-hidden="true">rate_review</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Mentor: “Strong question. Now add evidence from your survey here.”</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+
+</body></html>

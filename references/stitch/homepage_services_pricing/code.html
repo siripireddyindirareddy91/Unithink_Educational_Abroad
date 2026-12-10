@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unithink — Services &amp; Pricing Sections</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- SERVICES SECTION -->
+  <section class="bg-surface py-16 border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col gap-10">
+      <div class="flex flex-col gap-2 max-w-2xl">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Where are you headed?</span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Every happy path starts with one clear step.</h1>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <a href="#career-clarity" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">For students and professionals</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Career clarity</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Not sure what fits you? A short quiz gives you a first direction.</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary">Find my direction <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></span>
+        </a>
+
+        <a href="#india" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">For students and parents</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Study in India</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">See which colleges past ranks like yours reached.</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary">Predict my colleges <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></span>
+        </a>
+
+        <a href="#abroad" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">For students, parents and professionals</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Study abroad</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Countries that may suit you, with costs in rupees.</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary">Find my country <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></span>
+        </a>
+      </div>
+
+      <div class="bg-secondary text-on-secondary rounded-xl p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-secondary">Planning to study abroad? See where your dream can take you.</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-secondary/90">Pick a subject: engineering, data, business, science or healthcare. See countries with costs and work rights.</p>
+        </div>
+        <a href="#abroad-guide" class="inline-flex items-center gap-2 rounded bg-surface-container-lowest text-on-surface px-6 py-3 font-label text-label-lg hover:bg-surface-container-low shrink-0">
+          <span>Open the visual guide</span>
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">public</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section class="bg-surface-container-lowest py-16 flex-1">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col gap-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Plans &amp; prices</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Three ways we help.</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">Every plan has a fixed price on the page, and the first call is free.</p>
+        </div>
+        <a href="../conversion-flows-desktop/ConversionFlowsDesktop.html" class="font-label text-label-lg text-primary hover:underline">Not sure which? Start with a free call →</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <article class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-6 h-full">
+          <header class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">Class 9 to professionals</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Not sure what to study?</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">A Career Clarity Session: assessment, a 1:1 with a senior counsellor and a written plan.</p>
+          </header>
+          <div class="pt-4 border-t border-outline-variant flex flex-col gap-1">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tabular-nums">₹3,500 + GST</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">per session</span>
+          </div>
+          <footer>
+            <a href="#career-clarity" class="inline-flex items-center justify-center w-full rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-3 font-label text-label-lg hover:border-primary hover:text-primary transition-colors">See the session →</a>
+          </footer>
+        </article>
+
+        <article class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-6 h-full">
+          <header class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">Colleges in India</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Study in India</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">The right course and college, and a smooth admission through one cycle.</p>
+          </header>
+          <div class="pt-4 border-t border-outline-variant flex flex-col gap-1">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tabular-nums">₹25,000 + GST</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">per admission cycle</span>
+          </div>
+          <footer>
+            <a href="#india" class="inline-flex items-center justify-center w-full rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-3 font-label text-label-lg hover:border-primary hover:text-primary transition-colors">See India plans →</a>
+          </footer>
+        </article>
+
+        <article class="bg-surface border-2 border-primary rounded-md p-6 flex flex-col justify-between gap-6 h-full">
+          <header class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Universities abroad</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Study abroad</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Country shortlist, applications, SOP and visa readiness, with one counsellor throughout.</p>
+          </header>
+          <div class="pt-4 border-t border-outline-variant flex flex-col gap-1">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tabular-nums">From ₹48,500 + GST</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">per intake</span>
+          </div>
+          <footer>
+            <a href="#abroad" class="inline-flex items-center justify-center w-full rounded bg-primary text-on-primary px-5 py-3 font-label text-label-lg hover:bg-on-primary-container transition-colors">See abroad plans →</a>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+
+</body></html>

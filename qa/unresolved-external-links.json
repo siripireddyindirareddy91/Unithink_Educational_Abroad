@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://www.uoguelph.ca/admission/undergraduate/international/requirements",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/canada/universities/university-of-guelph"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.educationinireland.com/en/how-do-i-apply-/get-your-student-visa/for-higher-education/working-while-studying.html",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/ireland/part-time-work"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.ncirl.ie/",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/ireland/universities/national-college-of-ireland-dublin"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.ncirl.ie/Students/International/Your-Country/India",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/ireland/universities/national-college-of-ireland-dublin"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.ncirl.ie/Students/International/Fees-and-Funding/Fees",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/ireland/universities/national-college-of-ireland-dublin"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.ncirl.ie/international-scholarships",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/ireland/universities/national-college-of-ireland-dublin"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.ncirl.ie/how-to-apply-international",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/ireland/universities/national-college-of-ireland-dublin"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/singapore/scholarships"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://ethz.ch/en/studies/international/after-admission/immigration/visa.html",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/switzerland/cost-of-studying",
+      "/study-abroad/switzerland/student-visa"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://ethz.ch/en/studies/international/after-arrival/employment/non-eu.html",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/switzerland/part-time-work"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/switzerland/scholarships"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/10872/ma-international-relations-standard/all-content/POLI72000",
+    "getStatus": 404,
+    "sourcePages": [
+      "/study-abroad/uk/cost-of-studying"
+    ],
+    "presentInPreEnhancementSource": true
+  },
+  {
+    "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
+    "getStatus": 500,
+    "sourcePages": [
+      "/study-abroad/united-arab-emirates/student-visa"
+    ],
+    "presentInPreEnhancementSource": true
+  }
+]

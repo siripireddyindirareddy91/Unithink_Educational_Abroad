@@ -1,0 +1,1239 @@
+[
+  {
+    "screen": "career_clarity_desktop",
+    "file": "career_clarity_desktop/code.html",
+    "sha256": "2618a01b4382e2b70105178e8ab3366b68038d8a46c09564f609c6c1c6abee4f",
+    "title": "Career Clarity Session — Unithink Education International",
+    "headings": [
+      "Discover the career that feels like you.",
+      "Talk to a senior counsellor.",
+      "Every family comes with a dream. We help you see it clearly.",
+      "Career Clarity Plan",
+      "Three steps, one counsellor.",
+      "Guided by Dr. Sheelan Misra.",
+      "₹3,500 + 18% GST · ₹4,130 in total"
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY",
+        "alt": "Dr. Sheelan Misra"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "#plans",
+      "#research",
+      "#tools",
+      "../login-desktop/LoginDesktop.html",
+      "#book",
+      "#book",
+      "#quiz",
+      "#assessment",
+      "#happy-path",
+      "#book",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "career_clarity_mobile",
+    "file": "career_clarity_mobile/code.html",
+    "sha256": "b7292322ea20647fd7f6529145e72d575da41c767b758dd93f3fcee7bb33cc3e",
+    "title": "Career Clarity — Mobile",
+    "headings": [
+      "Discover the career that feels like you.",
+      "Career Clarity Plan",
+      "₹3,500 + 18% GST · ₹4,130 total"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "#book",
+      "#book",
+      "#quiz",
+      "#book",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "conversion_booking_flows_desktop",
+    "file": "conversion_booking_flows_desktop/code.html",
+    "sha256": "9966792df8510f814b7712de277b41436168edd3a8273618aefef90790f29a2c",
+    "title": "Book a Free Call & Conversion Flows — Unithink Education International",
+    "headings": [
+      "Start your happy path with a free call.",
+      "Book a free call",
+      "Thank you. A Unithink counsellor will call you back.",
+      "Ask about a fixed-price plan",
+      "Direct WhatsApp counsellor line",
+      "Your profile is with a senior counsellor."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../login-desktop/LoginDesktop.html",
+      "ConversionFlowsDesktop.html",
+      "https://wa.me/918826165189?text=Hi%20Unithink%2C%20I%20would%20like%20to%20talk%20to%20a%20counsellor.",
+      "../happy-path-quiz/HappyPathQuiz.html",
+      "https://wa.me/918826165189",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "https://wa.me/918826165189?text=Hi%20Unithink%2C%20I%20would%20like%20to%20talk%20to%20a%20counsellor.",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer"
+    ]
+  },
+  {
+    "screen": "desktop_homepage_full_page",
+    "file": "desktop_homepage_full_page/code.html",
+    "sha256": "ba500f073ea320c616f856bddb5c5ade57b553a051a499d22dfbbadfda95bd5b",
+    "title": "Unithink Education International — Find Your Happy Path",
+    "headings": [
+      "Find your happy path.",
+      "What skin in the game means here.",
+      "Every happy path starts with one clear step.",
+      "Three ways we help.",
+      "Three free ways to find your direction.",
+      "Write a research paper that opens doors.",
+      "Four steps. One Unithink contact. Throughout.",
+      "Families who found their happy path.",
+      "Counselling rooms, fairs and university visits.",
+      "Start your happy path with a free call.",
+      "Questions families ask"
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY",
+        "alt": "Dr. Sheelan Misra, Founder and CEO of Unithink"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48",
+        "alt": "Unithink senior counsellor guiding a student and parents"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY",
+        "alt": "Dr. Sheelan Misra, Founder & CEO"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrAG7cuDkLeC7YkJ_MQXXoTQcqzdZdxWuf48MlPG5U0kqMCSO8ozCgoX01Fg_V1cGoRZ4Bith3mR2A9_VodVBClbiruSrvZLLe2RJe0ZGsLwoNkRGku_lU1Z7Pgol5uTPt_42QXZONra3U7uQr9N02XxlEswHja067y1siBGzc-iaQJJUIHju9A8NjAkbQbxqtMGDzjDK3pJrwp4VHtaX30pT9Up5iKPoAMsKxKQQGWqKUEgC7e-2pHCrL4ii6eprNg",
+        "alt": "Counselling session with a US university"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrAD_JUlXQ__IxtKWDtmtlnrgru-LZLBwPdUg9LyyAD93n3AU-cnHVm5WhRghWn5--EtEGvO1Qsoy4q8mZ9Okxm4MVpvBKYfiNF4CqX86OpI21BikcsyR5oqgIdflAQvXIq_VjvOvB56EcB4nJCy8_YFoDOw2kkwIHwIHybNwHwh7YlqtI2ZBFJZSMGQiZ7sJ3-VsjHZmneh6KE4ZKSs_F5vnqSyrJcLTZi8XzeM0G9YvFUAgrI89iJqWJft8j__IYXEyUMP",
+        "alt": "Student counselling session in Bihar"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCy3HWmTuWS_65dA0AlL4c1ZcPg0SZfoXa86cLN-nhimfySrVLOKl5IcQEcKi9UZQa5oNrQ0uShD6aYC-fvdHTB_gwMpH3vbrAKDlP9CAgJdOyElaaoXpgPcbZPBqSYtdH1f8BxHnbxljo1K8WTfNkMmxiOIJX7daCkTpBbvziXW_9EH2N4uSB5Xo-lVD3PjgtUkTQChxX5eGPjLDqq8YsWKJ8pTHGPMU5erBRVUNn_lM-z6jNvdcWNVL4Mds-kTw",
+        "alt": "SAS analytics training session"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCPKu4gaMFnJMiPOc79kviLknjJcw5yad2eYSZvWtWXBHbIyLEUZmNN8-7x8e1pf6AaYjMNqcrWgP_hlEzYjEJd3Ot6aCVlBmgg-wG8Zn3rzbv8H1DzaJPmRffhoZPVlTcIVvdPraJADJqwRfdWkk5ZVLOyix0dBqGqYV4rYjSksxrlxlDVuws7tTXekZELR_EteUzl8-qqXU2mJyzcSyKmL7N9gXYcIwykv2Q3B7LSoai1EfJ9aGblRK9Bl48",
+        "alt": "Dr. Sheelan Misra at the TIA summit"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#top",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#plans",
+      "#research-paper",
+      "#free-tools",
+      "../guides/Guides.html",
+      "../journal/Journal.html",
+      "../parents-corner/ParentsCorner.html",
+      "../happy-path-quiz/HappyPathQuiz.html",
+      "#shortlist",
+      "#shortlist",
+      "../login-desktop/LoginDesktop.html",
+      "#book",
+      "#india",
+      "#book",
+      "../happy-path-quiz/HappyPathQuiz.html",
+      "#founder",
+      "#book",
+      "#book",
+      "#team",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#abroad",
+      "#book",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "../happy-path-quiz/HappyPathQuiz.html",
+      "#dream-to-degree",
+      "../parents-corner/ParentsCorner.html",
+      "#research-paper",
+      "#book",
+      "#book",
+      "#book",
+      "#stories",
+      "#gallery",
+      "https://wa.me/918826165189",
+      "#review",
+      "#instagram",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#plans",
+      "#research-paper",
+      "#free-tools",
+      "#book",
+      "https://wa.me/918826165189",
+      "../happy-path-quiz/HappyPathQuiz.html",
+      "../parents-corner/ParentsCorner.html",
+      "../guides/Guides.html",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "dream_to_degree_career_explorer",
+    "file": "dream_to_degree_career_explorer/code.html",
+    "sha256": "763ea89247f5024c96c552189762d513993a2fd5f76116013a5c4354c546839a",
+    "title": "Dream to Degree — Unithink Education International",
+    "headings": [
+      "I want to become… show me the way.",
+      "Doctor",
+      "Engineer",
+      "Data scientist",
+      "Designer",
+      "Lawyer",
+      "Psychologist",
+      "Architect",
+      "Chartered accountant",
+      "The path to becoming a doctor."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../happy-path-quiz/HappyPathQuiz.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html"
+    ]
+  },
+  {
+    "screen": "free_tools_calculators_mobile",
+    "file": "free_tools_calculators_mobile/code.html",
+    "sha256": "d6d72fdc6c8088f13d6a4b2eb1dfdfe136bf58a461f56ef007734accc452395a",
+    "title": "Free Tools & Calculators — Mobile",
+    "headings": [
+      "Plan with real numbers.",
+      "Career assessment",
+      "College predictor (India)",
+      "Admit chance predictor",
+      "Cost & Loan EMI calculators"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "../tool-career-assessment/ToolCareerAssessment.html",
+      "../tool-college-predictor/ToolCollegePredictor.html",
+      "../tool-admit-predictor/ToolAdmitPredictor.html",
+      "../tool-cost-emi-calculators/ToolCostEmiCalculators.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "free_tools_landing",
+    "file": "free_tools_landing/code.html",
+    "sha256": "794ecfdb7e6269349f9f8cf2d183a765a5f50db7f925f346d5385414dcb75408",
+    "title": "Free Tools — Unithink Education International",
+    "headings": [
+      "Plan with real numbers before you talk to anyone.",
+      "What should I study?",
+      "Where can I get in?",
+      "What will it cost?"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "FreeToolsLanding.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../tool-career-assessment/ToolCareerAssessment.html",
+      "../tool-career-profile/ToolCareerProfile.html",
+      "../tool-college-predictor/ToolCollegePredictor.html",
+      "../tool-admit-predictor/ToolAdmitPredictor.html",
+      "../tool-profile-evaluation/ToolProfileEvaluation.html",
+      "../tool-cost-emi-calculators/ToolCostEmiCalculators.html",
+      "../tool-cost-emi-calculators/ToolCostEmiCalculators.html#emi"
+    ]
+  },
+  {
+    "screen": "gallery_lightbox",
+    "file": "gallery_lightbox/code.html",
+    "sha256": "b7d78cf760f76de3b2a32840a7842b2543ff369f23f9670721788394fdce16c2",
+    "title": "Gallery — Unithink Education International",
+    "headings": [
+      "Every fair, seminar and session.",
+      "Counselling session with a US university",
+      "Student counselling session in Bihar",
+      "SAS analytics training session",
+      "Dr. Sheelan Misra at the TIA summit"
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrAG7cuDkLeC7YkJ_MQXXoTQcqzdZdxWuf48MlPG5U0kqMCSO8ozCgoX01Fg_V1cGoRZ4Bith3mR2A9_VodVBClbiruSrvZLLe2RJe0ZGsLwoNkRGku_lU1Z7Pgol5uTPt_42QXZONra3U7uQr9N02XxlEswHja067y1siBGzc-iaQJJUIHju9A8NjAkbQbxqtMGDzjDK3pJrwp4VHtaX30pT9Up5iKPoAMsKxKQQGWqKUEgC7e-2pHCrL4ii6eprNg",
+        "alt": "Counselling session with a US university"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrAD_JUlXQ__IxtKWDtmtlnrgru-LZLBwPdUg9LyyAD93n3AU-cnHVm5WhRghWn5--EtEGvO1Qsoy4q8mZ9Okxm4MVpvBKYfiNF4CqX86OpI21BikcsyR5oqgIdflAQvXIq_VjvOvB56EcB4nJCy8_YFoDOw2kkwIHwIHybNwHwh7YlqtI2ZBFJZSMGQiZ7sJ3-VsjHZmneh6KE4ZKSs_F5vnqSyrJcLTZi8XzeM0G9YvFUAgrI89iJqWJft8j__IYXEyUMP",
+        "alt": "Student counselling session in Bihar"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCy3HWmTuWS_65dA0AlL4c1ZcPg0SZfoXa86cLN-nhimfySrVLOKl5IcQEcKi9UZQa5oNrQ0uShD6aYC-fvdHTB_gwMpH3vbrAKDlP9CAgJdOyElaaoXpgPcbZPBqSYtdH1f8BxHnbxljo1K8WTfNkMmxiOIJX7daCkTpBbvziXW_9EH2N4uSB5Xo-lVD3PjgtUkTQChxX5eGPjLDqq8YsWKJ8pTHGPMU5erBRVUNn_lM-z6jNvdcWNVL4Mds-kTw",
+        "alt": "SAS analytics training session"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCPKu4gaMFnJMiPOc79kviLknjJcw5yad2eYSZvWtWXBHbIyLEUZmNN8-7x8e1pf6AaYjMNqcrWgP_hlEzYjEJd3Ot6aCVlBmgg-wG8Zn3rzbv8H1DzaJPmRffhoZPVlTcIVvdPraJADJqwRfdWkk5ZVLOyix0dBqGqYV4rYjSksxrlxlDVuws7tTXekZELR_EteUzl8-qqXU2mJyzcSyKmL7N9gXYcIwykv2Q3B7LSoai1EfJ9aGblRK9Bl48",
+        "alt": "Dr. Sheelan Misra at the TIA summit"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48",
+        "alt": "Counselling session lightbox"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html"
+    ]
+  },
+  {
+    "screen": "guides_search_listing_detail",
+    "file": "guides_search_listing_detail/code.html",
+    "sha256": "55d25fc16cb36e7881f16c93eaf7b2bb0ef4155d4c98aa0d7b6e46a58f9be4e1",
+    "title": "Guides — Unithink Education International",
+    "headings": [
+      "The questions families ask us, answered honestly.",
+      "How do I write a statement of purpose that gets noticed?",
+      "How does the German blocked account work, step by step?",
+      "How many universities should I apply to, and how do I shortlist?",
+      "How do I write a statement of purpose that gets noticed?"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#",
+      "#"
+    ]
+  },
+  {
+    "screen": "happy_path_quiz_report",
+    "file": "happy_path_quiz_report/code.html",
+    "sha256": "b0f5fa12e2a69e578921be9fbf719c837336abe0422cd0d9f811479a34b2519f",
+    "title": "Happy Path Quiz — Unithink Education International",
+    "headings": [
+      "Your Happy Path report."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "#book",
+      "../career-clarity-desktop/CareerClarityDesktop.html#book",
+      "../guides/Guides.html"
+    ]
+  },
+  {
+    "screen": "homepage_counselling_process_student_stories",
+    "file": "homepage_counselling_process_student_stories/code.html",
+    "sha256": "6ddc7de73aa2970065b3729098e1381a64699b37f9f68274c306f7fcb6639daf",
+    "title": "Unithink — Counselling Process & Student Stories",
+    "headings": [
+      "Four steps. One Unithink contact. Throughout.",
+      "Understand",
+      "Plan",
+      "Apply",
+      "Arrive",
+      "Families who found their happy path."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#stories"
+    ]
+  },
+  {
+    "screen": "homepage_first_viewport_hero",
+    "file": "homepage_first_viewport_hero/code.html",
+    "sha256": "6c534937824236b67b64c7ba53ea70b884c91bc8459eaa99e288e7cc0cd8e478",
+    "title": "Unithink — First Viewport & Hero",
+    "headings": [
+      "Find your happy path."
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY",
+        "alt": "Dr. Sheelan Misra"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48",
+        "alt": "Unithink senior counsellor guiding a student and parents"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#top",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#plans",
+      "#research-paper",
+      "#free-tools",
+      "../login-desktop/LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#india",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#happy-path",
+      "#team"
+    ]
+  },
+  {
+    "screen": "homepage_free_tools_research_mentorship",
+    "file": "homepage_free_tools_research_mentorship/code.html",
+    "sha256": "4967ca4103f21b89e3daf59b303bb37e0287012ded7f5ea29d22ae750d03598a",
+    "title": "Unithink — Free Tools & Research Mentorship",
+    "headings": [
+      "Three free ways to find your direction.",
+      "Your Happy Path report",
+      "Dream to degree",
+      "Parents' corner",
+      "Write a research paper that opens doors."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#happy-path",
+      "#dream-to-degree",
+      "#parents",
+      "#research-paper",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html"
+    ]
+  },
+  {
+    "screen": "homepage_gallery_consultation_faqs_footer",
+    "file": "homepage_gallery_consultation_faqs_footer/code.html",
+    "sha256": "ee1563180048cc08c9b68a879fd92aabbc82d8957c1637f1e329d7dbb779c36e",
+    "title": "Unithink — Gallery, Consultation, FAQs & Footer",
+    "headings": [
+      "Counselling rooms, fairs and university visits.",
+      "Counselling session with a US university",
+      "Student counselling session in Bihar",
+      "SAS analytics training session",
+      "Dr. Sheelan Misra at the TIA summit",
+      "Start your happy path with a free call.",
+      "Questions families ask"
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrAG7cuDkLeC7YkJ_MQXXoTQcqzdZdxWuf48MlPG5U0kqMCSO8ozCgoX01Fg_V1cGoRZ4Bith3mR2A9_VodVBClbiruSrvZLLe2RJe0ZGsLwoNkRGku_lU1Z7Pgol5uTPt_42QXZONra3U7uQr9N02XxlEswHja067y1siBGzc-iaQJJUIHju9A8NjAkbQbxqtMGDzjDK3pJrwp4VHtaX30pT9Up5iKPoAMsKxKQQGWqKUEgC7e-2pHCrL4ii6eprNg",
+        "alt": "Counselling session with a US university"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrAD_JUlXQ__IxtKWDtmtlnrgru-LZLBwPdUg9LyyAD93n3AU-cnHVm5WhRghWn5--EtEGvO1Qsoy4q8mZ9Okxm4MVpvBKYfiNF4CqX86OpI21BikcsyR5oqgIdflAQvXIq_VjvOvB56EcB4nJCy8_YFoDOw2kkwIHwIHybNwHwh7YlqtI2ZBFJZSMGQiZ7sJ3-VsjHZmneh6KE4ZKSs_F5vnqSyrJcLTZi8XzeM0G9YvFUAgrI89iJqWJft8j__IYXEyUMP",
+        "alt": "Student counselling session in Bihar"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCy3HWmTuWS_65dA0AlL4c1ZcPg0SZfoXa86cLN-nhimfySrVLOKl5IcQEcKi9UZQa5oNrQ0uShD6aYC-fvdHTB_gwMpH3vbrAKDlP9CAgJdOyElaaoXpgPcbZPBqSYtdH1f8BxHnbxljo1K8WTfNkMmxiOIJX7daCkTpBbvziXW_9EH2N4uSB5Xo-lVD3PjgtUkTQChxX5eGPjLDqq8YsWKJ8pTHGPMU5erBRVUNn_lM-z6jNvdcWNVL4Mds-kTw",
+        "alt": "SAS analytics training session"
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCPKu4gaMFnJMiPOc79kviLknjJcw5yad2eYSZvWtWXBHbIyLEUZmNN8-7x8e1pf6AaYjMNqcrWgP_hlEzYjEJd3Ot6aCVlBmgg-wG8Zn3rzbv8H1DzaJPmRffhoZPVlTcIVvdPraJADJqwRfdWkk5ZVLOyix0dBqGqYV4rYjSksxrlxlDVuws7tTXekZELR_EteUzl8-qqXU2mJyzcSyKmL7N9gXYcIwykv2Q3B7LSoai1EfJ9aGblRK9Bl48",
+        "alt": "Dr. Sheelan Misra at the TIA summit"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#gallery",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#plans",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#happy-path",
+      "#parents",
+      "#guides",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer"
+    ]
+  },
+  {
+    "screen": "homepage_services_pricing",
+    "file": "homepage_services_pricing/code.html",
+    "sha256": "766c11b6776b14839143a90669ba75a261d482a1694939c4cf12292f65c66b23",
+    "title": "Unithink — Services & Pricing Sections",
+    "headings": [
+      "Every happy path starts with one clear step.",
+      "Career clarity",
+      "Study in India",
+      "Study abroad",
+      "Three ways we help."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#abroad-guide",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#career-clarity",
+      "#india",
+      "#abroad"
+    ]
+  },
+  {
+    "screen": "journal_policy_updates_detail",
+    "file": "journal_policy_updates_detail/code.html",
+    "sha256": "46c9c19e136b924f5f055028e2170ee3110f1a636956518a3f01fe063dd944a3",
+    "title": "Journal — Unithink Education International",
+    "headings": [
+      "What is changing, and what it means for you.",
+      "UK Graduate visa: what the move to 18 months means for you",
+      "Canada 2026: master’s and PhD students no longer need a PAL",
+      "US student visa: why your social media settings now matter",
+      "Australia 2026: more places for new international students"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html"
+    ]
+  },
+  {
+    "screen": "login_selection_desktop",
+    "file": "login_selection_desktop/code.html",
+    "sha256": "18997f6cc807389d376c9fb1ca4ef96417c5c8fdba8e0c8a06a503d287a53743",
+    "title": "Log in — Unithink Education International",
+    "headings": [
+      "Who are you?",
+      "I'm a student or parent",
+      "I'm a referral partner"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../student-portal-desktop/StudentPortalDesktop.html",
+      "../referral-partner-desktop/ReferralPartnerDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../referral-partner-desktop/ReferralPartnerDesktop.html",
+      "https://wa.me/918826165189?text=Hi%20Unithink%2C%20I%20need%20help%20logging%20in.",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "https://wa.me/918826165189",
+      "../parents-corner/ParentsCorner.html",
+      "../our-team/OurTeam.html",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer"
+    ]
+  },
+  {
+    "screen": "mobile_homepage",
+    "file": "mobile_homepage/code.html",
+    "sha256": "7b0089cbaaa7fa7e196eb2be983cddf118792f78cb50720b1948dc483ab075d2",
+    "title": "Unithink — Mobile Homepage",
+    "headings": [
+      "Find your happy path.",
+      "Three ways we help.",
+      "Start with a free call."
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCHug3ozpfqAWcE5xmg0V7lpmfeYX6WSOhpdYZ-u-Rm2W11QXBgWVu5wCVd7ElEBxZNHNFZws7yuk-IqVuI33a254KKp2H3HceU5-84EsVZgTewYxzRvUtTAXWmbQIJPIded2n7jDTl8rykiBil7KZaukRsn3MqfDnscJErc5LlqPcu93qadpKBxrwA3Q5xisdqOm9Kg1PGohwZ-l5JYGLUDojr2p7W75IZe1GcwPuUgh9rFupmsbSI5qI",
+        "alt": "Unithink counselling session"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#top",
+      "#book",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#plans",
+      "#research-paper",
+      "#free-tools",
+      "#parents",
+      "#india",
+      "#book",
+      "#happy-path",
+      "#book",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "my_unithink_student_portal_desktop",
+    "file": "my_unithink_student_portal_desktop/code.html",
+    "sha256": "3790c779a9f5acb53bb7d39cae6ce7f0ea823420d43adf6256723f077db44d2d",
+    "title": "My Unithink Student Portal — Unithink Education International",
+    "headings": [
+      "Welcome.",
+      "Being assigned",
+      "What to do now",
+      "Sessions and appointments",
+      "Illustrative application tracker (Demo)",
+      "Document checklist",
+      "Fee & GST receipts (Demo)",
+      "Share Unithink with a classmate"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../login-desktop/LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../login-desktop/LoginDesktop.html",
+      "https://wa.me/918826165189?text=Hi%20Unithink%2C%20I%20have%20a%20question%20from%20My%20Unithink.",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer"
+    ]
+  },
+  {
+    "screen": "our_team_leadership_advisory",
+    "file": "our_team_leadership_advisory/code.html",
+    "sha256": "d5d4da5b362af683ae5731561e0b2548ff5a4c23b486d1ec7b1ee450ebd4a02b",
+    "title": "Our Team — Unithink Education International",
+    "headings": [
+      "The people behind Unithink.",
+      "Dr. Sheelan Misra"
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY",
+        "alt": "Dr. Sheelan Misra"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html"
+    ]
+  },
+  {
+    "screen": "parents_corner",
+    "file": "parents_corner/code.html",
+    "sha256": "138a3dfaa7ffc95b01f3468434d5af5f9d76220896f86abc91eb431c705ed12d",
+    "title": "Parents' Corner — Unithink Education International",
+    "headings": [
+      "Your child's dream, your peace of mind.",
+      "Listen first",
+      "Share the decision",
+      "Look at the whole picture",
+      "Keep options open",
+      "Six questions worth asking.",
+      "Walk away if you hear this.",
+      "Keeping your money safe."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../tool-cost-emi-calculators/ToolCostEmiCalculators.html",
+      "../tool-cost-emi-calculators/ToolCostEmiCalculators.html#emi"
+    ]
+  },
+  {
+    "screen": "plans_prices_desktop",
+    "file": "plans_prices_desktop/code.html",
+    "sha256": "3f8800c7be97ee7ac3f12f6cf09e564654a02cf68ee119595a229645548317eb",
+    "title": "Plans & Prices — Unithink Education International",
+    "headings": [
+      "Find the plan that fits where you are.",
+      "Not sure what to study?",
+      "Compare what is included."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../login-desktop/LoginDesktop.html",
+      "#book",
+      "#book",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "#book",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "#book",
+      "#book",
+      "../homepage-desktop/HomepageDesktop.html#book",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "plans_prices_mobile",
+    "file": "plans_prices_mobile/code.html",
+    "sha256": "e9c88aa9dd59dd91269d30d1426ef79d9e3a2b69e21456674098000cc2db0b4b",
+    "title": "Plans & Prices — Mobile",
+    "headings": [
+      "Fixed prices. First call free.",
+      "Career Clarity Session",
+      "Comprehensive Counselling",
+      "India Admission Guidance",
+      "Application & Admission Support",
+      "Country-Focused Support"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "portal_partner_booking_mobile",
+    "file": "portal_partner_booking_mobile/code.html",
+    "sha256": "4bcf8c376e21500fab2007ade82cac00665bbf6207ec80f050968be44f84b698",
+    "title": "Portal, Partner & Booking (Mobile) — Unithink Education International",
+    "headings": [
+      "Who are you?",
+      "I'm a student or parent",
+      "I'm a referral partner",
+      "Your advisor & next steps",
+      "Book a free call"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../student-portal-desktop/StudentPortalDesktop.html",
+      "../referral-partner-desktop/ReferralPartnerDesktop.html",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "portal_partner_booking_tablet",
+    "file": "portal_partner_booking_tablet/code.html",
+    "sha256": "c487b2522d7cda3c0f21a11119cb9eb605eac1c60aad12b31011226648ec1e73",
+    "title": "Portal, Partner & Booking (Tablet) — Unithink Education International",
+    "headings": [
+      "Who are you?",
+      "I'm a student or parent",
+      "I'm a referral partner",
+      "Welcome. Your next steps & advisor",
+      "Start your happy path with a free call."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-tablet/HomepageTablet.html",
+      "../login-desktop/LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../student-portal-desktop/StudentPortalDesktop.html",
+      "../referral-partner-desktop/ReferralPartnerDesktop.html",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "referral_partner_dashboard_desktop",
+    "file": "referral_partner_dashboard_desktop/code.html",
+    "sha256": "1aaaed01357e932a9c3ec7e8551d9fcec5b2c574fddf4e502b58be301e5f38c4",
+    "title": "Referral Partner Dashboard — Unithink Education International",
+    "headings": [
+      "Hello.",
+      "Referred student progress (Demo sample)",
+      "Share something useful, get credit for it",
+      "Know someone who needs a clear path?"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../login-desktop/LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../login-desktop/LoginDesktop.html",
+      "https://wa.me/918826165189",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer"
+    ]
+  },
+  {
+    "screen": "research_paper_mentorship_desktop",
+    "file": "research_paper_mentorship_desktop/code.html",
+    "sha256": "f13f3b976c8504efdac7ea0fbb7c0f707ee761b01ebf36079ff20b66d554445f",
+    "title": "Research Paper Mentorship — Unithink Education International",
+    "headings": [
+      "Your research paper. Your words. Our mentorship.",
+      "You write",
+      "We mentor",
+      "You defend",
+      "We help submit",
+      "Why universities value a research paper, especially abroad.",
+      "Six steps, about 8 to 12 weeks.",
+      "Honest research is the only kind that helps you."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../login-desktop/LoginDesktop.html",
+      "#book",
+      "#book",
+      "#timeline",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer"
+    ]
+  },
+  {
+    "screen": "research_paper_mentorship_mobile",
+    "file": "research_paper_mentorship_mobile/code.html",
+    "sha256": "2ddd7ba8c959f819c8045c940039c1a399b74e4daf7f1c6e80a3469b3bdbfdce",
+    "title": "Research Paper Mentorship — Mobile",
+    "headings": [
+      "Your research paper. Your words. Our mentorship.",
+      "Six steps (8–12 weeks)",
+      "Book a 20-min free fit call"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "#book",
+      "#book",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "reusable_global_components",
+    "file": "reusable_global_components/code.html",
+    "sha256": "872ab6ea1d7daa197c0a364acca66c19272d2574d797cf168ac17949f461a8ea",
+    "title": "Unithink — Reusable Global Components",
+    "headings": [
+      "Unithink Global Component Library",
+      "1. Desktop Header",
+      "2. Primary & Secondary Buttons",
+      "3. Floating WhatsApp Contact",
+      "4. Sticky Mobile CTA Bar"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": []
+  },
+  {
+    "screen": "student_stories",
+    "file": "student_stories/code.html",
+    "sha256": "732c1cec7a83000dfebd1a483898a7ccf7fb2c90d9a9bbc050a99da96377260a",
+    "title": "Student Stories — Unithink Education International",
+    "headings": [
+      "Families who found their path."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html"
+    ]
+  },
+  {
+    "screen": "study_abroad_desktop",
+    "file": "study_abroad_desktop/code.html",
+    "sha256": "1951d6ce73e2be5f8124e678c1228ceba229515bbd3878dcf4ea32eef56d51f1",
+    "title": "Study Abroad — Unithink Education International",
+    "headings": [
+      "The whole world is open to you.",
+      "Five taps. Three countries to explore.",
+      "Every step from today to your first day abroad.",
+      "Get your country shortlist on WhatsApp."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "../study-in-india-desktop/StudyInIndiaDesktop.html",
+      "StudyAbroadDesktop.html",
+      "#plans",
+      "#research",
+      "#matcher",
+      "../login-desktop/LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#matcher",
+      "#roadmap",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "study_abroad_mobile",
+    "file": "study_abroad_mobile/code.html",
+    "sha256": "2bade3dcb03c2f65c6913f089204932e2061795e9627e99d22c52aa0bbcf9868",
+    "title": "Study Abroad — Mobile",
+    "headings": [
+      "The whole world is open to you.",
+      "Top country matches",
+      "Send shortlist on WhatsApp"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "#matcher",
+      "#matcher",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "study_in_india_desktop",
+    "file": "study_in_india_desktop/code.html",
+    "sha256": "58e14d1d10567f3de0c89ef3eb8e8b6f0484daa5f2ee55b19f85a1c1ccabf45a",
+    "title": "Study in India — Unithink Education International",
+    "headings": [
+      "Let's find a great college in India for you.",
+      "Exam guides",
+      "Enter your rank and see likely, target and reach colleges.",
+      "One accountable person, and a plan you can see.",
+      "My shortlist (2)"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-desktop/HomepageDesktop.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html",
+      "StudyInIndiaDesktop.html",
+      "../study-abroad-desktop/StudyAbroadDesktop.html",
+      "../plans-prices-desktop/PlansPricesDesktop.html",
+      "../research-paper-desktop/ResearchPaperDesktop.html",
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../login-desktop/LoginDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#predictor",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#terms",
+      "#privacy",
+      "#refunds",
+      "#disclaimer",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "study_in_india_mobile",
+    "file": "study_in_india_mobile/code.html",
+    "sha256": "4d1304f8750217c00a17dd5e8ad19a304f1f7c323dcac651621224d90593c906",
+    "title": "Study in India — Mobile",
+    "headings": [
+      "Let's find a great college in India for you.",
+      "College predictor",
+      "India Admission Guidance"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../homepage-mobile/HomepageMobile.html",
+      "#predictor",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "https://wa.me/918826165189"
+    ]
+  },
+  {
+    "screen": "tablet_homepage",
+    "file": "tablet_homepage/code.html",
+    "sha256": "f66b679532fc3c2767faea70fc633c12c167b0592d072cc515be38aa4cbbfcb4",
+    "title": "Unithink — Tablet Homepage",
+    "headings": [
+      "Find your happy path.",
+      "Every happy path starts with one clear step.",
+      "Three ways we help.",
+      "Start your happy path with a free call."
+    ],
+    "images": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48",
+        "alt": "Unithink counselling session"
+      }
+    ],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "#top",
+      "../portal-login-tablet/PortalLoginTablet.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "../conversion-flows-desktop/ConversionFlowsDesktop.html",
+      "#happy-path",
+      "#career-clarity",
+      "#india",
+      "#abroad",
+      "#abroad"
+    ]
+  },
+  {
+    "screen": "tool_admit_chance_predictor_abroad",
+    "file": "tool_admit_chance_predictor_abroad/code.html",
+    "sha256": "42b472a64ac173a6b15cfefe3625523778ca90e23ae0bff1d5b679010dde6395",
+    "title": "Admit Chance Predictor (Abroad) — Unithink Free Tools",
+    "headings": [
+      "Reach, target and likely universities for your profile.",
+      "Indicative university bands (UK · MSc Data Science)"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../free-tools-landing/FreeToolsLanding.html"
+    ]
+  },
+  {
+    "screen": "tool_career_assessment_intro_questions_results",
+    "file": "tool_career_assessment_intro_questions_results/code.html",
+    "sha256": "b9ddbbea343b37c4e6dfd08b577743e2439d6c12ebf38563c3292cfd4dd6586d",
+    "title": "Career Assessment — Unithink Free Tools",
+    "headings": [
+      "Find your top career types in 3 minutes.",
+      "“I enjoy taking apart how a system works and figuring out how to improve it.”",
+      "Your top career types"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../career-clarity-desktop/CareerClarityDesktop.html#book"
+    ]
+  },
+  {
+    "screen": "tool_career_profile_intro_entry",
+    "file": "tool_career_profile_intro_entry/code.html",
+    "sha256": "8fdb072203fbd57a62f8f9c5f014d9c36891ae82ed6a05ae50753bc427d07979",
+    "title": "Career Profile (Psychometric) — Unithink Free Tools",
+    "headings": [
+      "Interests, personality, work values and aptitude in one clear report.",
+      "Quick Career Profile",
+      "Already have your test login?"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../free-tools-landing/FreeToolsLanding.html",
+      "../tool-career-assessment/ToolCareerAssessment.html"
+    ]
+  },
+  {
+    "screen": "tool_college_predictor_india",
+    "file": "tool_college_predictor_india/code.html",
+    "sha256": "421addf7b0404c1da9f7040f591bbd9adff82cb85d748cbefa60a6b5c6479bdb",
+    "title": "College Predictor (India) — Unithink Free Tools",
+    "headings": [
+      "Compare your rank against past closing ranks.",
+      "Results for JEE Main Rank 18,400"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../free-tools-landing/FreeToolsLanding.html"
+    ]
+  },
+  {
+    "screen": "tool_cost_loan_emi_calculators",
+    "file": "tool_cost_loan_emi_calculators/code.html",
+    "sha256": "85c4c4a94c39088a3b3446fba437167fd2517d717597a5228087267801f5a9c7",
+    "title": "Cost & Education Loan EMI Calculators — Unithink Free Tools",
+    "headings": [
+      "Study abroad cost calculator",
+      "Education loan EMI calculator"
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../free-tools-landing/FreeToolsLanding.html"
+    ]
+  },
+  {
+    "screen": "tool_free_profile_evaluation",
+    "file": "tool_free_profile_evaluation/code.html",
+    "sha256": "b31ec25eb2f4dc80cb3dc7b711374487df975669e19dc200218441516a9efb28",
+    "title": "Free Profile Evaluation — Unithink Free Tools",
+    "headings": [
+      "Get an honest one-page view within one working day."
+    ],
+    "images": [],
+    "external_scripts": [
+      "https://cdn.tailwindcss.com?plugins=forms,container-queries"
+    ],
+    "links": [
+      "../free-tools-landing/FreeToolsLanding.html"
+    ]
+  }
+]

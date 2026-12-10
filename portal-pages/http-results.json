@@ -1,0 +1,32 @@
+[
+  {
+    "route": "/login",
+    "status": 200,
+    "enhanced": true,
+    "fixtureBannerAbsent": true
+  },
+  {
+    "route": "/portal",
+    "status": 200,
+    "enhanced": true,
+    "fixtureBannerAbsent": true
+  },
+  {
+    "route": "/portal/documents",
+    "status": 200,
+    "enhanced": true,
+    "fixtureBannerAbsent": true
+  },
+  {
+    "route": "/partner",
+    "status": 200,
+    "enhanced": true,
+    "fixtureBannerAbsent": true
+  },
+  {
+    "route": "/partners",
+    "status": 200,
+    "enhanced": true,
+    "fixtureBannerAbsent": true
+  }
+]

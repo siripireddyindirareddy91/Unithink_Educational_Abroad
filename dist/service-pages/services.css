@@ -1,0 +1,101 @@
+/* Shared Phase 4 layer; existing layouts, datasets and event hooks remain in place. */
+body.phase4.service-page[data-service-page]{--coral:var(--ui-brand);--paper:var(--ui-canvas);--ink:var(--ui-ink);--muted:var(--ui-muted);background:var(--ui-canvas);color:var(--ui-ink);font:1rem/1.7 var(--ui-font)}
+body.phase4.service-page[data-service-page] main{background:var(--ui-canvas)}
+body.phase4.service-page[data-service-page] .wrap{width:min(1280px,calc(100% - 64px));max-width:1280px;margin-inline:auto}
+body.phase4.service-page[data-service-page] .section{padding-block:72px}
+body.phase4.service-page[data-service-page] main h1{font:800 clamp(2rem,4.5vw,3.5rem)/1.15 var(--ui-heading);letter-spacing:-.025em;color:var(--ui-ink);max-width:20ch}
+body.phase4.service-page[data-service-page] main h2{font:700 clamp(1.5rem,3vw,2.35rem)/1.25 var(--ui-heading);letter-spacing:-.02em;color:var(--ui-ink)}
+body.phase4.service-page[data-service-page] main h3{font:650 1.3rem/1.4 var(--ui-heading);color:var(--ui-ink)}
+body.phase4.service-page[data-service-page] .serif,body.phase4.service-page[data-service-page] .serif-hl{font-family:inherit;color:var(--ui-brand);font-style:normal}
+body.phase4.service-page[data-service-page] .eyebrow{font-size:.875rem;font-weight:650;letter-spacing:.08em;color:var(--ui-brand)}
+body.phase4.service-page[data-service-page] .section-head{margin-bottom:32px;max-width:760px}
+body.phase4.service-page[data-service-page] .muted{color:var(--ui-muted)}
+body.phase4.service-page[data-service-page] .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:var(--ui-radius-sm);font:650 1rem/1.4 var(--ui-font);text-decoration:none;white-space:normal;text-align:center}
+body.phase4.service-page[data-service-page] .btn.primary{background:var(--ui-brand);color:white;border:1px solid var(--ui-brand)}
+body.phase4.service-page[data-service-page] .btn.primary:hover{background:var(--ui-brand-hover)}
+body.phase4.service-page[data-service-page] .btn.ghost{background:white;color:var(--ui-ink);border:1px solid var(--ui-outline)}
+body.phase4.service-page[data-service-page] .btn:disabled{opacity:.65;cursor:not-allowed}
+body.phase4.service-page[data-service-page] :focus-visible{outline:3px solid var(--ui-focus);outline-offset:4px}
+body.phase4.service-page[data-service-page] .row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+body.phase4.service-page[data-service-page] .site-header{position:sticky;top:0;z-index:50;min-height:80px;gap:16px;background:rgb(255 255 255 / 97%);border-bottom:1px solid var(--ui-line);box-shadow:var(--ui-shadow)}
+body.phase4.service-page[data-service-page] .nav-desktop{gap:clamp(10px,1.3vw,22px)}
+body.phase4.service-page[data-service-page] .nav-desktop a{font-size:.875rem}
+body.phase4.service-page[data-service-page] .nav-desktop a[aria-current=page],body.phase4.service-page[data-service-page] .nav-mobile a[aria-current=page]{color:var(--ui-brand);text-decoration:underline;text-underline-offset:.35em}
+body.phase4.service-page[data-service-page] .cc-hero,body.phase4.service-page[data-service-page] .rm-hero,body.phase4.service-page[data-service-page] .split-hero,body.phase4.service-page[data-service-page] main>.hero{background:var(--ui-canvas);padding-block:64px;border-bottom:1px solid var(--ui-line)}
+body.phase4.service-page[data-service-page] .cc-hero-grid,body.phase4.service-page[data-service-page] .split,body.phase4.service-page[data-service-page] .rmh{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+body.phase4.service-page[data-service-page] .hero-grid.solo{display:block;max-width:1280px}
+body.phase4.service-page[data-service-page] .hero-copy{max-width:760px}
+body.phase4.service-page[data-service-page] .cc-hero-copy>p,body.phase4.service-page[data-service-page] .rmh-copy>p,body.phase4.service-page[data-service-page] .split-copy>p{font-size:1.125rem;line-height:1.8;color:var(--ui-muted);max-width:60ch}
+body.phase4.service-page[data-service-page] .panel,body.phase4.service-page[data-service-page] .report,body.phase4.service-page[data-service-page] .r-paper,body.phase4.service-page[data-service-page] .plan,body.phase4.service-page[data-service-page] .cards>*,body.phase4.service-page[data-service-page] .wm-card,body.phase4.service-page[data-service-page] .worries>*{background:white;border:1px solid var(--ui-line);border-radius:20px;box-shadow:var(--ui-shadow)}
+body.phase4.service-page[data-service-page] .panel,body.phase4.service-page[data-service-page] .plan,body.phase4.service-page[data-service-page] .wm-card{padding:28px}
+body.phase4.service-page[data-service-page] .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+body.phase4.service-page[data-service-page] .cards>*{padding:24px;min-width:0}
+body.phase4.service-page[data-service-page] .cc-book,body.phase4.service-page[data-service-page] .rm-soft,body.phase4.service-page[data-service-page] .vg-band{background:var(--ui-surface-low)}
+body.phase4.service-page[data-service-page] .cc-book-grid,body.phase4.service-page[data-service-page] .price-grid,body.phase4.service-page[data-service-page] .callband>.grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+body.phase4.service-page[data-service-page] .callback,body.phase4.service-page[data-service-page] .checkout,body.phase4.service-page[data-service-page] form.guide,body.phase4.service-page[data-service-page] .tl-form{padding:28px;background:white;border:1px solid var(--ui-line);border-radius:20px;box-shadow:var(--ui-shadow)}
+body.phase4.service-page[data-service-page] form .field{display:flex;flex-direction:column;gap:8px;font-size:.95rem;font-weight:600;min-width:0}
+body.phase4.service-page[data-service-page] input:not([type=hidden]):not([type=radio]):not([type=checkbox]):not([type=range]),body.phase4.service-page[data-service-page] select,body.phase4.service-page[data-service-page] textarea{min-height:48px;padding:12px;border:1px solid var(--ui-outline);border-radius:12px;font:1rem/1.5 var(--ui-font);background:white;color:var(--ui-ink);max-width:100%}
+body.phase4.service-page[data-service-page] input[type=radio],body.phase4.service-page[data-service-page] input[type=checkbox],body.phase4.service-page[data-service-page] input[type=range]{accent-color:var(--ui-brand)}
+body.phase4.service-page[data-service-page] .small{font-size:.875rem}
+body.phase4.service-page[data-service-page] .service-preview-notice{grid-column:1/-1;margin-top:16px;padding:16px;background:var(--ui-canvas);border:1px solid var(--ui-line);border-radius:12px;font-size:.95rem;line-height:1.7;font-weight:400}
+body.phase4.service-page[data-service-page] .status{font-size:1rem;line-height:1.7;grid-column:1/-1}
+body.phase4.service-page[data-service-page] .stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+body.phase4.service-page[data-service-page] .story{background:white;border:1px solid var(--ui-line);border-radius:20px;padding:28px;margin:0;min-width:0}
+body.phase4.service-page[data-service-page] .story blockquote{font-size:1.05rem;line-height:1.8}
+body.phase4.service-page[data-service-page] .faq{padding-block:56px}
+body.phase4.service-page[data-service-page] .faq details{border-bottom:1px solid var(--ui-line);padding:16px 0}
+body.phase4.service-page[data-service-page] .faq summary{font-weight:650;font-size:1.1rem;line-height:1.5;padding:10px 0;min-height:44px;cursor:pointer}
+body.phase4.service-page[data-service-page] .faq details p{font-size:1rem;line-height:1.8;max-width:75ch}
+/* Preserve map geometry and pin datasets; style surrounding controls only. */
+body.phase4.service-page[data-service-page] .split-map,body.phase4.service-page[data-service-page] .sm,body.phase4.service-page[data-service-page] .ex,body.phase4.service-page[data-service-page] .dmap-box{border-radius:24px;overflow:hidden;border:1px solid var(--ui-line);background:white;box-shadow:var(--ui-shadow)}
+body.phase4.service-page[data-service-page] .ex{max-width:100%;min-width:0}
+body.phase4.service-page[data-service-page] .chips,body.phase4.service-page[data-service-page] .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+body.phase4.service-page[data-service-page] .chips button,body.phase4.service-page[data-service-page] .filters button,body.phase4.service-page[data-service-page] .dmap-layers button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--ui-outline);background:white;color:var(--ui-ink);font:600 .95rem/1.4 var(--ui-font)}
+body.phase4.service-page[data-service-page] button[aria-pressed=true],body.phase4.service-page[data-service-page] .chips button.on{background:var(--ui-brand-soft);border-color:var(--ui-brand);color:var(--ui-brand)}
+body.phase4.service-page[data-service-page] .sm-side,body.phase4.service-page[data-service-page] .ex-panel{background:var(--ui-canvas);padding:24px;min-width:0}
+body.phase4.service-page[data-service-page] .vg-goals,body.phase4.service-page[data-service-page] .vg-pri{gap:12px}
+body.phase4.service-page[data-service-page] .vg-card{background:white;border:1px solid var(--ui-line);border-radius:20px;padding:24px;min-width:0}
+body.phase4.service-page[data-service-page] .vg-card.top{border-color:var(--ui-brand)}
+body.phase4.service-page[data-service-page] .planner{background:var(--ui-surface-low)}
+body.phase4.service-page[data-service-page] .planner .info{background:white;border-radius:20px;border:1px solid var(--ui-line);padding:24px}
+body.phase4.service-page[data-service-page] .c-tbl{overflow-x:auto;max-width:100%;border-radius:16px;border:1px solid var(--ui-line)}
+body.phase4.service-page[data-service-page] .c-tbl table{min-width:560px}
+body.phase4.service-page[data-service-page] .journey{padding:40px;margin-block:32px;background:var(--ui-surface-low);border:1px solid var(--ui-line);border-radius:24px}
+body.phase4.service-page[data-service-page] .j-head{margin-bottom:24px}
+body.phase4.service-page[data-service-page] .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+body.phase4.service-page[data-service-page] .plan.full{border-top:4px solid var(--ui-brand)}
+body.phase4.service-page[data-service-page] .price,body.phase4.service-page[data-service-page] .amount{font-variant-numeric:tabular-nums}
+body.phase4.service-page[data-service-page] .rmh .wm-card{background:var(--ui-secondary);color:white}
+body.phase4.service-page[data-service-page] .rmh .wm-card h2,body.phase4.service-page[data-service-page] .rmh .wm-card h3{color:white}
+body.phase4.service-page[data-service-page] .rm-soft .rules,body.phase4.service-page[data-service-page] .cite{border-radius:16px}
+body.phase4.service-page[data-service-page] .site-footer{background:var(--ui-ink);color:var(--ui-canvas);padding:64px 0 96px}
+body.phase4.service-page[data-service-page] .site-footer a{color:var(--ui-canvas)}
+body.phase4.service-page[data-service-page] .site-footer .foot{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:48px;align-items:start}
+body.phase4.service-page[data-service-page] .site-footer .eyebrow{color:#f2b5b1}
+body.phase4.service-page[data-service-page] .foot-contact{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+body.phase4.service-page[data-service-page] .foot-contact>.eyebrow{grid-column:1/-1}
+body.phase4.service-page[data-service-page] .ks-track{animation:none;transform:none;display:block;white-space:normal}
+body.phase4.service-page[data-service-page] .ks-set{display:flex;flex-wrap:wrap;gap:12px}
+body.phase4.service-page[data-service-page] .ks-set[aria-hidden=true]{display:none}
+body.phase4.service-page[data-service-page] .ks-item{font-size:1rem;line-height:1.8}
+body.phase4.service-page[data-service-page] .ks-item small{font-size:.875rem}
+@media(max-width:1100px){body.phase4.service-page[data-service-page] .wrap{width:calc(100% - 48px)}body.phase4.service-page[data-service-page] .nav-desktop{display:none}body.phase4.service-page[data-service-page] .nav-mobile{display:block}body.phase4.service-page[data-service-page] .cc-hero-grid,body.phase4.service-page[data-service-page] .split,body.phase4.service-page[data-service-page] .rmh{gap:24px}}
+@media(max-width:767px){body.phase4.service-page[data-service-page] .wrap{width:calc(100% - 32px)}body.phase4.service-page[data-service-page] .section{padding-block:48px}body.phase4.service-page[data-service-page] .cc-hero,body.phase4.service-page[data-service-page] .split-hero,body.phase4.service-page[data-service-page] .rm-hero,body.phase4.service-page[data-service-page] main>.hero{padding-block:40px}body.phase4.service-page[data-service-page] .cc-hero-grid,body.phase4.service-page[data-service-page] .split,body.phase4.service-page[data-service-page] .rmh,body.phase4.service-page[data-service-page] .cc-book-grid,body.phase4.service-page[data-service-page] .price-grid,body.phase4.service-page[data-service-page] .callband>.grid,body.phase4.service-page[data-service-page] .plans{grid-template-columns:1fr}body.phase4.service-page[data-service-page] .journey{padding:24px}body.phase4.service-page[data-service-page] .callback,body.phase4.service-page[data-service-page] .checkout,body.phase4.service-page[data-service-page] form.guide,body.phase4.service-page[data-service-page] .tl-form{padding:20px}body.phase4.service-page[data-service-page] .site-footer .foot{grid-template-columns:1fr 1fr;gap:24px}body.phase4.service-page[data-service-page] .foot-brand{grid-column:1/-1}body.phase4.service-page[data-service-page] .foot-contact{grid-template-columns:1fr}body.phase4.service-page[data-service-page] .nav-mobile[open] nav{max-height:75dvh;overflow:auto}body.phase4.service-page[data-service-page] .ex-body{grid-template-columns:1fr}body.phase4.service-page[data-service-page] .ex-panel{min-height:0}}
+@media(max-width:430px){body.phase4.service-page[data-service-page] .header-cta{display:none}body.phase4.service-page[data-service-page] .panel{padding:20px}body.phase4.service-page[data-service-page] .row>.btn{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){body.phase4.service-page[data-service-page] *,body.phase4.service-page[data-service-page] *:before,body.phase4.service-page[data-service-page] *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Detailed planner, comparisons and timeline share the same original calculations. */
+body.phase4.service-page[data-service-page] .m-form fieldset{border:1px solid var(--ui-line);border-radius:16px;padding:20px;background:white;min-width:0}
+body.phase4.service-page[data-service-page] .m-form label{min-height:44px}
+body.phase4.service-page[data-service-page] .m-form label:has(input:checked),body.phase4.service-page[data-service-page] .vg-goals label:has(input:checked),body.phase4.service-page[data-service-page] .vg-pri label:has(input:checked){border-color:var(--ui-brand);color:var(--ui-brand);background:var(--ui-brand-soft)}
+body.phase4.service-page[data-service-page] label:has(input[type=radio]:focus-visible){outline:3px solid var(--ui-focus);outline-offset:4px}
+body.phase4.service-page[data-service-page] .m-out>li{border:1px solid var(--ui-line);border-radius:20px;background:white;padding:24px;margin-bottom:16px;min-width:0}
+body.phase4.service-page[data-service-page] .m-out h3{font-size:1.25rem}
+body.phase4.service-page[data-service-page] .c-tbl{background:white}
+body.phase4.service-page[data-service-page] .c-tbl th,body.phase4.service-page[data-service-page] .c-tbl td{padding:16px;border-bottom:1px solid var(--ui-line);font-size:1rem;line-height:1.65;vertical-align:top}
+body.phase4.service-page[data-service-page] .c-tbl th{color:var(--ui-secondary);font-weight:650;background:var(--ui-surface-low)}
+body.phase4.service-page[data-service-page] .p-line{gap:16px}
+body.phase4.service-page[data-service-page] .p-line li{padding:20px;border:1px solid var(--ui-line);border-radius:16px;background:white}
+body.phase4.service-page[data-service-page] .p-line time{color:var(--ui-brand);font-variant-numeric:tabular-nums;font-weight:650}
+body.phase4.service-page[data-service-page] .b-list li{border-radius:12px}
+@media(max-width:767px){body.phase4.service-page[data-service-page] .m-out{padding-left:0}body.phase4.service-page[data-service-page] .c-pick,body.phase4.service-page[data-service-page] .p-pick{display:flex;flex-wrap:wrap;gap:16px}body.phase4.service-page[data-service-page] .c-pick label,body.phase4.service-page[data-service-page] .p-pick label{min-width:0;flex:1 1 160px}}

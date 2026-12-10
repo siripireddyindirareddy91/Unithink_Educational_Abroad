@@ -1,0 +1,4 @@
+
+    // Signed in with Clerk? Its __client_uat cookie on unithink.in holds the last sign-in time (0 = signed out).
+    try { if (/(?:^|; )__client_uat=([1-9]\d*)/.test(document.cookie)) document.querySelectorAll('[data-account]').forEach(function (a) { a.textContent = 'My account'; }); } catch (e) {}
+  

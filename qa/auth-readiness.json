@@ -1,0 +1,22 @@
+[
+  {
+    "endpoint": "/api/me",
+    "status": 401,
+    "unauthenticatedRejection": true
+  },
+  {
+    "endpoint": "/api/partner",
+    "status": 401,
+    "unauthenticatedRejection": true
+  },
+  {
+    "endpoint": "/api/my-documents",
+    "status": 401,
+    "unauthenticatedRejection": true
+  },
+  {
+    "endpoint": "/api/my-referral",
+    "status": 401,
+    "unauthenticatedRejection": true
+  }
+]

@@ -1,0 +1,49 @@
+(function(){const IDS = {"gtm":"GTM-P9346346","ga4":"G-KZ2YRZ4GNZ","ads":"AW-17976772915","pixel":"493359483614270","clarity":"w3xk23nest"};
+
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      window.UT_TRACK = /(^|\.)unithink\.in$/.test(location.hostname) && !/[?&]render=/.test(location.search)   // never in the PDF render
+        && !/^\/(checkin|myday|login|portal|internal)(\/|$)/.test(location.pathname);   // staff and student-login pages are not visitors (21 Nov 2026)
+      // Speed (4 Dec 2026): stubs exist now, so early events (lead_submit, generate_lead, Ads conversion, fbq Lead)
+      // queue up; the third-party scripts themselves load after the page has loaded (idle or first interaction, max 3 s).
+      if (window.UT_TRACK) {
+        // GTM + GA4 + Google Ads: dataLayer and gtag() stubs, config queued in order before any event
+        dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        gtag('js', new Date()); gtag('config', IDS.ga4); gtag('config', IDS.ads);
+        // Meta Pixel stub (same as Meta's snippet, without the script tag yet)
+        !function (f) { if (f.fbq) return; var n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; }(window);
+        fbq('init', IDS.pixel); fbq('track', 'PageView');
+        // Microsoft Clarity stub
+        window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments) };
+        var utLoaded = false;
+        var utLoad = function () {
+          if (utLoaded) return; utLoaded = true;
+          ['https://www.googletagmanager.com/gtm.js?id=' + IDS.gtm, 'https://www.googletagmanager.com/gtag/js?id=' + IDS.ga4,
+           'https://connect.facebook.net/en_US/fbevents.js', 'https://www.clarity.ms/tag/' + IDS.clarity].forEach(function (src) {
+            var t = document.createElement('script'); t.async = true; t.src = src; document.head.appendChild(t);
+          });
+        };
+        var utSoon = function () { window.requestIdleCallback ? requestIdleCallback(utLoad, { timeout: 1500 }) : setTimeout(utLoad, 1); };
+        if (document.readyState === 'complete') utSoon(); else addEventListener('load', utSoon);
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) { addEventListener(ev, utLoad, { once: true, passive: true }); });
+        setTimeout(utLoad, 3000);
+      }
+      // Contact goals (21 Nov 2026): WhatsApp, call and email clicks, sent to GA4, Meta and Clarity.
+      // Only the channel and page are sent, never the number or address. Share links (wa.me/?text=) are not contacts.
+      window.utContact = function (href) {
+        var ch = /^tel:/i.test(href) ? 'call' : /^mailto:/i.test(href) ? 'email' : /wa\.me\/\d|api\.whatsapp\.com\/send\?phone=/i.test(href) ? 'whatsapp' : '';
+        if (!ch) return '';
+        var p = location.pathname;
+        dataLayer.push({ event: 'contact_click', channel: ch, page: p });
+        if (window.UT_TRACK) {
+          gtag('event', 'contact_' + ch, { page_path: p, method: ch });
+          window.fbq && fbq('track', 'Contact', { content_name: ch });
+          window.clarity && clarity('event', 'contact_' + ch);
+        }
+        return ch;
+      };
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest && e.target.closest('a[href]');
+        if (a) window.utContact(a.getAttribute('href') || '');
+      }, true);
+    })();

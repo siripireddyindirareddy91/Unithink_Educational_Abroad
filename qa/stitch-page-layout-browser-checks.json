@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-10",
+  "method": "Read-only DOM measurements through CUA; document scrollWidth <= innerWidth; all pages loaded the assigned layout stylesheet. Representative template coverage, not visual inspection of every URL.",
+  "routes": [
+    "/services/career-clarity",
+    "/study-in-india",
+    "/study-abroad",
+    "/research-paper",
+    "/services",
+    "/tools",
+    "/tools/career-assessment",
+    "/career-profile",
+    "/tools/college-predictor",
+    "/tools/admit-chance-predictor",
+    "/profile-evaluation",
+    "/tools/study-abroad-cost-calculator",
+    "/tools/education-loan-emi-calculator",
+    "/happy-path",
+    "/dream-to-degree",
+    "/parents",
+    "/guides",
+    "/journal",
+    "/counsellors",
+    "/stories",
+    "/gallery",
+    "/login",
+    "/portal",
+    "/portal/documents",
+    "/partner",
+    "/partners",
+    "/guides/aps-certificate-germany",
+    "/study-abroad/germany",
+    "/study-in-india/states/karnataka",
+    "/study-abroad/australia/universities/monash-university-melbourne",
+    "/privacy",
+    "/universities"
+  ],
+  "cssWidths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "result": "PASS after fixes",
+  "rechecks": "430 and 1024 repeated after asynchronous viewport sizing settled. The public partners grid was rechecked at 360 after its final fix.",
+  "extraRoutes": {
+    "routes": [
+      "/",
+      "/services/application-admission-support",
+      "/assessments",
+      "/journal/uk-graduate-route-18-months-2027"
+    ],
+    "cssWidths": [
+      360,
+      1440
+    ],
+    "result": "PASS"
+  },
+  "fixtures": {
+    "source": "portal-pages/fixture-preview.py",
+    "label": "TEST FIXTURE — original published sample data; not a signed-in account",
+    "studentWidths": [
+      360,
+      1024
+    ],
+    "partnerWidths": [
+      360,
+      1440
+    ],
+    "result": "PASS after resetting mobile referral form column span"
+  },
+  "interactions": [
+    "Gallery: Enter opens original dialog; Escape closes and focus returns to original image button.",
+    "College predictor: rank 1500 to 10000 changed original results from CSE to Mechanical target results.",
+    "EMI: loan 30 to 20 lakh changed EMI from 51,107 to 34,071; zero invalid, validation alert present, output hidden."
+  ],
+  "limits": [
+    "Clerk production domain rejects localhost; no real login or permission success claimed.",
+    "No real submissions, referrals, uploads, payments or messages.",
+    "External images, fonts and original services remain dependencies."
+  ]
+}

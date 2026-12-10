@@ -1,0 +1,64 @@
+/* Phase 8: shared responsive safeguards using the supplied Stitch breakpoints. */
+html{scrollbar-gutter:stable}
+body.phase8[data-responsive-page]{overflow-wrap:break-word}
+body.phase8[data-responsive-page] :where(main,section,article,aside,fieldset,form,.card,.field,.panel,.result,.hero-copy,.hero-aside,.grid,.row){min-inline-size:0}
+body.phase8[data-responsive-page] main :where(p,li,dd,a,code){overflow-wrap:anywhere}
+body.phase8[data-responsive-page] :where(input,select,textarea){max-inline-size:100%;min-inline-size:0}
+body.phase8[data-responsive-page] :where(button,.btn){max-inline-size:100%;white-space:normal;overflow-wrap:break-word}
+body.phase8[data-responsive-page] :where(img,video,canvas,iframe){max-inline-size:100%}
+body.phase8[data-responsive-page] .ex-svg{max-width:100%;height:auto}
+body.phase8[data-responsive-page] :where(.tbl,.c-tbl,.table-wrap,.comparison-table){max-inline-size:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+body.phase8[data-responsive-page] .site-header{gap:clamp(8px,1.2vw,24px);padding-inline:clamp(16px,2.5vw,48px)}
+body.phase8[data-responsive-page] .site-header :where(.brand,.header-cta,.login-link,.shortlist-link){flex-shrink:0}
+body.phase8[data-responsive-page] .site-header .nav-desktop{gap:clamp(10px,1.2vw,22px)}
+body.phase8[data-responsive-page] .site-header .nav-mobile{flex-shrink:0}
+body.phase8[data-responsive-page] .nav-mobile>summary{width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;list-style:none}
+body.phase8[data-responsive-page] .nav-mobile>summary::-webkit-details-marker{display:none}
+body.phase8[data-responsive-page] .nav-mobile:not([open])>nav{display:none}
+body.phase8[data-responsive-page] .nav-mobile[open]>nav{position:absolute;inset-inline:16px;top:calc(100% + 8px);width:auto;max-height:calc(100dvh - 112px);overflow:auto;display:flex;flex-direction:column;gap:4px;padding:16px;background:white;border:1px solid var(--ui-line);border-radius:16px;box-shadow:var(--ui-shadow-hover)}
+body.phase8[data-responsive-page] .nav-mobile[open]>nav a{display:flex;align-items:center;min-height:44px;padding:10px 12px;border-radius:8px}
+body.phase8[data-responsive-page] :focus-visible{outline:3px solid var(--ui-focus);outline-offset:3px}
+body.phase8[data-responsive-page] :where(section,[id]){scroll-margin-top:112px}
+body.phase8[data-responsive-page] .skip:focus{position:fixed;left:16px;top:16px;z-index:1000;transform:none;clip:auto;clip-path:none;width:auto;height:auto;padding:12px 20px;background:white;color:var(--ui-brand);border:2px solid var(--ui-focus)}
+body.phase8[data-responsive-page=additional]{--coral:var(--ui-brand);--paper:var(--ui-canvas);--ink:var(--ui-ink);--muted:var(--ui-muted);font:1rem/1.7 var(--ui-font);background:var(--ui-canvas);color:var(--ui-ink)}
+body.phase8[data-responsive-page=additional] .wrap{width:min(1280px,calc(100% - 64px));max-width:1280px;margin-inline:auto}
+body.phase8[data-responsive-page=additional] main h1{font:800 clamp(2rem,4.5vw,3.5rem)/1.15 var(--ui-heading);letter-spacing:-.025em;max-width:24ch}
+body.phase8[data-responsive-page=additional] main h2{font:700 clamp(1.5rem,3vw,2.35rem)/1.3 var(--ui-heading)}
+body.phase8[data-responsive-page=additional] main h3{font:650 1.3rem/1.4 var(--ui-heading)}
+body.phase8[data-responsive-page=additional] .section{padding-block:clamp(40px,5vw,72px)}
+body.phase8[data-responsive-page=additional] .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:12px;font:650 1rem/1.4 var(--ui-font);text-align:center}
+body.phase8[data-responsive-page=additional] .btn.primary{color:white;background:var(--ui-brand);border:1px solid var(--ui-brand)}
+body.phase8[data-responsive-page=additional] .btn.ghost{color:var(--ui-ink);background:white;border:1px solid var(--ui-outline)}
+body.phase8[data-responsive-page=additional] .card{border-radius:20px;box-shadow:var(--ui-shadow)}
+body.phase8[data-responsive-page=additional] .eyebrow{color:var(--ui-brand);font-size:.875rem}
+@media(max-width:1100px){
+ body.phase8[data-responsive-page] .site-header .nav-desktop{display:none}
+ body.phase8[data-responsive-page] .site-header .nav-mobile{display:block}
+ body.phase8[data-responsive-page=additional] .wrap{width:calc(100% - 48px)}
+}
+@media(max-width:767px){
+ body.phase8[data-responsive-page] :where(input,select,textarea){font-size:1rem}
+ body.phase8[data-responsive-page] .site-header{min-height:72px;gap:10px}
+ body.phase8[data-responsive-page] .site-header .header-cta{display:none}
+ body.phase8[data-responsive-page] main .row{flex-wrap:wrap}
+ body.phase8[data-responsive-page] :where(button,summary,.btn){min-height:44px}
+ body.phase8[data-responsive-page=additional] .wrap{width:calc(100% - 32px)}
+ body.phase8[data-responsive-page=additional] :where(.hero-grid,.split,.cards,.grid3,.as-grid,.two,.cols){grid-template-columns:minmax(0,1fr)}
+ body.phase8[data-responsive-page=additional] .hero{padding-block:40px}
+ body.phase8[data-responsive-page] .site-footer .foot{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ body.phase8[data-responsive-page] .site-footer .foot-brand{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ body.phase8[data-responsive-page] *,body.phase8[data-responsive-page] *::before,body.phase8[data-responsive-page] *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
+/* Stitch shared component fidelity: restrained corners, surfaces and elevation. */
+body.phase8[data-responsive-page]:is(.phase3,.phase4,[data-responsive-page=additional]) .btn{border-radius:8px;box-shadow:none;transition:background-color 150ms,border-color 150ms}
+body.phase8[data-responsive-page] .site-header .btn{border-radius:8px;box-shadow:none}
+body.phase8[data-responsive-page] .site-header{background:#fff;box-shadow:0 1px 0 var(--ui-line);padding-inline:max(24px,calc((100% - 1280px)/2))}
+body.phase8[data-responsive-page] .nav-desktop a{padding-block:10px;border-radius:6px;text-decoration:none}
+body.phase8[data-responsive-page] .nav-desktop a:hover{background:var(--ui-surface-low);color:var(--ui-brand)}
+body.phase8[data-responsive-page]:is(.phase3,.phase4,[data-responsive-page=additional]) main .card{border-radius:16px;box-shadow:0 3px 12px rgb(27 26 25 / 4%)}
+body.phase8[data-responsive-page] .section-head{margin-bottom:32px}
+@media(max-width:767px){body.phase8[data-responsive-page] .site-header{padding-inline:16px}}

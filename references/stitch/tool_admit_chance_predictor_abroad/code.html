@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admit Chance Predictor (Abroad) — Unithink Free Tools</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <header class="bg-surface-container-lowest border-b border-outline-variant px-8 h-16 flex items-center justify-between">
+    <a href="../free-tools-landing/FreeToolsLanding.html" class="inline-flex items-center gap-2 font-label text-label-lg text-on-surface hover:text-primary">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+      <span>All Free Tools</span>
+    </a>
+    <span class="font-label text-label-md text-on-surface-variant">Admit Chance Predictor (Abroad)</span>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-8 py-12 flex flex-col gap-10 w-full">
+    <div class="flex flex-col gap-2">
+      <span class="font-label text-label-md uppercase text-primary">Admit Chance Predictor (Abroad)</span>
+      <h1 class="font-headline text-headline-lg text-on-surface">Reach, target and likely universities for your profile.</h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <form class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 flex flex-col gap-4">
+        <label class="flex flex-col gap-1"><span class="font-label text-label-md">Target country</span><select class="rounded bg-surface border border-outline-variant px-4 py-2.5 text-body-md"><option>United Kingdom</option><option>United States</option><option>Canada</option><option>Germany</option><option>Ireland</option></select></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-md">GPA / Percentage</span><input type="text" value="8.1 CGPA (First Class)" class="rounded bg-surface border border-outline-variant px-4 py-2.5 text-body-md"></label>
+        <label class="flex flex-col gap-1"><span class="font-label text-label-md">IELTS / TOEFL</span><input type="text" value="IELTS 7.0" class="rounded bg-surface border border-outline-variant px-4 py-2.5 text-body-md"></label>
+        <button type="button" class="rounded bg-primary text-on-primary py-3 font-label text-label-lg">Check admit bands</button>
+      </form>
+
+      <section class="lg:col-span-7 flex flex-col gap-4">
+        <h2 class="font-headline text-headline-sm text-on-surface">Indicative university bands (UK · MSc Data Science)</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <span class="self-start rounded-full bg-success-container text-success px-2.5 py-0.5 font-label text-label-sm">Likely</span>
+            <h3 class="font-title text-title-md text-on-surface">University of Leeds</h3>
+            <p class="text-body-sm text-on-surface-variant">Partner university · Meets typical entry criteria.</p>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <span class="self-start rounded-full bg-secondary-container text-on-secondary-container px-2.5 py-0.5 font-label text-label-sm">Target</span>
+            <h3 class="font-title text-title-md text-on-surface">University of Glasgow</h3>
+            <p class="text-body-sm text-on-surface-variant">Partner university · Strong SOP recommended.</p>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-2.5 py-0.5 font-label text-label-sm">Reach</span>
+            <h3 class="font-title text-title-md text-on-surface">University of Bristol</h3>
+            <p class="text-body-sm text-on-surface-variant">Partner university · Competitive intake.</p>
+          </article>
+        </div>
+        <div class="bg-surface-container-low border border-outline-variant rounded-md p-4 text-body-sm text-on-surface-variant">
+          Empty-state note: If no universities match your exact filter, broaden your budget or intake window, or request a free counsellor review.
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+</body></html>

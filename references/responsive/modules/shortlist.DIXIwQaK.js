@@ -1,0 +1,4 @@
+var e=`ut-shortlist`;function t(){try{let t=JSON.parse(localStorage.getItem(e)||`[]`);return Array.isArray(t)?t:[]}catch{return[]}}function n(t){try{localStorage.setItem(e,JSON.stringify(t))}catch{}dispatchEvent(new CustomEvent(`shortlist:change`))}var r=e=>t().some(t=>t.id===e);function i(e){n(t().filter(t=>t.id!==e))}function a(e){return r(e.id)?(i(e.id),!1):(n([...t(),{...e,at:Date.now()}]),!0)}function o(){n([])}function s(e=t(),n=location.origin){return[[`country`,`Countries`],[`college`,`Colleges`],[`programme`,`Programmes`]].map(([t,r])=>{let i=e.filter(e=>e.kind===t);return i.length?`${r}:\n`+i.map(e=>`• ${e.name}${e.note?` (${e.note})`:``}\n  ${n}${e.href}`).join(`
+`):``}).filter(Boolean).join(`
+
+`)}export{i as a,t as i,o as n,a as o,r,s as t};

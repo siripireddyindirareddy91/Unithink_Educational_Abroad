@@ -1,0 +1,856 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unithink Education International — Find Your Happy Path</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#A51217',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#7D0009',
+        'secondary': '#1E3A5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBF1FF',
+        'on-secondary-container': '#133155',
+        'tertiary': '#9B4500',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEDE5',
+        'on-tertiary-container': '#532200',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'whatsapp': '#075E54',
+        'on-whatsapp': '#FFFFFF',
+        'surface': '#FBF9F6',
+        'surface-dim': '#EBE1D8',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3EE',
+        'surface-container': '#F1ECE5',
+        'surface-container-high': '#EBE1D8',
+        'on-surface': '#1B1A19',
+        'on-surface-variant': '#6B645D',
+        'outline': '#8A6C69',
+        'outline-variant': '#E2D8CF',
+        'inverse-surface': '#1B1A19',
+        'inverse-on-surface': '#FBF9F6',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- GLOBAL DESKTOP HEADER -->
+  <header class="sticky top-0 z-40 bg-surface-container-lowest/95 border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-6">
+      <a href="#top" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+        <svg viewBox="-2 -14 46 58" class="w-8 h-10 text-on-surface" aria-hidden="true">
+          <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+          <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#A51217" stroke-width="6.4" stroke-linecap="round"></path>
+          <circle cx="34" cy="8.6" r="5.2" fill="#A51217"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">unithink</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tracking-wider uppercase">Education International</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+        <a href="#career-clarity" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">Career clarity</a>
+        <a href="#india" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">India</a>
+        <a href="#abroad" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">Abroad</a>
+        <a href="#plans" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">Plans &amp; prices</a>
+        <a href="#research-paper" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">Research paper</a>
+        <a href="#free-tools" class="px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">Free tools</a>
+        <div class="relative" id="more-dropdown-wrap">
+          <button type="button" onclick="document.getElementById(&#39;desktop-more-menu&#39;).classList.toggle(&#39;hidden&#39;)" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-1 px-3 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors">
+            <span>More</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </button>
+          <ul id="desktop-more-menu" role="menu" class="hidden absolute left-0 mt-2 w-60 rounded-md bg-surface-container-lowest border border-outline-variant shadow-lg p-2 flex flex-col gap-1 z-50">
+            <li role="menuitem"><a href="../guides/Guides.html" class="flex items-center gap-2.5 rounded-sm px-3 py-2 text-body-md text-on-surface hover:bg-surface-container-low"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">menu_book</span>Guides</a></li>
+            <li role="menuitem"><a href="../journal/Journal.html" class="flex items-center gap-2.5 rounded-sm px-3 py-2 text-body-md text-on-surface hover:bg-surface-container-low"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">article</span>Journal</a></li>
+            <li role="menuitem"><a href="../parents-corner/ParentsCorner.html" class="flex items-center gap-2.5 rounded-sm px-3 py-2 text-body-md text-on-surface hover:bg-surface-container-low"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">family_restroom</span>Parents&#39; corner</a></li>
+            <li role="menuitem"><a href="../happy-path-quiz/HappyPathQuiz.html" class="flex items-center gap-2.5 rounded-sm px-3 py-2 text-body-md text-on-surface hover:bg-surface-container-low"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">quiz</span>Happy Path quiz</a></li>
+            <li role="separator" class="my-1 border-t border-outline-variant"></li>
+            <li role="menuitem"><a href="#shortlist" class="flex items-center justify-between rounded-sm px-3 py-2 text-body-md text-on-surface hover:bg-surface-container-low"><span class="flex items-center gap-2.5"><span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">bookmark</span>My shortlist</span><span class="rounded-full bg-secondary-container text-on-secondary-container px-2 py-0.5 text-label-sm">0</span></a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#shortlist" class="hidden xl:inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-lg text-on-surface hover:bg-surface-container-low transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+          <span>Shortlist</span>
+          <span class="rounded-full bg-surface-container text-on-surface px-2 py-0.5 text-label-sm tabular-nums">0</span>
+        </a>
+        <a href="../login-desktop/LoginDesktop.html" class="px-3 py-2 rounded font-label text-label-lg text-on-surface hover:bg-surface-container-low transition-colors">Log in</a>
+        <!-- COMPONENT: button-primary -->
+        <a href="#book" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span data-design-text-token="label-lg">Book a free call</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- 1. HERO SECTION -->
+    <section class="bg-surface pt-14 pb-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 self-start rounded-full bg-primary-container text-on-primary-container px-3.5 py-1.5">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wide">Unithink Education International</span>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface-variant">
+              I want to become <a href="#india" class="text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary">an engineer</a>
+            </p>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+              Find your happy path.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl">
+              We are counsellors first. We listen, plan with you in writing, and stay beside every student, from the first question to the first day.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#book" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg">Book a free call</span>
+            </a>
+            <a href="../happy-path-quiz/HappyPathQuiz.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded bg-surface-container-lowest text-on-surface border border-outline-variant px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Take the free Happy Path quiz</span>
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="pt-4 flex items-center gap-4 border-t border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY" alt="Dr. Sheelan Misra, Founder and CEO of Unithink" class="w-12 h-12 rounded-full object-cover border border-outline-variant shrink-0">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Dr. Sheelan Misra</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Founder &amp; CEO · Indo-Global Education &amp; Career Strategist</span>
+            </div>
+            <a href="#founder" class="ml-auto font-label text-label-lg text-primary hover:underline whitespace-nowrap">Meet the team →</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest p-3 shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbV0tJOiWjzsviNsEsDQ_FA-ectvck1S-pbCrUUqmh4ozkn0vmntEBIfH1-f8OLWR7MVE2hW-S7WiB9KCFEhWxrXtDDcsA79xzwdewCqrMifgNZD5XQRaEQ_J7HEqfTV9hAEEM9k3KlxAOsAx1Um32gy5qu0-cfdebOSuw7BqJdHDB_VTrQUqpGLN5G4nULWGw5Rcv3NVrefA1JmmunWrWGauB0c9GGEsJFRVIHuQI7LE0R60HFgjOt48" alt="Unithink senior counsellor guiding a student and parents" class="w-full h-96 object-cover rounded-lg">
+            <div class="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="bg-surface-container-low rounded p-3">
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">25+</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Years of career counselling</p>
+              </div>
+              <div class="bg-surface-container-low rounded p-3">
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">5,500+</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Students &amp; executives trained</p>
+              </div>
+              <div class="bg-surface-container-low rounded p-3">
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-secondary tabular-nums">712</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Universities abroad</p>
+              </div>
+              <div class="bg-surface-container-low rounded p-3">
+                <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-secondary tabular-nums">29</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Countries abroad</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. AWARDS, PARTNER UNIVERSITIES & FOUNDER INTRO -->
+    <section id="founder" class="bg-surface-container-lowest py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-16">
+        <!-- Awards & Partner Strip -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 bg-surface-container-low rounded-md p-6 border border-outline-variant flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-tertiary">Award-winning guidance</span>
+            <ul class="flex flex-col gap-3">
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5" aria-hidden="true">emoji_events</span>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Global Women in Business &amp; Leadership Award</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2023</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5" aria-hidden="true">workspace_premium</span>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Research Excellence Award, NHCE</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2023</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5" aria-hidden="true">school</span>
+                <div>
+                  <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Outstanding Management and Entrepreneurship Education Institute</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2022 · SAS Authorized Training Partner</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-7 bg-surface rounded-md p-6 border border-outline-variant flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">Partner universities include</span>
+              <div class="flex flex-wrap gap-2.5">
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">University of Bristol</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">University of Glasgow</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">University of Leeds</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Monash University</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">UNSW Sydney</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">University of Waterloo</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Trinity College Dublin</span>
+                <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Arizona State University</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-outline-variant">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">712 partner universities across 29 countries</span>
+              <a href="#book" class="font-label text-label-lg text-primary hover:underline">Speak to Dr. Sheelan&#39;s team →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- From the Founder -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-surface-container-low rounded-xl p-8 border border-outline-variant">
+          <div class="lg:col-span-4">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBePW0DnN5rGIj6meBQkII5cX_uecDIm9fhM0kbVnaFmzA2_M3V-PTVNuRrQLXu1ZdJ2QOgqeFZPF2I7g4SNsw_FPj4DUMmePyNstUc-6_2YQVfS7i7fCWQ6m90GIDc2WsT1757xBQxQCNRNLqCkKJLgbuHtzVEcdENfJws7P0ZJnJtggE_435aD_S7-FUAzGmMdoEb0jwnVSoRWQueSH_HZa1Kve9GwIyd52fdN6--NmfslNN7CEnJApRlqvY" alt="Dr. Sheelan Misra, Founder &amp; CEO" class="w-full h-80 object-cover rounded-lg border border-outline-variant">
+          </div>
+          <div class="lg:col-span-8 flex flex-col gap-5">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">From the founder</span>
+            <blockquote data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface text-pretty">
+              “Every student who walks in carries a dream, and often a family&#39;s hopes with it. My job is to help them see their strengths clearly, explore the paths that fit, and take the next step with confidence. We listen first, plan in writing, and put our own skin in the game.”
+            </blockquote>
+            <div>
+              <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Dr. Sheelan Misra</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Founder &amp; CEO · Indo-Global Education &amp; Career Strategist</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#book" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">Book a free call</a>
+              <a href="#team" class="inline-flex items-center justify-center rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-2.5 font-label text-label-lg hover:bg-surface-container transition-colors">Meet the team →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Why Families Trust Unithink -->
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Why families trust Unithink</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">What skin in the game means here.</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <article class="bg-surface rounded-md p-6 border border-outline-variant flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">person_check</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">One counsellor, start to finish.</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">The same person answers your questions from the first call to the admission letter.</p>
+            </article>
+            <article class="bg-surface rounded-md p-6 border border-outline-variant flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">edit_document</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Your plan, in writing.</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Direction, shortlist, costs and timeline, written down so your family can check it.</p>
+            </article>
+            <article class="bg-surface rounded-md p-6 border border-outline-variant flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">payments</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Clear prices.</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">The first call is free. Paid sessions and packages show a fixed price on the page.</p>
+            </article>
+            <article class="bg-surface rounded-md p-6 border border-outline-variant flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">handshake</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">No guarantees we cannot keep.</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">We never promise an admission or a visa. We promise honest advice and careful work.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES & VISUAL GUIDE -->
+    <section id="career-clarity" class="bg-surface py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-12">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Where are you headed?</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Every happy path starts with one clear step.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <a href="#career-clarity" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full transition-all duration-state-change hover:border-primary hover:-translate-y-0.5">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">For students and professionals</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Career clarity</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Not sure what fits you? A short quiz gives you a first direction.</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary">Find my direction <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a id="india" href="#india" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full transition-all duration-state-change hover:border-primary hover:-translate-y-0.5">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">For students and parents</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Study in India</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">See which colleges past ranks like yours reached.</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary">Predict my colleges <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a id="abroad" href="#abroad" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full transition-all duration-state-change hover:border-primary hover:-translate-y-0.5">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">For students, parents and professionals</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Study abroad</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Countries that may suit you, with costs in rupees.</p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary">Find my country <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></span>
+          </a>
+        </div>
+
+        <!-- Study Abroad Visual Guide Banner -->
+        <div class="bg-secondary text-on-secondary rounded-xl p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-secondary">Planning to study abroad? See where your dream can take you.</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-secondary/90">Pick a subject: engineering, data, business, science or healthcare. See countries with costs and work rights.</p>
+          </div>
+          <a href="#abroad" class="inline-flex items-center gap-2 rounded bg-surface-container-lowest text-on-surface px-6 py-3 font-label text-label-lg hover:bg-surface-container-low transition-colors shrink-0">
+            <span>Open the visual guide</span>
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">public</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PLANS & PRICES -->
+    <section id="plans" class="bg-surface-container-lowest py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Plans &amp; prices</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Three ways we help.</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">Every plan has a fixed price on the page, and the first call is free.</p>
+          </div>
+          <a href="#book" class="font-label text-label-lg text-primary hover:underline">Not sure which? Start with a free call →</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-6 h-full">
+            <header class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">Class 9 to professionals</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Not sure what to study?</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">A Career Clarity Session: assessment, a 1:1 with a senior counsellor and a written plan.</p>
+            </header>
+            <div class="pt-4 border-t border-outline-variant flex flex-col gap-1">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tabular-nums">₹3,500 + GST</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">per session</span>
+            </div>
+            <footer>
+              <a href="#career-clarity" class="inline-flex items-center justify-center w-full rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-3 font-label text-label-lg hover:border-primary hover:text-primary transition-colors">See the session →</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-6 h-full">
+            <header class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">Colleges in India</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Study in India</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">The right course and college, and a smooth admission through one cycle.</p>
+            </header>
+            <div class="pt-4 border-t border-outline-variant flex flex-col gap-1">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tabular-nums">₹25,000 + GST</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">per admission cycle</span>
+            </div>
+            <footer>
+              <a href="#india" class="inline-flex items-center justify-center w-full rounded bg-surface-container-lowest border border-outline-variant text-on-surface px-5 py-3 font-label text-label-lg hover:border-primary hover:text-primary transition-colors">See India plans →</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border-2 border-primary rounded-md p-6 flex flex-col justify-between gap-6 h-full">
+            <header class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Universities abroad</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Study abroad</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Country shortlist, applications, SOP and visa readiness, with one counsellor throughout.</p>
+            </header>
+            <div class="pt-4 border-t border-outline-variant flex flex-col gap-1">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tabular-nums">From ₹48,500 + GST</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">per intake</span>
+            </div>
+            <footer>
+              <a href="#abroad" class="inline-flex items-center justify-center w-full rounded bg-primary text-on-primary px-5 py-3 font-label text-label-lg hover:bg-on-primary-container transition-colors">See abroad plans →</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FREE TOOLS & RESEARCH PAPER MENTORSHIP -->
+    <section id="free-tools" class="bg-surface py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-16">
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Explore your future</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Three free ways to find your direction.</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <a href="../happy-path-quiz/HappyPathQuiz.html" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+              <div class="flex flex-col gap-2">
+                <span class="self-start rounded-full bg-primary-container text-on-primary-container px-3 py-1 font-label text-label-sm">2 MIN</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Your Happy Path report</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Nine quick questions, a first direction for your career and where to study.</p>
+              </div>
+              <span class="font-label text-label-lg text-primary">Take the quiz →</span>
+            </a>
+
+            <a href="#dream-to-degree" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+              <div class="flex flex-col gap-2">
+                <span class="self-start rounded-full bg-secondary-container text-on-secondary-container px-3 py-1 font-label text-label-sm">8 CAREERS</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Dream to degree</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pick a dream and see the path, the exams, and your life in 20 years.</p>
+              </div>
+              <span class="font-label text-label-lg text-primary">Show me the way →</span>
+            </a>
+
+            <a href="../parents-corner/ParentsCorner.html" class="group bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full hover:border-primary transition-colors">
+              <div class="flex flex-col gap-2">
+                <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-3 py-1 font-label text-label-sm">FOR PARENTS</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary">Parents&#39; corner</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">How to help without pressure, questions to ask, and keeping your money safe.</p>
+              </div>
+              <span class="font-label text-label-lg text-primary">Read the guide →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Research Paper Mentorship -->
+        <div id="research-paper" class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-5">
+            <span class="self-start rounded-full bg-tertiary-container text-on-tertiary-container px-3.5 py-1 font-label text-label-md">NEW · RESEARCH PAPER MENTORSHIP</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Write a research paper that opens doors.</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Universities, especially abroad, look for students who go beyond the syllabus. A research paper you wrote and can defend sets your application apart, in India too, and teaches you your subject deeply. You write it, in your own words. Dr. Sheelan and our mentors guide you every week and help you submit it to reputable journals and conferences.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>You write every word, no AI writing</li>
+              <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>One-to-one mentoring, every week</li>
+              <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>A mock viva so you can defend it</li>
+              <li class="flex items-center gap-2 text-body-md text-on-surface"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span>Help submitting, no guarantees</li>
+            </ul>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#research-paper" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-3 font-label text-label-lg hover:bg-on-primary-container transition-colors">Explore research paper mentorship</a>
+              <a href="#book" class="font-label text-label-lg text-primary hover:underline">Book a free fit call →</a>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">Research paper · Draft 3</span>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">How do first-generation students choose a career?</p>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded p-4 flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary mt-0.5" aria-hidden="true">rate_review</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Mentor: “Strong question. Now add evidence from your survey here.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FOUR-STEP PROCESS & STUDENT STORIES -->
+    <section class="bg-surface-container-lowest py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-16">
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">How it works</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Four steps. One Unithink contact. Throughout.</h2>
+            </div>
+            <a href="#book" class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">Start with step 1: a free call</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <article class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col gap-3 h-full">
+              <span class="w-9 h-9 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-title-md tabular-nums">1</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Understand</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">A free call, then a psychometric assessment.</p>
+            </article>
+            <article class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col gap-3 h-full">
+              <span class="w-9 h-9 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-title-md tabular-nums">2</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Plan</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Your direction, shortlist, costs and timeline, in writing.</p>
+            </article>
+            <article class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col gap-3 h-full">
+              <span class="w-9 h-9 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-title-md tabular-nums">3</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Apply</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Applications and documents, reviewed before they go.</p>
+            </article>
+            <article class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col gap-3 h-full">
+              <span class="w-9 h-9 rounded-full bg-primary text-on-primary inline-flex items-center justify-center font-headline text-title-md tabular-nums">4</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Arrive</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Guidance on seat, visa and funds, and help as you settle in.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Student Testimonials -->
+        <div class="flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Stories</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Families who found their happy path.</h2>
+            </div>
+            <div class="flex items-center gap-4">
+              <a href="#book" class="font-label text-label-lg text-on-surface hover:text-primary">Get help for your family</a>
+              <a href="#stories" class="font-label text-label-lg text-primary hover:underline">Read all stories →</a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">MBBS Admission</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">“When the dream of pursuing MBBS seemed out of reach due to high cutoffs and fees, Unithink became my guiding light. From seamless university selection to efficient visa processing, their personalised approach was invaluable.”</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Arnav</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">New Delhi</p>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">BCom, Bangalore</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">“I wasn’t sure which college or course would be the best for me, but their counselling made everything easy. They helped me choose the right college in Bangalore that fits my goals perfectly.”</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Etha Shree</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bangalore</p>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-secondary">PGDM, Bangalore B-School</span>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">“UniThink played a huge role in helping me get admitted to one of the top B-schools in Bangalore for my PGDM. They were there for every step, ensuring I was on the right track.”</p>
+              </div>
+              <footer class="pt-4 border-t border-outline-variant">
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Rahul</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bangalore</p>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. UNITHINK IN ACTION GALLERY & LANGUAGE PRESENTATION -->
+    <section class="bg-surface py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Unithink in action</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Counselling rooms, fairs and university visits.</h2>
+          </div>
+          <a href="#gallery" class="font-label text-label-lg text-primary hover:underline">See the full gallery →</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG7cuDkLeC7YkJ_MQXXoTQcqzdZdxWuf48MlPG5U0kqMCSO8ozCgoX01Fg_V1cGoRZ4Bith3mR2A9_VodVBClbiruSrvZLLe2RJe0ZGsLwoNkRGku_lU1Z7Pgol5uTPt_42QXZONra3U7uQr9N02XxlEswHja067y1siBGzc-iaQJJUIHju9A8NjAkbQbxqtMGDzjDK3pJrwp4VHtaX30pT9Up5iKPoAMsKxKQQGWqKUEgC7e-2pHCrL4ii6eprNg" alt="Counselling session with a US university" class="w-full h-44 object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Counselling</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Counselling session with a US university</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Students and parents bring their questions and leave with clearer next steps.</p>
+            </div>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAD_JUlXQ__IxtKWDtmtlnrgru-LZLBwPdUg9LyyAD93n3AU-cnHVm5WhRghWn5--EtEGvO1Qsoy4q8mZ9Okxm4MVpvBKYfiNF4CqX86OpI21BikcsyR5oqgIdflAQvXIq_VjvOvB56EcB4nJCy8_YFoDOw2kkwIHwIHybNwHwh7YlqtI2ZBFJZSMGQiZ7sJ3-VsjHZmneh6KE4ZKSs_F5vnqSyrJcLTZi8XzeM0G9YvFUAgrI89iJqWJft8j__IYXEyUMP" alt="Student counselling session in Bihar" class="w-full h-44 object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Education fair</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Student counselling session in Bihar</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">We meet families where they are and explain options in India and abroad.</p>
+            </div>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCy3HWmTuWS_65dA0AlL4c1ZcPg0SZfoXa86cLN-nhimfySrVLOKl5IcQEcKi9UZQa5oNrQ0uShD6aYC-fvdHTB_gwMpH3vbrAKDlP9CAgJdOyElaaoXpgPcbZPBqSYtdH1f8BxHnbxljo1K8WTfNkMmxiOIJX7daCkTpBbvziXW_9EH2N4uSB5Xo-lVD3PjgtUkTQChxX5eGPjLDqq8YsWKJ8pTHGPMU5erBRVUNn_lM-z6jNvdcWNVL4Mds-kTw" alt="SAS analytics training session" class="w-full h-44 object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-secondary">Training</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">SAS analytics training session</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Skills sessions that prepare students and professionals for the next step.</p>
+            </div>
+          </article>
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPKu4gaMFnJMiPOc79kviLknjJcw5yad2eYSZvWtWXBHbIyLEUZmNN8-7x8e1pf6AaYjMNqcrWgP_hlEzYjEJd3Ot6aCVlBmgg-wG8Zn3rzbv8H1DzaJPmRffhoZPVlTcIVvdPraJADJqwRfdWkk5ZVLOyix0dBqGqYV4rYjSksxrlxlDVuws7tTXekZELR_EteUzl8-qqXU2mJyzcSyKmL7N9gXYcIwykv2Q3B7LSoai1EfJ9aGblRK9Bl48" alt="Dr. Sheelan Misra at the TIA summit" class="w-full h-44 object-cover">
+            <div class="p-4 flex flex-col gap-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-tertiary">Summit</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Dr. Sheelan Misra at the TIA summit</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Dr. Sheelan shares her experience with educators and industry leaders.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Language Presentation -->
+        <div class="bg-surface-container-low border border-outline-variant rounded-xl p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Find your happy path, in your own language.</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Our counsellors speak with families across India in the language you are most comfortable with.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Hindi · खुशी वाला करियर</span>
+            <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Kannada · ಖುಷಿಯ ಕರಿಯರ್</span>
+            <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Tamil · மகிழ்ச்சியான கேரியர்</span>
+            <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Telugu · సంతోషకరమైన కెరీర్</span>
+            <span class="rounded-full bg-surface-container-lowest border border-outline-variant px-3.5 py-1.5 text-body-sm text-on-surface">Malayalam · സന്തോഷമുള്ള കരിയർ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FREE CONSULTATION FORM & FAQS & GOOGLE/INSTAGRAM -->
+    <section id="book" class="bg-surface-container-lowest py-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Consultation Form -->
+        <div class="lg:col-span-7 bg-surface border border-outline-variant rounded-xl p-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Free consultation</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Start your happy path with a free call.</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Leave your number and a counsellor will call you back, usually the same working day (Monday to Saturday).</p>
+          </div>
+
+          <form class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Your name</span>
+              <input type="text" placeholder="Student or parent name" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Phone or WhatsApp</span>
+              <input type="tel" placeholder="+91 98XXX XXXXX" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">I am a</span>
+              <select class="w-full rounded bg-surface-container-lowest border border-outline-variant px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <option>Student</option>
+                <option>Parent</option>
+                <option>Working professional</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Interested in</span>
+              <select class="w-full rounded bg-surface-container-lowest border border-outline-variant px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <option>Career clarity</option>
+                <option>Study in India</option>
+                <option>Study abroad</option>
+                <option>MBA or career switch</option>
+                <option>SAS / data analytics training</option>
+                <option>Research paper mentorship</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Preferred language (optional)</span>
+              <select class="w-full rounded bg-surface-container-lowest border border-outline-variant px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Kannada</option>
+                <option>Telugu</option>
+                <option>Tamil</option>
+                <option>Malayalam</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email (optional)</span>
+              <input type="email" placeholder="We confirm who will call you" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-4 py-3 text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+            <div class="md:col-span-2 flex items-start gap-2.5 pt-2">
+              <input type="checkbox" id="consent-desktop" class="mt-1 rounded border-outline-variant text-primary focus:ring-primary" checked>
+              <label for="consent-desktop" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">I agree that Unithink may contact me by phone, WhatsApp and email about my enquiry, as described in the privacy policy.</label>
+            </div>
+            <div class="md:col-span-2 pt-2">
+              <button type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-7 py-3.5 font-label text-label-lg hover:bg-on-primary-container transition-colors">
+                <span>Request a callback</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- FAQs + Google Reviews + Instagram -->
+        <div class="lg:col-span-5 flex flex-col gap-8">
+          <div class="flex flex-col gap-4">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Questions families ask</h2>
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-3">
+              <details class="group bg-surface border border-outline-variant rounded-md p-5" open>
+                <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">What does Unithink do?</span>
+                  <span class="material-symbols-outlined text-on-surface-variant transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-3 mt-3 border-t border-outline-variant">We help students, parents and working professionals choose a career, then get admission to the right college in India or a university abroad.</p>
+              </details>
+              <details class="group bg-surface border border-outline-variant rounded-md p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Is the first consultation free?</span>
+                  <span class="material-symbols-outlined text-on-surface-variant transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-3 mt-3 border-t border-outline-variant">Yes, the first call with a senior counsellor is free. For a full counselling session or a package, the fixed price is shown on the page.</p>
+              </details>
+              <details class="group bg-surface border border-outline-variant rounded-md p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Do you help with admissions in India as well as abroad?</span>
+                  <span class="material-symbols-outlined text-on-surface-variant transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-3 mt-3 border-t border-outline-variant">Yes. Medical, engineering, management and other colleges across India, and universities in 29 countries abroad.</p>
+              </details>
+            </div>
+            <a href="https://wa.me/918826165189" class="font-label text-label-lg text-primary hover:underline">Still have a question? Ask us on WhatsApp →</a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Had a good session with us?</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">A short Google review helps another family find their happy path.</p>
+              </div>
+              <a href="#review" class="font-label text-label-lg text-primary hover:underline">Review us on Google →</a>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Follow us on Instagram</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Student stories, campus visits and admission updates: @unithink.in</p>
+              </div>
+              <a href="#instagram" class="font-label text-label-lg text-primary hover:underline">Follow @unithink.in →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="bg-inverse-surface text-inverse-on-surface py-16">
+    <div class="max-w-7xl mx-auto px-8 flex flex-col gap-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-5 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <svg viewBox="-2 -14 46 58" class="w-8 h-10 text-inverse-on-surface" aria-hidden="true">
+              <path d="M10.5 21 A7.5 7.5 0 1 1 18 13.5 V29 a8 8 0 0 0 8 8" fill="none" stroke="currentColor" stroke-width="6.4" stroke-linecap="round"></path>
+              <path d="M26 37 a8 8 0 0 0 8 -8 V19" fill="none" stroke="#FF897E" stroke-width="6.4" stroke-linecap="round"></path>
+              <circle cx="34" cy="8.6" r="5.2" fill="#FF897E"></circle>
+            </svg>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-inverse-on-surface">unithink</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-inverse-on-surface/75 uppercase tracking-wider">Education International</span>
+            </div>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-inverse-on-surface/80 max-w-md">
+            Career counselling, study in India and study abroad. For students, parents and working professionals.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-inverse-on-surface/60">Explore</span>
+          <a href="#career-clarity" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Career clarity</a>
+          <a href="#india" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">India</a>
+          <a href="#abroad" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Abroad</a>
+          <a href="#plans" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Plans &amp; prices</a>
+          <a href="#research-paper" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Research paper</a>
+          <a href="#free-tools" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Free tools</a>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-inverse-on-surface/60">Talk to us &amp; resources</span>
+          <a href="#book" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Book a free call</a>
+          <a href="https://wa.me/918826165189" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">WhatsApp a counsellor</a>
+          <a href="../happy-path-quiz/HappyPathQuiz.html" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Happy Path quiz</a>
+          <a href="../parents-corner/ParentsCorner.html" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Parents&#39; corner</a>
+          <a href="../guides/Guides.html" class="text-body-md text-inverse-on-surface/90 hover:text-inverse-on-surface">Guides &amp; Journal</a>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-inverse-on-surface/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-inverse-on-surface/70">
+        <span>© 2026 Unithink Education International Pvt. Ltd.</span>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#terms" class="hover:text-inverse-on-surface">Terms</a>
+          <a href="#privacy" class="hover:text-inverse-on-surface">Privacy</a>
+          <a href="#refunds" class="hover:text-inverse-on-surface">Refunds</a>
+          <a href="#disclaimer" class="hover:text-inverse-on-surface">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CONTACT -->
+  <a href="https://wa.me/918826165189" aria-label="Chat with a Unithink counsellor on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 rounded-full bg-whatsapp text-on-whatsapp px-5 py-3 font-label text-label-lg shadow-lg hover:-translate-y-0.5 transition-transform">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span>Chat with us</span>
+  </a>
+
+
+
+</body></html>

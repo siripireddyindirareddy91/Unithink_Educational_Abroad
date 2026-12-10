@@ -1,0 +1,8 @@
+{
+  "pythonFiles": 20,
+  "javascriptFiles": 10,
+  "syntax": "passed",
+  "lintCommand": "Not configured; original package/lint files unavailable",
+  "environmentTemplate": "Not supplied",
+  "productionServerSource": "Not supplied"
+}

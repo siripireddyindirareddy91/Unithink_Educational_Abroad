@@ -1,0 +1,80 @@
+{
+  "origin": "http://127.0.0.1:4180",
+  "syntheticInputsOnly": true,
+  "careerAssessment": {
+    "statements": 18,
+    "allMaximumResult": "You have broad, balanced interests.",
+    "missingAnswer": "Choose an answer before continuing."
+  },
+  "careerProfile": {
+    "mode": "Quick",
+    "stage": "college",
+    "answered": 7,
+    "restoredAfterReload": 7,
+    "backNextRetained": true,
+    "serverSyncTested": false
+  },
+  "collegePredictor": {
+    "defaultRank": 1500,
+    "observed": "NIT Tiruchirappalli CSE Target; NIT Karnataka CSE Likely",
+    "rankZeroInvalid": true
+  },
+  "admitChance": {
+    "defaultCGPA": 8,
+    "defaultIELTS": 7,
+    "observed": "Original Target results",
+    "CGPA10_01Invalid": true
+  },
+  "cost": {
+    "GermanyDefaultTotal": "INR 26.0 lakh",
+    "negativeScholarshipInvalid": true,
+    "invalidResultHidden": true
+  },
+  "emi": {
+    "defaultMonthly": "INR 51,107",
+    "amountZeroInvalid": true
+  },
+  "happyPath": {
+    "sixScoredAnswersMaximum": true,
+    "originalBuilderDirectionRendered": true,
+    "optionalQuestionsStillOptional": true
+  },
+  "forms": {
+    "blankRequiredFieldsRejected": true,
+    "validSyntheticProfileEvaluationBlockedLocally": true,
+    "validSyntheticBookingBlockedLocally": true,
+    "productionSubmissions": 0,
+    "paymentOrdersCreated": 0
+  },
+  "gallery": {
+    "captionRetained": true,
+    "counterFrom": "1 of 27",
+    "counterAfterNext": "2 of 27"
+  },
+  "guides": {
+    "query": "SOP",
+    "results": "2 of 114 articles"
+  },
+  "console": {
+    "testedToolSessionErrorsReturned": 0,
+    "portalException": "Clerk production client configuration only permits unithink.in; expected localhost domain restriction"
+  },
+  "responsive": {
+    "templates": 32,
+    "widths": [
+      360,
+      390,
+      430,
+      768,
+      1024,
+      1280,
+      1440,
+      1920
+    ],
+    "checks": 256,
+    "horizontalOverflow": 0,
+    "wrongSharedAssetOrigins": 0,
+    "incompleteTimedOutBatchDiscarded": true
+  },
+  "sourceContractEvidence": "phase9-build-final.log and per-phase tests; browser record is aggregate, raw interactions remain in chat tool results"
+}
