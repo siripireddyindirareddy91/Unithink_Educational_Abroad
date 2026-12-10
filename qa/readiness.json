@@ -62,10 +62,11 @@
     "url": "https://unithink-education-stitch.vercel.app",
     "status": "READY",
     "date": "2026-12-10",
-    "sourceCommit": "65e2692",
-    "deployedLayoutSmokeChecks": 36,
+    "sourceCommit": "1d38bec",
+    "deployedLayoutSmokeChecks": 717,
     "failures": 0,
-    "customDomainMoved": false
+    "customDomainMoved": false,
+    "deploymentId": "dpl_5MiVHBKMZ2f53zdG7TCEsmjdiboY"
   },
   "originalApplicationReplacementReady": false
 }
