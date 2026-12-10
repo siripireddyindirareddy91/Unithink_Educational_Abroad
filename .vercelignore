@@ -8,3 +8,9 @@ node_modules/
 *.log
 portal-pages/fixture-preview.py
 preview.py
+backend/.qa-credentials.json
+
+backend/dev-server.cjs
+backend/live-test.cjs
+backend/role-test.cjs
+backend/deployed-test.cjs

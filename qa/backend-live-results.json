@@ -1,0 +1,96 @@
+{
+  "project": "unithink-education",
+  "syntheticAccounts": true,
+  "results": [
+    {
+      "check": "Real identity-provider login for isolated account 1",
+      "status": "PASS"
+    },
+    {
+      "check": "Real identity-provider login for isolated account 2",
+      "status": "PASS"
+    },
+    {
+      "check": "Session is verified against identity provider",
+      "status": "PASS"
+    },
+    {
+      "check": "Public consented form is persisted",
+      "status": "PASS"
+    },
+    {
+      "check": "Assessment saves with a real database revision",
+      "status": "PASS"
+    },
+    {
+      "check": "Assessment resumes exact saved answer",
+      "status": "PASS"
+    },
+    {
+      "check": "Stale save cannot overwrite newer answers",
+      "status": "PASS"
+    },
+    {
+      "check": "Second account cannot see first account answers",
+      "status": "PASS"
+    },
+    {
+      "check": "Unlinked parent/account is denied student data",
+      "status": "PASS"
+    },
+    {
+      "check": "Student cannot access partner data",
+      "status": "PASS"
+    },
+    {
+      "check": "Private upload ticket requires authenticated owner",
+      "status": "PASS"
+    },
+    {
+      "check": "File uploaded through actual private storage",
+      "status": "PASS"
+    },
+    {
+      "check": "Uploaded file is confirmed by storage metadata",
+      "status": "PASS"
+    },
+    {
+      "check": "Owner receives expiring private download URL",
+      "status": "PASS"
+    },
+    {
+      "check": "Another account cannot get private document URL",
+      "status": "PASS"
+    },
+    {
+      "check": "Database RLS hides another account even through direct REST",
+      "status": "PASS"
+    },
+    {
+      "check": "Database RLS blocks forged assessment ownership",
+      "status": "PASS"
+    },
+    {
+      "check": "Client cannot grant itself administrator access",
+      "status": "PASS"
+    },
+    {
+      "check": "Anonymous direct REST cannot read enquiries",
+      "status": "PASS"
+    },
+    {
+      "check": "No payment success without configured Razorpay credentials",
+      "status": "PASS"
+    },
+    {
+      "check": "Logout expires browser cookies",
+      "status": "PASS"
+    },
+    {
+      "check": "Logged-out session cannot be replayed",
+      "status": "PASS"
+    }
+  ],
+  "fixtureEnquiryId": "4364f395-e55b-458b-8131-8b783c6c1879",
+  "fixtureDocumentId": "5885ddd3-eae3-4725-a093-1cb97e936820"
+}

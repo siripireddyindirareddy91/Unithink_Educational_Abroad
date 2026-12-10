@@ -32,7 +32,7 @@
    document.body.classList.toggle('footer-in-view',entries[0].isIntersecting);
   }).observe(footer);
  }
- const local=!['unithink.in','www.unithink.in'].includes(location.hostname);
+ const local=!['unithink.in','www.unithink.in'].includes(location.hostname)&&document.documentElement.dataset.backendEnabled!=='true';
  // Capture before target listeners so imported forms cannot transmit from this review.
  if(local)document.addEventListener('submit',event=>{
   const form=event.target;

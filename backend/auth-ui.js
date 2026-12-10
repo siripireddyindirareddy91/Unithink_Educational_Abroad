@@ -1,0 +1,1 @@
+/* The local compatibility adapter renders accessible native HTML authentication UI. */

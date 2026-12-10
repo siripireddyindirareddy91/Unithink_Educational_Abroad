@@ -10,4 +10,5 @@ __pycache__/
 *.key
 .DS_Store
 Thumbs.db
+backend/.qa-credentials.json
 

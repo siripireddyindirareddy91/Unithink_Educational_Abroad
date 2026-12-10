@@ -1,6 +1,6 @@
 /* UI-only enhancements. Original payment, lead and planner handlers remain intact. */
 (() => {
- const live = ['unithink.in','www.unithink.in'].includes(location.hostname);
+ const live = ['unithink.in','www.unithink.in'].includes(location.hostname)||document.documentElement.dataset.backendEnabled==='true';
  document.querySelectorAll('form').forEach(form => {
    const guarded = form.matches('.callback,.checkout,.guide,.tl-form') || (form.method || '').toLowerCase() === 'post';
    if (!guarded) return; // Never intercept local planner/selector forms.

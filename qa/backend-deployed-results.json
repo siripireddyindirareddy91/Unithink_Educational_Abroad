@@ -1,0 +1,63 @@
+{
+  "base": "https://unithink-education-stitch.vercel.app",
+  "health": {
+    "database": true,
+    "payments": false,
+    "emailNotifications": false,
+    "storage": true
+  },
+  "results": [
+    {
+      "check": "Deployed API is healthy",
+      "status": "PASS"
+    },
+    {
+      "check": "Anonymous denied /api/me",
+      "status": "PASS"
+    },
+    {
+      "check": "Anonymous denied /api/my-documents",
+      "status": "PASS"
+    },
+    {
+      "check": "Anonymous denied /api/career-profile",
+      "status": "PASS"
+    },
+    {
+      "check": "Deployed real provider login",
+      "status": "PASS"
+    },
+    {
+      "check": "Deployed account session verified",
+      "status": "PASS"
+    },
+    {
+      "check": "Deployed assessment resumes real database answers",
+      "status": "PASS"
+    },
+    {
+      "check": "Deployed private document list",
+      "status": "PASS"
+    },
+    {
+      "check": "Unconfigured Razorpay cannot report success",
+      "status": "PASS"
+    },
+    {
+      "check": "Deployed logout revokes access",
+      "status": "PASS"
+    },
+    {
+      "check": "QA resource excluded /__qa",
+      "status": "PASS"
+    },
+    {
+      "check": "QA resource excluded /backend/.qa-credentials.json",
+      "status": "PASS"
+    },
+    {
+      "check": "QA resource excluded /backend/dev-server.cjs",
+      "status": "PASS"
+    }
+  ]
+}

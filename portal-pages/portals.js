@@ -1,6 +1,6 @@
 /* Additive UI only: original Clerk, authorization and data scripts stay authoritative. */
 (() => {
- const local=!['unithink.in','www.unithink.in'].includes(location.hostname);
+ const local=!['unithink.in','www.unithink.in'].includes(location.hostname)&&document.documentElement.dataset.backendEnabled!=='true';
  const config=document.querySelector('[data-cfg]');
  const main=document.querySelector('main');
  if(!main)return;
@@ -18,6 +18,7 @@
  document.querySelectorAll('[data-msg],.status,.doc-msg').forEach(el=>{el.setAttribute('role','status');el.setAttribute('aria-live','polite');});
  document.querySelectorAll('[data-demo]').forEach(el=>{el.setAttribute('role','note');});
  document.querySelectorAll('.tbl').forEach(el=>{el.tabIndex=0;el.setAttribute('role','region');el.setAttribute('aria-label','Referred students; scroll horizontally to view all columns');});
+ if(document.documentElement.dataset.backendEnabled==='true')return;
  if(!config)return; // /login remains the original choice screen, not an invented login form.
  const status=document.createElement('section');status.className='portal-access';status.setAttribute('aria-label','Portal access');
  const message=document.createElement('p');message.setAttribute('role','status');message.setAttribute('aria-live','polite');

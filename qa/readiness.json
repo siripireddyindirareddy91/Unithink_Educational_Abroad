@@ -6,7 +6,7 @@
     "command": "python build.py",
     "output": "dist",
     "status": "PASS",
-    "testsPassed": 2103,
+    "testsPassed": 2108,
     "testFailures": 0,
     "skippedTests": 0
   },
@@ -30,12 +30,9 @@
     "Shared UI CSS/JS incorrectly rewritten to unithink.in instead of build origin"
   ],
   "blocked": [
-    "Original server/database source and deployment configuration unavailable",
-    "Production Clerk configuration rejects localhost; staging domain/configuration needed",
-    "Authenticated student-parent-partner ownership tests not performed",
-    "Original stage-scoped checklist storage requires account isolation fix",
-    "Real form/report/guardian delivery and payment sandbox round trips not verified",
-    "Owner/publisher review of 12 GET-404 and one GET-500 original external links; restricted/unavailable links and images need staging browser verification"
+    "Razorpay test/live keys, webhook secret and server-only database secret are deferred by owner",
+    "Administrator email, SMTP/notification and Auth redirect/recovery-template configuration pending",
+    "Original unithink.in domain migration not performed"
   ],
   "imageVerification": "230 public image URLs checked; 112 restricted to HTTP client, representative browser image loads confirmed; full image certification not claimed",
   "secretValuesReadOrPublished": false,
@@ -62,11 +59,25 @@
     "url": "https://unithink-education-stitch.vercel.app",
     "status": "READY",
     "date": "2026-12-10",
-    "sourceCommit": "1d38bec",
+    "sourceCommit": "See Git history for backend release",
     "deployedLayoutSmokeChecks": 717,
     "failures": 0,
     "customDomainMoved": false,
-    "deploymentId": "dpl_5MiVHBKMZ2f53zdG7TCEsmjdiboY"
+    "deploymentId": "dpl_GdhZmedTUWgpZv4PFvaXPQmHDLSD"
   },
-  "originalApplicationReplacementReady": false
+  "originalApplicationReplacementReady": false,
+  "newBackend": {
+    "provider": "Supabase",
+    "project": "unithink-education",
+    "region": "ap-south-1",
+    "confirmedMonthlyCost": 0,
+    "realServiceChecksPassed": 22,
+    "backendUnitChecksPassed": 15,
+    "payments": "implemented; credentials and real provider round-trip pending",
+    "administrator": "owner will supply verified email later",
+    "email": "enquiry storage works; SMTP/notification and redirect configuration pending",
+    "positiveRoleTests": "6 passed using explicitly approved synthetic-only access; temporary permissions revoked, denial tests rerun successfully",
+    "unitTestsPassed": 15,
+    "liveTestsPassed": 22
+  }
 }

@@ -104,3 +104,19 @@ body.phase3.home.is-live .path,body.phase3.home.is-live .way,body.phase3.home.is
 body.phase3.home.is-live .way:last-child{border-color:var(--ui-brand);border-width:2px}
 @media(max-width:1100px){body.phase3.home.is-live .hero-cine{gap:28px}body.phase3.home.is-live .hc-visual .hc-proof{grid-template-columns:repeat(2,minmax(0,1fr))}body.phase3.home.is-live .hero-cine .hc-photos{height:320px}}
 @media(max-width:767px){body.phase3.home.is-live .hero-cine{padding:32px 16px 48px;gap:32px}body.phase3.home.is-live .hc-visual{order:1;width:100%}body.phase3.home.is-live .hero-cine .hc-photos{height:260px}body.phase3.home.is-live .hc h1{font-size:clamp(2.5rem,9vw,3.25rem)}body.phase3.home.is-live .hc-visual .hc-proof{grid-template-columns:repeat(2,minmax(0,1fr))}body.phase3.home.is-live .hc-visual .hc-proof li{padding:16px}}
+
+/* Full Stitch homepage: documentary photos, editorial hierarchy and quiet surfaces. */
+body.phase3.home.is-live .hero-cine{padding-block:64px;align-items:center;gap:56px;max-width:1280px;margin-inline:auto}
+body.phase3.home.is-live .hc-visual{padding:16px;background:#fff;border:1px solid #e2d8cf;border-radius:24px;box-shadow:0 20px 60px #1b1a1908}
+body.phase3.home.is-live .hero-cine .hc-photos{height:420px;min-height:0;border-radius:16px;overflow:hidden}
+body.phase3.home.is-live .hc-photos img{filter:none;object-position:50% 35%;object-fit:cover}
+body.phase3.home.is-live .hc-visual .hc-proof{gap:12px;margin-top:16px}
+body.phase3.home.is-live .founder{gap:56px;align-items:center}
+body.phase3.home.is-live .founder>.f-photo,body.phase3.home.is-live .founder img{border-radius:20px;object-position:center top;filter:none}
+body.phase3.home.is-live .creds-grid{align-items:start}
+body.phase3.home.is-live .way,body.phase3.home.is-live .path{padding:28px;border-color:#e2d8cf;background:#fff}
+body.phase3.home.is-live .journey{gap:24px}
+body.phase3.home.is-live .journey li{border-top:3px solid #a51217;border-radius:14px;background:#fff;padding:28px}
+body.phase3.home.is-live .story{border:1px solid #e2d8cf;background:#fff;border-radius:16px;padding:32px}
+@media(max-width:1100px){body.phase3.home.is-live .hero-cine{gap:32px}body.phase3.home.is-live .hero-cine .hc-photos{height:340px}}
+@media(max-width:767px){body.phase3.home.is-live .hero-cine{padding:32px 16px 48px;gap:32px}body.phase3.home.is-live .hc-visual{padding:10px;border-radius:18px}body.phase3.home.is-live .hero-cine .hc-photos{height:280px}body.phase3.home.is-live .way,body.phase3.home.is-live .path,body.phase3.home.is-live .story{padding:24px}}

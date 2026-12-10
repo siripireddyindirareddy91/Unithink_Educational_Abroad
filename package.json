@@ -1,0 +1,10 @@
+{
+  "name": "unithink-education",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test:backend": "node --test backend/*.test.cjs",
+    "build": "python build.py"
+  },
+  "engines": { "node": "24.x" }
+}

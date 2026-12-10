@@ -1,0 +1,29 @@
+{
+  "syntheticAccounts": true,
+  "results": [
+    {
+      "check": "Approved guardian can read linked student portal",
+      "status": "PASS"
+    },
+    {
+      "check": "Approved guardian can list linked student documents",
+      "status": "PASS"
+    },
+    {
+      "check": "Approved partner dashboard loads",
+      "status": "PASS"
+    },
+    {
+      "check": "Approved partner can save a consented referral",
+      "status": "PASS"
+    },
+    {
+      "check": "Saved referral appears in real partner dashboard",
+      "status": "PASS"
+    },
+    {
+      "check": "Partner has no administrator access",
+      "status": "PASS"
+    }
+  ]
+}

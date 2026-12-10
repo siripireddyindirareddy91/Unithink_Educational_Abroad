@@ -1,0 +1,3594 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "before": "57c89bec24d9abcd3794c978a875add57287d0d6fbcee94d6b6b93e8d67e5ffc",
+      "after": "ff76805a84dec3eee5236bfe200d935808b75fe6b5125ab1b899333dacde9bb9"
+    },
+    {
+      "route": "/services/career-clarity",
+      "before": "dd379dfc2ecb19d049ea135ac2fa6c64743c066720d048caea28a9dd3eff657a",
+      "after": "05b987af3cab383e522922180efd156803cae76379dc2cfc8688e7979a770346"
+    },
+    {
+      "route": "/study-in-india",
+      "before": "405d663af7588e08ebb351931efe403f23498dd7a93d067d95d688360e0fdf52",
+      "after": "8063259a91c3c457c5bcb8306109e7f49de2b343c6ff5bde4110836544d40123"
+    },
+    {
+      "route": "/study-abroad",
+      "before": "a383cf15d4700f98379aa5237247b882198058edcf1cefd124baf2a0b2d167ba",
+      "after": "cc8c25d0b75fae46d318b31f06c01a66b2d254601235ceaf1b46c178be369fa1"
+    },
+    {
+      "route": "/research-paper",
+      "before": "c6015ea3578ad4361513832c63d56ae31083cec9b62fc1f6f3711e36c5e8f69c",
+      "after": "35eb9f65bd3e132b382bf2ab10c8cc91aa1147d5c997f312cad51128a3d409ca"
+    },
+    {
+      "route": "/services",
+      "before": "10113668abd59f4813212f976c4dbd2bc4e9e243bf9f7f4a64779eabffabbdc2",
+      "after": "36384b33c215a3217de2951151112c03b76fe0d16ae8a080f1a3529f89dc09c0"
+    },
+    {
+      "route": "/study-abroad/plan",
+      "before": "483c2730e9b78ce1ab9018b37581bba438a8989531fb772dc3a3681fdb3d973e",
+      "after": "18fcb31c55ce180b5702c310aee2419d187f69cd04edd344bf1ccc1ba560d88b"
+    },
+    {
+      "route": "/tools/career-assessment",
+      "before": "a435a05ceb339e4ed484c1166be97d42c58a1d2261e4cf0535a8b74ff2e8275b",
+      "after": "c063be07ab3adfc5a08eddcee5ea8d69ca5eb7d1665424d10de9431959f7fdef"
+    },
+    {
+      "route": "/career-profile",
+      "before": "2a9adb87b99e02a65af0aa52c6eb3e9901dc862138641f1a034d8cd4d774690e",
+      "after": "5820483851615042f69107b3f5a2a2e7d0f8401238958ccfe31aac682d7e2ca4"
+    },
+    {
+      "route": "/tools/college-predictor",
+      "before": "ce7d598f2705a4073234ea42bbe7a9356f8b3d4aacef0f9f481d95b779b323de",
+      "after": "da2c366ca22f7ae4b5cec302a66d087cf356d72c137b2ef8752cae50ec5e1f41"
+    },
+    {
+      "route": "/tools/admit-chance-predictor",
+      "before": "988dbc912d214634d66bcaf3084eb90bae3c329586c3b0ed0370e7f5e5a3187e",
+      "after": "c1fee4b8e901972666017820ae485486fc7dca42226c7b0c58f12bd5fdc4c7fe"
+    },
+    {
+      "route": "/profile-evaluation",
+      "before": "eca4697f806cce7edae4850cf96dd8d67e796bbb01aa19d35b675b60071a24a4",
+      "after": "d782b592291a9412287ed3f4e37c497ec224d429d7c2488aceca980c14e47ec2"
+    },
+    {
+      "route": "/tools/study-abroad-cost-calculator",
+      "before": "f5465998f9a558211354726b1acadd164c450fdca99f244a51baf51b328c1b79",
+      "after": "aa93658041c14a407f12bfebac5c10238492a70d71e6b32c921d3bae7186e170"
+    },
+    {
+      "route": "/tools/education-loan-emi-calculator",
+      "before": "4959b3b6f22b5d7fb1979583872e7f5a718fa438965b9e6a14bbd290b63bca5a",
+      "after": "192eb912a4533d7d15258861121cc2e54a8303e75fec4af3ceefc093afa3c4a9"
+    },
+    {
+      "route": "/happy-path",
+      "before": "79c4ba4689e9946a295638fd342e5d57e0195f76855f28d7728ad5c2f6484ea1",
+      "after": "86fb98fe043c8b8263d37c8d8f2878b3214dbfd2a74e539e217462325946b1ea"
+    },
+    {
+      "route": "/dream-to-degree",
+      "before": "1fbf3fae4694cce81f0ee8d675c7e4e8c237fcfcdecc54b716f912f7052bf85e",
+      "after": "379d759729ba0db5dd052fbf98a4519a5dfa3c49aaa1a9425689e3f7f9e6663f"
+    },
+    {
+      "route": "/parents",
+      "before": "975c6a87d9d751f108567febd06713e3663dc5ef8b85563b274c6a64d982e884",
+      "after": "4269f7c1719a5ef12e0fab2d57ae2b29e3bbbe73820ae2897cb7e2be5e0a053e"
+    },
+    {
+      "route": "/guides",
+      "before": "24095dbee8e5397e5a29a8206f082b4a9dcea02c395977a26a6d25fe7ea3f3c3",
+      "after": "6c6a4cd71f6d26575fb1db55ad7e4139869e1651493141426c72c301eb5c042a"
+    },
+    {
+      "route": "/journal",
+      "before": "9e9c1aea54f9f53b8b657d8ff56efbe0a090459baf2fbe8f7711ea7229f284ad",
+      "after": "dec8d0454de85f6c953f52558931e204f33018b1f901ff0efa11635717489d69"
+    },
+    {
+      "route": "/counsellors",
+      "before": "63b334d1ee9521ce170ede0c4f455a3bf3168ac49f954875e2978e247ce7e44e",
+      "after": "5f31baf6ac622df7349e1790061474a3c1e81cc356884e8f192f8f4299d6db50"
+    },
+    {
+      "route": "/stories",
+      "before": "69cea1b688c5a47da2ad7e9004b9d0f3396f2d21e73905feb3d6028b71eafbc3",
+      "after": "04f1d95c3adb64b356c8bfff845fd0ecbf289114a7824de3b818931a01c65314"
+    },
+    {
+      "route": "/gallery",
+      "before": "ab9bdebe23e2f86b8c4319ab98d2d136f161a422cbd720da0ff013e805f15913",
+      "after": "896914d7cae00546ba26745d50385371870282aaad3e1a9a6285952a0b08e1dd"
+    },
+    {
+      "route": "/guides/abroad-after-12th-or-after-graduation",
+      "before": "029ee47c5c5d2e9065ccd40bc3092436858af27cb24c2d54e0840617918facf8",
+      "after": "14de620ab30d1f7e81366bbafeae2e5d062496ddb5ec38091f1a0b71581621bb"
+    },
+    {
+      "route": "/guides/aps-certificate-germany",
+      "before": "e0bf79bc462a76dbcb4c3aab9dd227e7fa20b895ea4819d1259978afbb9cf983",
+      "after": "e58b6455c94bb9585c4e29e0ca89caad1646e6bc6d13948340245b7513d739ec"
+    },
+    {
+      "route": "/guides/australia-february-or-july-intake",
+      "before": "63eeeb12215c79b550c2c29a4cb8968fa336e7373f1223beecd8a6cc6d0ed6f1",
+      "after": "ef3d983d6a89485f79166a55f187232c1bfcb032fcb41b32eed75e5107fc2787"
+    },
+    {
+      "route": "/guides/australia-genuine-student-requirement",
+      "before": "6788e2d7cbcbf2a2734b3d34a64f95262f4d9775045faf5752a248a8d235bc9f",
+      "after": "0f78f1a43593d25cba37fa8a33c6d62a6b01400987122e297d425171c527de5c"
+    },
+    {
+      "route": "/guides/australia-student-visa-funds",
+      "before": "3d0a354cd12fb66d1285d55a449068df465332423c702362306a649647063ee4",
+      "after": "aef32c32e654e92c601070ae80f6450b5b636b1c38dac3b64c111a65e52c9fbe"
+    },
+    {
+      "route": "/guides/average-marks-study-abroad",
+      "before": "ad460fa5006597d58754d827b022bbd32144be5d867ec3abcd108bde9e2e17d9",
+      "after": "dc28b79b91a6f073c5077e09766fa21c2c7a368166b76c8462fc056be9eb8130"
+    },
+    {
+      "route": "/guides/backlogs-study-abroad",
+      "before": "e8695e0731df9c8504ecf1b9c49c83129b0d28f216001a1cbbea2c8b6da8cb76",
+      "after": "2a7bc6ad391b06005a18c412f467ac1cf2cc30c356773aa0f2d2d43ab30cd1cc"
+    },
+    {
+      "route": "/guides/bba-before-mba",
+      "before": "b03ddcb78e5ad04737ff8702301563c62fa0f54c31f7a2b1f4b66ad8208909a5",
+      "after": "08d9de50713418db650c0650f0c613c2869541e0775f70ef07cd616d5b2997f2"
+    },
+    {
+      "route": "/guides/bca-or-btech-cse",
+      "before": "c8c56284c907af0b3dd89c7a13794f75970485e10a6647a5c80514bd1804a4f0",
+      "after": "7543706203f33064084e68bf601fb16ee7e25ed13f98315ad077ef392c7b6ed5"
+    },
+    {
+      "route": "/guides/bds-bams-bpt-if-not-mbbs",
+      "before": "5bc2007386b9437fc30fd95dfb78106200b7474150d52878ce592480c8cd3d5c",
+      "after": "769cafa579a3a2c3a6eb8e52cafac72eeabb70f64b23279804d4dca5627eafce"
+    },
+    {
+      "route": "/guides/best-engineering-branch",
+      "before": "c1f2a4871da43673083ed2e8cb9a5fe402758b074e68e09b37eb9e74bbf0b1d6",
+      "after": "a64690b279d8bcecc02b90edd1a7a775215377689a2ed3c601fb1f1dba4a8150"
+    },
+    {
+      "route": "/guides/canada-college-or-university",
+      "before": "467dd5fd68819f61dcb172781d7539101ac2e66d7ec7f8e318639c0c17213bf3",
+      "after": "7b6773239d21ed6e3a275887d81d5242d944a207c79d0ad1171ffd6e9fa8f0c6"
+    },
+    {
+      "route": "/guides/canada-pgwp-eligible-courses",
+      "before": "3a7b11a00bbb62ec58219b7a20059b2eb76c14b414db187adc8b0c9688ccd94a",
+      "after": "6d9d96d0de740b01a678424ca99b17ad3e4bbbacb721c2f0377c1f7ad26672a7"
+    },
+    {
+      "route": "/guides/canada-proof-of-funds",
+      "before": "ab9f039f67a5eddc8297db4fe48d9a806c148756a3b71b298c971aae79308430",
+      "after": "f7fd8a7ca3174696719edfe5690426cf58c760136f21fdbc640e6415a831fd7f"
+    },
+    {
+      "route": "/guides/canada-spouse-work-permit",
+      "before": "aecca833364f1dd4ea5523672f8e4aeb79bb60cf582d21a6ed41c1cf08cb2c3f",
+      "after": "f515b8d671b4682ba4da2ecc659ec546b84d660389f58b51821c0a9f2af34a5d"
+    },
+    {
+      "route": "/guides/careers-after-12th-arts-humanities",
+      "before": "ec60b2b4458530a4a56b7ffcf667258e7042d6e6300462b5eef38228ef351c89",
+      "after": "2b3942c9b6451c4b60a736f6a9737c55403894d60f68cc5df46a0cea045cddec"
+    },
+    {
+      "route": "/guides/cat-percentile-for-iims",
+      "before": "b05cd9ff196e5034686249a2aec534d016021664d93849296534134fa575b448",
+      "after": "b792b6fb8111f65a1c090ede0396c5bbd96e090efe74090d8df019310d36fe20"
+    },
+    {
+      "route": "/guides/changing-field-for-masters",
+      "before": "28c27862ff3938a0c70fb67d2f76ed52ee98cae0eb97312a2f758e511607be23",
+      "after": "cb87d1c4c4482d8e30c22640194c90d76ec3f23735ac8331ee4946cfbbfb7c16"
+    },
+    {
+      "route": "/guides/check-college-ugc-aicte-approved",
+      "before": "6e7dd5f41bcae0299d30b1f97987162d8e044916a6f6e92ded926d985a1d9a0f",
+      "after": "3834fbac6c8a33b4a34b5b0ce6344fa0bb64e0f14a8620c540d16831857e0f45"
+    },
+    {
+      "route": "/guides/chevening-commonwealth-who-can-apply",
+      "before": "d23205ce2a8a64b36f85cc0dda0a180e13824e3aa8505f89bfc9b67bca3311e6",
+      "after": "0e08eb7d8c884b6b7547fdc2564abd419566737c47cd848f74a23f460e26038e"
+    },
+    {
+      "route": "/guides/child-changes-mind-after-first-year",
+      "before": "f4850124ebd5d6f8023d84b465bc924194e12a35e82a6953fdeb2f55ea075332",
+      "after": "d64c4c0969c4849cc0e7ad0582a13522bde68d0a7bc2d7f788aaac435cb2604d"
+    },
+    {
+      "route": "/guides/choose-mba-specialisation",
+      "before": "8007c820eceae70942c38bb42732ed31bc5e8faf4321490c376249967c58b5be",
+      "after": "83a7ece967942b9a3127fd7bf04e9764d4aee816fdb1cdf238dc371e526cec25"
+    },
+    {
+      "route": "/guides/coming-back-to-india-after-studies",
+      "before": "ff2817dc8068c2821261f6e9ae8ccf95103a8c24f98a423247986e79405aea5d",
+      "after": "911b1e7a64464e14ae0945d3b2abb659517613aabe83a2e2bd44cf5120f3defa"
+    },
+    {
+      "route": "/guides/commerce-careers-besides-ca",
+      "before": "b46ad8288ea909231ef0e53c0a23e383923b1a07ec0655d47b0a53bc050e8364",
+      "after": "a1c028c653f55fcf83ef3a8cd351d93d393eae5aac1fe37a5e0f32ba7010a6d2"
+    },
+    {
+      "route": "/guides/conditional-vs-unconditional-offer",
+      "before": "e3cd6946b5606282e74189fca4e6bc1b00b13d99e01a28e995408cf5055fe1b2",
+      "after": "5df277480cd328ccda847229d97d5bf5abb353d8219cb4cc45e244b3e8edf53f"
+    },
+    {
+      "route": "/guides/confused-about-career",
+      "before": "9c18dd2419f1ce8933f0a8be9b0d27053cb6c2bff10380c0b8909424ea02515b",
+      "after": "3e386cb220784b48f88d1bef9a43e400b705cac4135dde38b16c3b8b89c0713a"
+    },
+    {
+      "route": "/guides/convincing-parents-study-abroad",
+      "before": "407e497e34e3e0016413be08ba1a971d845a994f4a48a5e021431517a81289c7",
+      "after": "14e22c4fe0d0b76bdcb601191fa251ee7cb88ca1b98c3853db8206511a9e099d"
+    },
+    {
+      "route": "/guides/cuet-or-private-university-direct-admission",
+      "before": "cf4f5cf10045cdf864d734aedd8d4d6425436b0033944ae8620ccd68afbeac55",
+      "after": "6c41020c6d0c7ada31e75a2e7ec3caf3808673995b17e8beeb76a41a2ae475b4"
+    },
+    {
+      "route": "/guides/cuet-pg-for-central-universities",
+      "before": "caf05e0402031cbbf495926c826c1f1de77802d7578800ba20f4d5e895544e07",
+      "after": "8635ca7756269271738b3e18e78f69decbf712cd6dc35268868394721be82fda"
+    },
+    {
+      "route": "/guides/cuet-score-for-du-colleges",
+      "before": "abb68e45be1da8a4ea2609956232e5d61249052fe1596deb2194c0a788af9566",
+      "after": "ea015d22fd93df7efa292e49172dc93225354bc9e57922288609bfa701a5609c"
+    },
+    {
+      "route": "/guides/deferring-your-offer",
+      "before": "40a7f3d5380e6d399751c6f873e1eac4db6cc96d99ff2b05f8c838bcfd0f7a42",
+      "after": "d93d75c4b507f2680d0b84ab9cb91233ad78f4a20dfdeb652b8e22af31081915"
+    },
+    {
+      "route": "/guides/design-career-nid-nift",
+      "before": "7f6f0043405e84599fd9361d633e173fa22f23da0f52abb5a5d1b642a1e501a2",
+      "after": "cd635243ee55a4fb87a9f61c4eca0b0dc480f2f5e05b3a553585126457de4c2e"
+    },
+    {
+      "route": "/guides/documents-for-study-abroad",
+      "before": "5f2acc74c37f60dad8af979818ac02ade9400b2d1d92ea5f2cf3569faf4ee7db",
+      "after": "acb54801b313c4edc293446c75f9da84eaffb210bd78d4264ebd4563538e5e95"
+    },
+    {
+      "route": "/guides/du-csas-admission-after-cuet",
+      "before": "ad6974f33f12210d33f3ad1d00330270978949220583ac23dfef9d31314c6c3b",
+      "after": "bc0fd6fbf0d13fec7b027482b46bee022bcaf79dc45fd88ef91c331ca4f23b6e"
+    },
+    {
+      "route": "/guides/education-loan-for-study-abroad",
+      "before": "dcff35469fc3cfa8ce819545c579945b7fb23123b061b4ece7a9531eed09cfa1",
+      "after": "6cb93cb780c02aa3f381a363940850dc189103ebe5c256f9d880f0d3137d2425"
+    },
+    {
+      "route": "/guides/engineering-without-jee",
+      "before": "bccb9e85bca1888944351f843ef13d4250b2ed227ff571316faf12bd64d8108d",
+      "after": "607d612250b3a29e725b0a8bc50d96257aec65dae811c4875d1aea72bed8600e"
+    },
+    {
+      "route": "/guides/english-score-below-requirement",
+      "before": "22831b0ecdbd744b87f51aec98e49f1fea5989d8a7f754d48b7669e12e57099d",
+      "after": "ec0b3a93469d56f91e58745b6b9043a693d23943f210c68faac37de999aebb16"
+    },
+    {
+      "route": "/guides/first-month-abroad",
+      "before": "1f8bc3e3be261118e9ab41c3cadc73fc4d599390b052419987b24a8a6ef4a926",
+      "after": "5877c39631c4f7417e2fd1ad6ec4cdb46c107677212c87a1f0eca71af7ae1667"
+    },
+    {
+      "route": "/guides/france-student-visa-funds",
+      "before": "bb17d8cc57b6e3c16b391ed897c7209864401333119278ce6918f6f4eb2c929c",
+      "after": "050c64808101a928d7849c9a3ebfba43633ff51e52d3bc8f2cf8effd859d1d17"
+    },
+    {
+      "route": "/guides/gaming-content-creation-career",
+      "before": "ee6c90991a1a280a4f2cf57de81014372f4ad87090987fbe575280e1a3cd02ea",
+      "after": "e86ea77bde0d8e22e500dde16f990560bfda53851b8b18454afda9c7d85940ba"
+    },
+    {
+      "route": "/guides/gap-year-study-abroad",
+      "before": "0ac8cf767f2bc1f5483d4f73cde67b15f5f280430d884c416a3833da9ab7bde4",
+      "after": "166666d1c1943d5b56272a96134b96b8ad72c7a78bb9897ccc565921504bc713"
+    },
+    {
+      "route": "/guides/germany-blocked-account-steps",
+      "before": "01802616e1ca1c4fd1bf6ecbaed4451d34d8e5f0f5259e544dd6284ab48d70ce",
+      "after": "4634868da15c783db198182a493ee6555b344c1beeb7516cdea752ca7c0e6fab"
+    },
+    {
+      "route": "/guides/germany-job-search-after-graduation",
+      "before": "f8e5482665af6d9857aa473930a014c6372a1f6f5bf30b7b3517fbe729d9a21c",
+      "after": "2f373b3b9c956fce7adf2bc89131f8fdcf103ab402dfe3aa322cf3acebee2737"
+    },
+    {
+      "route": "/guides/germany-public-vs-private-university-fees",
+      "before": "3d76e7833b22cb6a5797d0bba330f8edbb868020a12ab9099dec2cba35967956",
+      "after": "8a26380b596ed4788d84efd769fd6942d3d73803ad3592c68cc0a107488e5356"
+    },
+    {
+      "route": "/guides/germany-visa-appointment-planning",
+      "before": "190c32497acd4ed6589d821730e98214b4e84a1b88e12d54e258a4b82f32b09f",
+      "after": "d5254c29d6d59851669b593369c200a3b840b9493426830044728cd7c58e0605"
+    },
+    {
+      "route": "/guides/good-salary-courses-without-entrance-exams",
+      "before": "f88996dc5df40a6c6b34d58ca5f242e4bcb273943dee065c987e7b43f2aadf35",
+      "after": "b97950772ec9756a1e094ab700311dc691f76848eecb78bc4db6bde779bf0915"
+    },
+    {
+      "route": "/guides/gre-gmat-do-i-need-it",
+      "before": "6f88c44a3ff19c12043054e7f67043059df5f43b28c22a65678275df53a40cba",
+      "after": "ea3e47e408e922b861ec25b04164116e369245144921453469ee14bc4d0a08c0"
+    },
+    {
+      "route": "/guides/health-insurance-for-students-abroad",
+      "before": "b1e6689d8c3bcfeddf8b875e214cd33030c38e7f76de00f74f104e02eef40ae9",
+      "after": "5fed2790d3709ecabe1ac11aad157d0e17239fc7846b35357df8a598ab792caa"
+    },
+    {
+      "route": "/guides/homesickness-abroad",
+      "before": "a6adf2ab60f9404a82dea882c1dd786127bfec95be10a84bc8820285240aa3bd",
+      "after": "b50128b49e86207186ba5d1279c9da1f5327b5704efed17b5c12ae908fc0ea94"
+    },
+    {
+      "route": "/guides/how-to-choose-a-counsellor",
+      "before": "62020e8fb63a698032ab26ee23464b9a7b00781c8fa8c850c77431ae1683cf53",
+      "after": "8becc09e1c550a84b15de0360cfeb2dfda301bdea706382ed73ea3be88202159"
+    },
+    {
+      "route": "/guides/how-to-choose-cuet-subjects",
+      "before": "d836f9ec0a6129a5ff022721259aca1426cd61a4104c08f6fb956236d40a7bd6",
+      "after": "4372f4b4bc2e186cc73c40ff6a18b3db9d6fab270075ee808cd052f4fb1a06ad"
+    },
+    {
+      "route": "/guides/how-to-find-scholarships",
+      "before": "76e51bc8dc00e23b8d758b3bd3c8a26f1300caf197629131602aa00971a20375",
+      "after": "cb50e770364fd45685b7c34f7b8512a2eb1334e81c09b682147aedf3338553c5"
+    },
+    {
+      "route": "/guides/how-to-shortlist-universities",
+      "before": "d779675a41e654ba2ca1557b43e2ec33c8be1a1ba2746d762a27ad202506ceea",
+      "after": "983a3aecaf6037a354efffd2ac157d02ae1d53e0fb50bbbe7794964574c7c347"
+    },
+    {
+      "route": "/guides/how-to-write-an-sop",
+      "before": "09663a613ec342057e7519f82da858f7f5d63831e7be6cff968fc7820cbcf470",
+      "after": "781bf696b2bedc9b74710645c881ea9ab24666bf9147f4be984ca3e607727acf"
+    },
+    {
+      "route": "/guides/ielts-or-pte",
+      "before": "37dc2da8222154930a447e9e0ff2a672fac06a97b93316fcb0ea40b97ef66783",
+      "after": "8304ec02a3f81155230bf6cbd20d3575c19f97484ad77e2e03b572995abab3b9"
+    },
+    {
+      "route": "/guides/india-vs-abroad-undergraduate",
+      "before": "b9985738e16ad8862d7de046ba6597e4ec9e1396fd56de3ed25fc6faac0e99d1",
+      "after": "1f48055ce74820f791697320f31d5349bb1199aef013d5d586c740dfc1ac9708"
+    },
+    {
+      "route": "/guides/internships-while-studying-abroad",
+      "before": "2d4151cefdb41d77fc6678b93e1edbd450dfff655d48617dba560ed9d245d5cd",
+      "after": "a9da0d47e02a5804e704f11935df84e2c25441dade00dcbd748d051c6d22ebb7"
+    },
+    {
+      "route": "/guides/ireland-stay-back-after-masters",
+      "before": "2179a40584bb7ebb5261a9f99f025d8f93d0b106310a34c105c791ee6e34d1ac",
+      "after": "b46bd805ff6b225b69874ac7689394c30fadd189427182bf5ea444b90de3989e"
+    },
+    {
+      "route": "/guides/ireland-student-visa-funds",
+      "before": "af767ea93bf6bc5cb00a31ee5f6a9c85b4f333114e47fd5c61304c5b045f576b",
+      "after": "72f77f90683ddc7e0e0b12b5125f0ab0230d26c3e085aefd2ecdb1bbd36c1e98"
+    },
+    {
+      "route": "/guides/ireland-tech-jobs-after-masters",
+      "before": "4d168b97fed833cf9823cf4a78160b7c1b8db242dedcfacd8fed7bee55cecfe7",
+      "after": "53bbb828c97b972f8d1d1109f7caae85af8a80c3a8fc38840ee022b0d6913a62"
+    },
+    {
+      "route": "/guides/is-masters-abroad-worth-it",
+      "before": "477c717cc86deceef17f25cdd5e4720d4bbf24ee8d757549cb3b7b111f70d958",
+      "after": "870d21193cf419b6910d586e130f2078b853cf5f1d49311ef5552a45608306c4"
+    },
+    {
+      "route": "/guides/is-study-abroad-safe-for-my-daughter",
+      "before": "3b3db6c92e2d773309bb1280489a592fe4f536e38745a78560a8ac2c73e60c70",
+      "after": "a1c75c172f49a317e8699d7ba69e9299638bbe23f2c8ee8eb9daa328b2a4f819"
+    },
+    {
+      "route": "/guides/january-intake-countries",
+      "before": "d320cf804a65ca035cc7ba3414c0af6c63cadd86d9b03aefd27e5893a966db0a",
+      "after": "9949cbc1c8b8e2e022a3de182556aed9571b6477403821efd84dfaca11c6777a"
+    },
+    {
+      "route": "/guides/josaa-counselling-rounds",
+      "before": "d788586dd3c912f8daede3fb033a4bbd2f61aa0e964cba511ec3de2b078be04a",
+      "after": "44617e1c693bd17e661996fa0c04367d5797c02544e329201fb70b34b77b66ee"
+    },
+    {
+      "route": "/guides/karnataka-neet-state-counselling",
+      "before": "a99e9cf56623a1593d8c72a8e64ed191ad8ae630377f79fe0357f8b046405673",
+      "after": "4bbbe678f0b40d25132ca4598fdee4ed536465c471bd603b14c5689008712a46"
+    },
+    {
+      "route": "/guides/kcet-counselling-engineering",
+      "before": "0012683459b7748bb02a1be20276df952689d02f1b2f75bc0afcc219d10f4e6d",
+      "after": "f5734a568a6392a27768bc46150e79ef2b68195b297531d896fced510105d350"
+    },
+    {
+      "route": "/guides/law-after-12th-clat-or-direct",
+      "before": "05d061f741012c47c41cfd14a28da09f0ff07af79cc34e8c78ec94f74e029ff9",
+      "after": "3a92656296cae38c9fbeab3e11fcc0f108052a6597ddc10c27caa67fb9279bcb"
+    },
+    {
+      "route": "/guides/letter-of-recommendation-tips",
+      "before": "d2f1d1519f8ae3ce5044c2c9fa839aa1f13a8de7394213254c90cbde6b2262ac",
+      "after": "26ae5cd4d8e0754948da9de270889cb0e40da97216561fd9de0ddc2a4d7fac92"
+    },
+    {
+      "route": "/guides/low-board-marks-options",
+      "before": "1475b2208832024efd49f001ba9d24357c321f1754aa25c8a0f691acc4469f04",
+      "after": "14b1c1094ae50e9531b56c102e2a5076e8aaec61500a91e1a26078e51d1dd0f3"
+    },
+    {
+      "route": "/guides/low-neet-rank-options",
+      "before": "4765b1f26c7453ec7c75cd8ccdb78a6ac68f3880f36afb822e47f88858856ab4",
+      "after": "ad886b965306a99042b9135ac116b5fa817173c4581906aa015c42d86dee5284"
+    },
+    {
+      "route": "/guides/management-quota-engineering",
+      "before": "8e84d023b96b4566441e0a93530ce1a57fed87391c3e8c5302ba3a16216c03b9",
+      "after": "87abd56070b8a09fe1bad4f93351dd0cc560715de9ba1a262a6d0e07518aba4b"
+    },
+    {
+      "route": "/guides/mba-abroad-on-a-budget",
+      "before": "af49b0c18cfa745d07d5595b5eabefc38f634cc0f9a556c06bf18dc537d42978",
+      "after": "df2c0f67aca510d98c4e0c5faef1dd5ca0ad2955d73683d3ab10ed10e8b914e9"
+    },
+    {
+      "route": "/guides/mba-admission-without-cat",
+      "before": "7463c3c8299b1283c019062a3e9431395fe73c0c6f0f372f720517c888744bc0",
+      "after": "8b0433483b469a3cbb7fd8d3f6e877ff32bee54c9781cda93f2591d3f3547171"
+    },
+    {
+      "route": "/guides/mba-vs-pgdm-difference",
+      "before": "2bedd92df629bfa9e54898f9044b7d72ab49291a059131506829af8f1ed1dcb8",
+      "after": "5cd50abfc01169617674c2634dc41b87f23e4f47072fa98965a3ff20a6c17987"
+    },
+    {
+      "route": "/guides/mbbs-abroad-nmc-rules",
+      "before": "e4f6241f0cce613976440104beb89c66f5d6ce0ae8607c4907d83e60a730a95f",
+      "after": "7edd57222e7771b81568d12d168a87d4f687e5b33c3f88458c3f224d5aa9478a"
+    },
+    {
+      "route": "/guides/mbbs-fees-private-deemed",
+      "before": "e72bf9088028549895e8490af2412724e90c07036e18a564bc5d6ad12abf6a61",
+      "after": "93016049137c08e402d1ec43fd2c52d66b60f920f3daa43203e03d7762046660"
+    },
+    {
+      "route": "/guides/mcc-neet-counselling",
+      "before": "98aac4644a63b149f6d530f39f992ef50768d1d39468d985b6768c6fd9d4a5a3",
+      "after": "17893c7bc1bb0801c0a49282730c2090d16a6151b6c391a26bf702c86942a708"
+    },
+    {
+      "route": "/guides/monthly-budget-student-abroad",
+      "before": "62cf2a44c8a61b178417ac2e0ac039da2f39711615ead605774a1dbd4ac8a0eb",
+      "after": "ce812a69a0239689d71eed7bd53711da152b1911865cab736ddadda73a3bc56e"
+    },
+    {
+      "route": "/guides/ms-abroad-or-mba-india",
+      "before": "91271db64ec57807ebae16212e9a63e149f71980e2584c2bd81e0d0d1fbc5670",
+      "after": "a8a1796600c0be7dd6320ee25bfc2e687abd8af127537e506d4bee46279a51f7"
+    },
+    {
+      "route": "/guides/naac-or-nirf-which-matters",
+      "before": "23bd367fbcf0f5e051d4e7e74b7a96793eb5a77e150d984a2ae780c53a8d850d",
+      "after": "d4a9b8bea85c416deed6026477a55070a27521f561a064e325f0f1bae8c559bc"
+    },
+    {
+      "route": "/guides/neet-seat-agents-risks",
+      "before": "07a875a62d5167167f099f6fcc966db2a6d7107e6ec7fdd9bd13b62b0ce3fd5e",
+      "after": "d5f2609aeac875f8bb1eb2c517526134a408d333e2e61b59ada72975a7c170cc"
+    },
+    {
+      "route": "/guides/netherlands-study-funds",
+      "before": "7e63c3397c78a02a476b78a3541f346fdeff875938214c916b15e18466f16f28",
+      "after": "3fc102727bf82400d00a45d5647ba3e13adf428b8d02752fb4e7027b5d28b917"
+    },
+    {
+      "route": "/guides/new-zealand-student-visa-funds",
+      "before": "96fa5a2d256d0815e466c108f35757c72a2f96ba7d0e86b119ea57f917c93a34",
+      "after": "7519f553862f0b59e4a94ca312ba8669179bfc7183930cdc5e6e3ed9da2aacf2"
+    },
+    {
+      "route": "/guides/online-executive-mba-recognition",
+      "before": "3ccea6c3c6f8788b747d104f777528e13d7b83a0506d86959395cc9529aebc7c",
+      "after": "644dcdb68c018c03c9ef3601e1ef3b3b5e39910732b44a28b36773592778a6a1"
+    },
+    {
+      "route": "/guides/opening-a-bank-account-abroad",
+      "before": "98ec3a3a2b7c2fe67ccdf9f4e89329f447672cbab240301d2cc7c12108ddd57f",
+      "after": "a8baf731a4925b04fec4f9fb7ad8eb0582fc9b2349f24b048bdcb4c47bd38e06"
+    },
+    {
+      "route": "/guides/parents-visiting-on-visitor-visa",
+      "before": "5b7b00ff44f6bca8a5d71ceda05d5612241a48f7bbc1be8c4495b39aad92863d",
+      "after": "16a5147de887d8e2030257fd1bdbf5503a1eb41adca7cb794f5569f98744599d"
+    },
+    {
+      "route": "/guides/part-time-work-while-studying",
+      "before": "1d93834808d31ba19424a106eff09a5a87c3393d979c25085ef88b0d04a1a6a5",
+      "after": "61605fe41577f4f17f727447d3fed659ca93ea3e499246b0f6c69100933c6195"
+    },
+    {
+      "route": "/guides/pcm-careers-without-engineering",
+      "before": "04818684f4f9024932675c547053c2ae387b258440d5f80a9c738307fd1b4f19",
+      "after": "e68682485457158d8e93a7e67ea41a57aa9bfc2858d7f08080253a8807792e00"
+    },
+    {
+      "route": "/guides/private-mba-roi-india",
+      "before": "6bc1f9624b8d5c37534803994479cfc7841be7d2abcffe3e2b73a46e04ab2a8c",
+      "after": "3f07eb94539eb5dce5b6db980bbe478bac611921f7e7a1b04355390798d8618e"
+    },
+    {
+      "route": "/guides/private-vs-government-college-degree",
+      "before": "ec8767645cedc2bf7bebf97afd61101b0a90b951ef1ef1806dd5c4728b130827",
+      "after": "8fab944f85335847e127d3a1117daf7c1796997dc9fa3ac0bf7d6667bbd0cb7b"
+    },
+    {
+      "route": "/guides/sending-money-abroad-for-fees",
+      "before": "8427fcf8ccf084eb048608eede7aa9143d9bcc98dbaa3f82d863efadffe724aa",
+      "after": "214502b7f55c63bc69ad503d35f8e3d425c89bee95eb8bbc43c2f1f9df68488e"
+    },
+    {
+      "route": "/guides/sop-for-mba",
+      "before": "5ef84c7e71d0126ce5cb6e33e9b39425429886aa7d1fb717676bf2b541ce2e6c",
+      "after": "4e0cf386ce0129c965fa460c6e619f03041bffb2d4cd5d246055d53d0de27953"
+    },
+    {
+      "route": "/guides/student-accommodation-abroad",
+      "before": "0135e506b83edf86a8bea3df9165ebc342c3512ef619ea58d0971d43843fb81c",
+      "after": "d8455a6623909935640363e73f49e39e1bc6d764c08f50be41c06b55c5da52d4"
+    },
+    {
+      "route": "/guides/student-visa-interview-preparation",
+      "before": "8e26e1d35b9f5b3cf0fad5d6eeaa2e80598d1478aae716ebe0c45d68003099f5",
+      "after": "3325c8eb995192abae365a6634d25bbc78f88e9ed5b5e1879b4708b77b121c73"
+    },
+    {
+      "route": "/guides/student-visa-refused-what-next",
+      "before": "def01e932b7636dae21c76b36908257b499d6e4a0a15ca68a468909094b3a519",
+      "after": "b99841d0d54ac506ec01415c6cd227ec44af2b971cd174aad2aea7b12ef12384"
+    },
+    {
+      "route": "/guides/studienkolleg-after-indian-12th",
+      "before": "9d69f8965246ee29ad6ae72c4404bb7f3e0f5c02e0164cea1246827bb862498b",
+      "after": "9dbae7d032a343bb12456c69b85edc3e1da87e8a853cd8d9ba00ee6799a6423d"
+    },
+    {
+      "route": "/guides/study-abroad-courses-and-pr",
+      "before": "6a3c749702ad08a2592ca5f0d415135c3f07fb309b92815a0ef9d63b6bb5afc7",
+      "after": "35650d731e45d11b139d8a6f6c3f94b69b7df9450b05a7cfe2960597d9f5faca"
+    },
+    {
+      "route": "/guides/study-abroad-timeline",
+      "before": "e22440358544e3716e86cd34940886f79a328481c3fd47ff0165c585eff1a563",
+      "after": "f41be83199f203dac68bcfab51656f2e36904512a18ffec492a4d0aa8d1078ad"
+    },
+    {
+      "route": "/guides/studying-in-germany-without-german",
+      "before": "2ec3a04743d7c8078e2161f372c9c8f57053b5a799df7512cb34581a636bd6e4",
+      "after": "f5d62881784c32f2c388c74520fa3ccd46f512b00438c67523806e8f9ef50e51"
+    },
+    {
+      "route": "/guides/switch-commerce-to-science-later",
+      "before": "ac6388dce2d57b4348a87dbd45e5e43fa552b38c42706071af30d10a5d8895d6",
+      "after": "f92ed9edbdb99a93f19c0cce2a5e1fe93bca358dd85d7f7645c5202042b5a0f6"
+    },
+    {
+      "route": "/guides/three-year-degree-masters-abroad",
+      "before": "451278f57a49ee92008859b2e29dc8ffc8e9c567be4f46e7561791d243265a90",
+      "after": "31bd68ffb626854fe141fb30490177b2c988265cd30cf94a28432c79714b002b"
+    },
+    {
+      "route": "/guides/tier-2-private-college-cse",
+      "before": "a0f0eb097b8336658fa5b750cbf4707c85c7c82ac41606271508f1da5d0618e3",
+      "after": "0a86cc712ae6a4357daeb4a643b4008f7c186512b0220124ec39bb41e9aab1b6"
+    },
+    {
+      "route": "/guides/uk-cas-explained",
+      "before": "d190470ae5b8b18cf9dfb1694b289d5db139d4daa20d99509e5158ed319b115a",
+      "after": "a480e0a82e3922f3dce8a49e8486cdc8107ab5e65fcaf9c36e76c3969fea0105"
+    },
+    {
+      "route": "/guides/uk-immigration-health-surcharge",
+      "before": "dd90d9e2581076785c42989712aad6f272559df9c3c4de02beede1df2236fafa",
+      "after": "ae13004b3d2a3750074f590ed9bfe63e6504668a2a2ec21beed08421538263cf"
+    },
+    {
+      "route": "/guides/uk-one-year-masters-value-in-india",
+      "before": "651b781e13ac3ec07af5a103b810249144e0f3e04aa94a118162459f63a17e08",
+      "after": "cd9084ecff3a1449452803ca1ba09a409c9c35a016e7ad9d4a0fffb4c9ad5026"
+    },
+    {
+      "route": "/guides/uk-student-visa-dependants",
+      "before": "ae8e3066e8a6306afa781c978316572e672423060303c546aae710f217547701",
+      "after": "910641734989cd013bb251d97fd0a08c6d53a4a9ea22265e78ca76ba1664fe09"
+    },
+    {
+      "route": "/guides/uk-student-visa-funds-28-days",
+      "before": "1d64c2325ff1582df0695eace4d8d7e69e466f1b35c241179a24465e09dc5558",
+      "after": "d894fae2cdd072cfe35182d55ada32109c251ca4a726e67af4e03bdd0605a18b"
+    },
+    {
+      "route": "/guides/us-fall-or-spring-intake",
+      "before": "01cefe0a9172c4eb33d19025ebf3b9baf581c89abe6189b8db60f16da854ad8e",
+      "after": "25b25040a5481e35205fda2dfcc1e92c35ac9f9824a22e960c9dc0513012a6a1"
+    },
+    {
+      "route": "/guides/us-opt-and-stem-opt",
+      "before": "cf39eb36f749f611af937de64dcf739f23860fc69e655f822fcd0e21b62c57f1",
+      "after": "c3f22bc7c0cbbf27772342b2aadd26ee50d68e68dd53ce9ba324cea667765d4d"
+    },
+    {
+      "route": "/guides/usa-after-12th-with-sat",
+      "before": "6e38bcdd58ec10898bf6540dbcd16c1a7ff79f8bae5fc5a42f38b29072cc795e",
+      "after": "670bed9a08155ad44532e6dc67c00f58b25b9d7379b53192bfc06c75545ac2da"
+    },
+    {
+      "route": "/guides/which-country-to-study-abroad",
+      "before": "74786c61bb81cbc1ba4a34ddd5153c43f0ff89e03559e61b4e21c17172a71d79",
+      "after": "475cb4d3f659320625a40df71b5ea6d0de30949b1f1c4ba95140a09486aec6b7"
+    },
+    {
+      "route": "/guides/will-ai-replace-my-childs-career",
+      "before": "8633cb7c173638edc841933c119b5666d8d9b2926b090c0e88c660cda3dc7fad",
+      "after": "019bb2105819ceccd3ca0b2e34937a17decd13ce61e9a785d3e2068284f5de9d"
+    },
+    {
+      "route": "/guides/work-experience-before-masters",
+      "before": "f7133071de86bce427120e65544239acf5cf05434c27ded7599fbab036bcc76b",
+      "after": "5e6202cedcdada610be4b93c840aaf7e0b32495e20e1ffb82a64b23f866e8ea7"
+    },
+    {
+      "route": "/journal/australia-2026-national-planning-level",
+      "before": "e838f6da43b33b46e4132d0703317ab4993a70be76439dff9dd362da56c05404",
+      "after": "7cbe8e94135afd465d2bd66e9eabd3dad43d28e8bfe2560f3feae4aacf7d30f8"
+    },
+    {
+      "route": "/journal/canada-study-permits-2026-masters-pal-exemption",
+      "before": "67b5ada1e72a8b93fdec3decfae6ee76ba46f1ef2d000a336c938c09183bcdd8",
+      "after": "02359d87352ff6e76c9bc6c0b2fc7cdb4131fe8779a935adea08bd7d1b4911eb"
+    },
+    {
+      "route": "/journal/uk-graduate-route-18-months-2027",
+      "before": "ed479434d66143a8ec713c44bcaf0bd72e5b487db298a727c1c09dfeab5d5845",
+      "after": "f1efd48de3638c584ad2c8b0295900e5e315b7afb33eb6066040a167568abef6"
+    },
+    {
+      "route": "/journal/us-student-visa-online-presence-review",
+      "before": "f1c4d33a120fd89324b0fabaf5b9608899fdbabdbbdf36af40431aa748273705",
+      "after": "f2391df248bd4007ace0e68dc2de159653816e3ac7da6797d705ccb8640d1535"
+    },
+    {
+      "route": "/guides/australia-post-study-work-visa",
+      "before": "5d45bae9e666d7ab8bc677a6c7cda369fdfc5d606ad82e96ffb97c3d7ff5c831",
+      "after": "7a0486b195b004cc6f835f36e1d72cbe83d7e2fee009a7ba85023a701d0d268c"
+    },
+    {
+      "route": "/login",
+      "before": "bef123f1b3d7a65aaf5ea9ad98e5453f94018b84dfcd29f547f36a6b89be7524",
+      "after": "17781cd2ac6d40fdb6532628d8a84496c462b556b732aa0e4af8c727b46e9a58"
+    },
+    {
+      "route": "/portal",
+      "before": "33af49b5100cad13761d8855ebfc3057ae33aa2ba16f16755d708ca4d0ed693e",
+      "after": "19a9511d376e194fa9abc046af225a53a7f81d1a630f82df9b82e24c04127d78"
+    },
+    {
+      "route": "/portal/documents",
+      "before": "19a88711bbac3b64c7285e2e6ae9afd8ed6956e304b7d94d039fab274ef911a7",
+      "after": "32361a3b01ba6e70ac8b94fbdce6b7db13097cfb6997948469a71a8db2d358ec"
+    },
+    {
+      "route": "/partner",
+      "before": "8fdbd88d98f1de4623cd1ce74deb5a2a0975f2ad166b1d7882d7d841f0b10905",
+      "after": "9682bdff797bb0637977fd2e062fea9e27cf8e0dac30260e0edc93d59e40bcfb"
+    },
+    {
+      "route": "/partners",
+      "before": "f4558dd7b570dc747abc6f64be97ba5faae197d13fbc922a1431e2041dd445eb",
+      "after": "decfe96ddd9f09e6df2aa618facf7b91bc038a7635864ceadcf8acfc485f4397"
+    },
+    {
+      "route": "/study-abroad/australia",
+      "before": "e34a3222319f428142b438918fd662e212976e8b4f1e9a02b4bd21a27ac5f19b",
+      "after": "69bbfce544687769b6d7829fbf7e87711d9c8f099ece8b4bd29247410f6a4fc7"
+    },
+    {
+      "route": "/study-abroad/australia/cost-of-studying",
+      "before": "be228ba32f949d32b9d3cb4573ef408b38e8087f9f54c62207e3f7840b4e65b0",
+      "after": "7dd2c2041277d58e4619da1b4ca230c4504b252dfb4f608b2bddc56d67699662"
+    },
+    {
+      "route": "/study-abroad/australia/part-time-work",
+      "before": "4b29ab8ba0317cfdebbdde10212fedbc44dde287754bdcbb3ce94dc06f859de0",
+      "after": "39c80a80cffa8d31504b0a541ce23214c55ef351241caedfa0937a25877bc599"
+    },
+    {
+      "route": "/study-abroad/australia/post-study-work",
+      "before": "51cdbf33a2ca318ead8412c908b75d3cd8afaefc45a01964d78252aafa2af068",
+      "after": "a8ef5fdfc42932f272e62a857000f380a52ce3b93a83f58a989ca81695d03493"
+    },
+    {
+      "route": "/study-abroad/australia/scholarships",
+      "before": "61cbef63e3e78b794000121793601a2b9b35eda4e66c8ade74335faf9dce0b78",
+      "after": "0a6cc7398bd78818c44dad3c7486b35f77825e4178639f904fb940725727b34d"
+    },
+    {
+      "route": "/study-abroad/australia/student-visa",
+      "before": "5767cfbfebf2fc8025e636cfbe04584238b00d2e2e3886933ae8384ce21809f7",
+      "after": "19f7d21f59c6b6854c3b10b2279f054108076230b80ef67f069ead2cc687dc12"
+    },
+    {
+      "route": "/study-abroad/australia/universities",
+      "before": "b1fc7db039eebee149659774323fbd19589b80f88528b4a841e1457097ae97ad",
+      "after": "bf8600d0d2b02d9811c5b280acc85035bcdd1bee6eb7e066b31b907ad762cc6f"
+    },
+    {
+      "route": "/study-abroad/australia/universities/cquniversity-australia-sydney",
+      "before": "8651f446185bd101a4c778cc054476dd3d8e9c0ab3382f2b966e2d765a2ee753",
+      "after": "69fcc05502aa07478e939764390e593a8382a43d694f30f24f8a44d6da61ca78"
+    },
+    {
+      "route": "/study-abroad/australia/universities/curtin-university-perth",
+      "before": "a5e23a0629becc3869b4f5ed254f02c093ab7cb91eb295844b50ce736af83cce",
+      "after": "aa003b64f1502255ac108c6a5ab0c4b5b5a14fac5cc75a4bb281d61f7c672069"
+    },
+    {
+      "route": "/study-abroad/australia/universities/flinders-university-adelaide",
+      "before": "46098bb152ab7fdcb5666549269340b0cdd1ab1a8e5c2cedf12a7dc17627823c",
+      "after": "6e4567bcad83561ec873050d11480d04d623bdda358ec192dd71c55bcda8f8b4"
+    },
+    {
+      "route": "/study-abroad/australia/universities/monash-university-melbourne",
+      "before": "d08e84d145cfbf1be289cee5f286b5e7f357e0470d51f7be3e92aba7f619de74",
+      "after": "8bc03ca7c628f97bc0d707685569becef16bc046667f903fd5ce373b2bca6f99"
+    },
+    {
+      "route": "/study-abroad/australia/universities/rmit-university-melbourne",
+      "before": "2fed0039cb3c298c563c988ce54cc75baefa1ff1ee5856f9df36912ebe76f871",
+      "after": "409ddd0fbe5f981d420a980e5a946fa6e4fdee2c622c4bfe3b8eb2fa92b36bbd"
+    },
+    {
+      "route": "/study-abroad/australia/universities/swinburne-university-of-technology-melbourne",
+      "before": "a2b3e2dbc32a14b95f611827982a7566cbe1c38dafe03feee5075c78969ff11d",
+      "after": "1aeac98e96837475dcf0a91f4e3eb925b4851508ecb8bac31b5c729b608067d3"
+    },
+    {
+      "route": "/study-abroad/australia/universities/the-university-of-adelaide",
+      "before": "8680e84680d0c00e78e8c868be59ff9f86559ce1600e32de38462e539ce37dea",
+      "after": "b3748acae43d4a9473f4ad2588de7ec43b80b63fe5cfd5e60cb767f419f96a8c"
+    },
+    {
+      "route": "/study-abroad/australia/universities/the-university-of-new-south-wales-sydney",
+      "before": "746dca1b8d8cef8935af9f18606d5dbab3f613fbfe2f886e613f13ea750aaa1f",
+      "after": "6fe47a97ab031fdf887d97647cad1ae56645b2fec85706579c55481046d203c0"
+    },
+    {
+      "route": "/study-abroad/australia/universities/the-university-of-queensland-brisbane",
+      "before": "6e165e2aa76945b73689781dc7e7a3a505f46ea355941e482dfb4bc284f101fb",
+      "after": "32b656b7e64cf13f4999c2b2eb503fab8ef2bf0c5b560b0b1818a45cf8228dd8"
+    },
+    {
+      "route": "/study-abroad/australia/universities/torrens-university-adelaide",
+      "before": "b3c2b02dea9252cd050a11abc96312f74fc053a8016a23c0bc2839beadbd0ee1",
+      "after": "8a7235ca62c39ad8bc3ad8896350a9dde1669e0aab90c1d07219fcb5c90a39f8"
+    },
+    {
+      "route": "/study-abroad/australia/universities/university-of-south-australia-adelaide",
+      "before": "23ba4c147172b75e00d2ed3cf19269fe1f619cacc6a2be24d0c3a91faa97b83b",
+      "after": "b2ac9ce9a1f2e39198e10b0ee8f469e9eb60b1731a3a6166a7433699809a5940"
+    },
+    {
+      "route": "/study-abroad/australia/universities/university-of-southern-queensland-toowoomba",
+      "before": "e6ad97cbe9599cca0de971cafef89cbc952827e9f85fd18cf4999a2d4ae77bb7",
+      "after": "43dea0e587fba96933a8c881789c79870097be7498175bf093e52c2e95fc2af4"
+    },
+    {
+      "route": "/study-abroad/australia/universities/university-of-technology-sydney",
+      "before": "8752161f649d15d32faf64fa5da1ec9e718c79420366553dd1d9434b4a1b1792",
+      "after": "244d060fc4e2e9de3d6088b73478f5a1310397278396538115d391130429cc41"
+    },
+    {
+      "route": "/study-abroad/australia/universities/university-of-wollongong",
+      "before": "4423d8e58c3f7f29d273f40382cffcbfb760011cc189815580ff39b28906574d",
+      "after": "bb2823bba0a6297482e4381016f4f318e7419f9e474f6444bf7cb2311e854499"
+    },
+    {
+      "route": "/study-abroad/australia/universities/western-sydney-university",
+      "before": "f7eb9812e5b4c83e044266b8670eeea6fdce70c6849e81ecd2a196ce6d17b249",
+      "after": "ad808ae9cecdf58b57451b78571c39d02810540e222a5af65c525df3ba3f58b0"
+    },
+    {
+      "route": "/study-abroad/austria/universities",
+      "before": "f12a0d36d3883ca02a4d37f658a15d59b7036733ec884401429c11c09e2c83f5",
+      "after": "03edd63fb3a1a4683da20c88788359bc9890fa3f0f67f92b1bfdebf8c85624e7"
+    },
+    {
+      "route": "/study-abroad/canada",
+      "before": "c00843ca8abee003bc7254d29283c99ced178d275f9b7e3bfc2fa8d18f93740f",
+      "after": "ecb885f4311b6873ee2b0d8caad96e4ac86cb76da0adc164eae2b25cbef76562"
+    },
+    {
+      "route": "/study-abroad/canada/part-time-work",
+      "before": "2b819b12eee116b4aa6c7c74e1aeda35ca21477c33f24117881feb16a851de90",
+      "after": "a5cb78aa98dfc010d50329dbb6bb2f90bbe69843f809d94816c0b420b52229f2"
+    },
+    {
+      "route": "/study-abroad/canada/post-study-work",
+      "before": "aa62efb4e51ba6dbba0d8ed10928814c84a710840d9f0bb6c890a5129b2ff7cb",
+      "after": "430042ca693415e6a37984ebbffcc42d926d00443b263e249c63f1739d6e48e0"
+    },
+    {
+      "route": "/study-abroad/canada/scholarships",
+      "before": "935b9cce4c38b14b7fc0c4f277407092f7f7dfdf949e67d7f4414ea61363c125",
+      "after": "92458eab2556bea9f0e91a2dd275a94446bc02e89f7b2591fff12c913c2bbd3b"
+    },
+    {
+      "route": "/study-abroad/canada/student-visa",
+      "before": "04baf9cd5da4f2408a202d2f53ac310fba4b4d7c8d2fa12cfe9d37ac3b6200bd",
+      "after": "8b93d119c8906cfb9137d13e9d5dc02cb18b8f2eeb12ea743c1c7f248893e868"
+    },
+    {
+      "route": "/study-abroad/canada/universities",
+      "before": "b101e6b085889571d0b5837195d015534ccff6687f7b2099726cc9dde23ec1aa",
+      "after": "9db01a784354d81bcded7762cee8583eee72677c165f5fa7329630e994b4fefb"
+    },
+    {
+      "route": "/study-abroad/canada/universities/acadia-university-wolfville",
+      "before": "c203aa30e667f7c492aa81592c5bfe5d21025f573c59f11ae534160c285d25d2",
+      "after": "0482d75f0c3074c86dbf4d6e96793310fc5edbbb2d1b684bee06ef8296ef58a7"
+    },
+    {
+      "route": "/study-abroad/canada/universities/dalhousie-university-halifax",
+      "before": "76b56392e81fc5746961a1c18697a928dbc531c34ed3d9db0fe5401aa76ac879",
+      "after": "078648f41a05d6f296f8b7ffc937ae2c112bbeed72f04ded1fa7f72c9000402b"
+    },
+    {
+      "route": "/study-abroad/canada/universities/lakehead-university-through-georgian-college-barrie",
+      "before": "6ca872e87bdddecd05d89bc037f6aa7ec89912ec68905b88a76219ea7e629844",
+      "after": "d7f04658bfc5150c9ed1d28a9c498a528e3ffaeae09f7056552a074618164752"
+    },
+    {
+      "route": "/study-abroad/canada/universities/lakehead-university-thunder-bay",
+      "before": "1bfc9b8137ae180e90b088a92e73dcb4abc2fac34b952ad38b1482e625252f46",
+      "after": "06cf40e06ba21d1478b5474560299e450b5a66b0b5b14427367f72c59f17e7df"
+    },
+    {
+      "route": "/study-abroad/canada/universities/memorial-university-of-newfoundland-grenfell-campus",
+      "before": "bd8783909cc885ddf78773514a3ba2419028c7e9def6c501f5ee108cf7e28310",
+      "after": "6b2e45f2628d7105c3dc7551f159fffeafb2507a6b64b3fb3ba4d713926a78f2"
+    },
+    {
+      "route": "/study-abroad/canada/universities/memorial-university-of-newfoundland-st-john-s",
+      "before": "165221f91daeaf0d0e5206e176a7a9529cf37875edb8396bca50c1303fa1f1c8",
+      "after": "e77d0e00d66f3dd71609d79d48e5cd85bdd4c1892e7639b56d22da36b16cdb62"
+    },
+    {
+      "route": "/study-abroad/canada/universities/mount-saint-vincent-university-halifax",
+      "before": "0bbe8c62f2f1b5ce871cfcba8db8b3d932beff8c487b4e1479d9dc48cf4d3b37",
+      "after": "1c22da7eaebf1211bc7533586d3f29e5207faf40ccc9f3faf2f57707a24a5afa"
+    },
+    {
+      "route": "/study-abroad/canada/universities/ontario-tech-university-oshawa",
+      "before": "77a492c5ffb046314c9de95bd3c8d15196ce4eaf3657fdc9449689a2a5b4215a",
+      "after": "dcd7ce1dab1607f94e20f14e98e2275876f2b98bd7e873228442c5e1b21b1fde"
+    },
+    {
+      "route": "/study-abroad/canada/universities/queen-s-university-kingston",
+      "before": "911c1b7aa89f5c697cd17ab606dc57459aa32ebb1afe63460312b3a26620afc3",
+      "after": "c82f6ffdee877ce216ef7c76416b0183aee3e0c5176fc59f0bf0f250d8509de7"
+    },
+    {
+      "route": "/study-abroad/canada/universities/thompson-rivers-university-kamloops",
+      "before": "7d1af8f1d4d61522fbcfe7dcd135781c3a70dd5e799d1bd83a8f69c44eb3c9f6",
+      "after": "da8a06deb429ade29195949e78edb2cf775415ddb6d34676cd0cfb02a711d0e1"
+    },
+    {
+      "route": "/study-abroad/canada/universities/toronto-metropolitan-university",
+      "before": "671cb751f5584bf7ea4718b4017e3f1fdf1fcca14b519d68432a3f2cc8a8d4e9",
+      "after": "6a9892ef3da0276fb5f0c1ee321772bb52c0fb49b3ecc419e17ac8f64e772ebe"
+    },
+    {
+      "route": "/study-abroad/canada/universities/trent-university-peterborough",
+      "before": "085ed87ef56c789c0d7c0a3be3ca86b5da281934baa91af807fa7438fd24c180",
+      "after": "9ce712928eaa7d0c6aaddfb5969297132a7aa9d955cd874721d02fe096d7e36e"
+    },
+    {
+      "route": "/study-abroad/canada/universities/trinity-western-university-langley",
+      "before": "2dc671098a201a088034ca954907bb0f2737ee42951ffccefacca3c360438c21",
+      "after": "40d490e4683699d0c641622a7ccd5fdfbfcf64b53f031ba7745ef8cc48b3f097"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-guelph",
+      "before": "ed5f8c6607b003fd97d68ba03b90bbff3de40e74fafc39581b20cd4366a04752",
+      "after": "14bb6ac3b4dd90f3b5f412fd039d9cc602f40887f29fe428695cf3245c429d13"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-lethbridge",
+      "before": "dda6c6b88ae5d13cc8bea06002ad807d3c4a07846b9cd09e37726ede84d57423",
+      "after": "d726c6f33dfefa17fda12bf782efeff53a14ae3edfadf0bb4c81395821a9c288"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-new-brunswick-fredericton",
+      "before": "bb4e19fdc28702b84ff7fb9d1bac6b16ad3832160a4a012932470d6c74b46f3a",
+      "after": "c21d28d9a34643ca4d801f9c3adad449be0ff8fc9f7427156d2107e481cd1c4d"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-northern-british-columbia-prince-george",
+      "before": "35d6285dd6c94ddd567a39f2316486889df17b923a88a212f82e85b68a9d5d80",
+      "after": "3da153c70e9b62fed31a5ae933a5fbc04247d3cda552b5aab589b837b32598b5"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-prince-edward-island-charlottetown",
+      "before": "489c38e66fec06feb974858d04d6103338c2c85e072f78179e7f86584017bc23",
+      "after": "3fdf49ff90f3328060adf7d4618c95ae4ada4bdffe7765bc76116a946e0d47f4"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-regina",
+      "before": "e6ca9a6e5bd39a22ede29ee2fa4f57cb01d9dcecf9812e83a1c5e0f224738050",
+      "after": "d8516c09363dbff7ff6145ce155a8cce86382da294447008670c0246f7cded7d"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-victoria",
+      "before": "acb99cacfa33048c40064c685a9fd878bc6fc59e1168b75b8f65c65df0df32cf",
+      "after": "6a7121d11d20176854281eeb77e09ea43af216c348c62cddb6c0725bcdaf2477"
+    },
+    {
+      "route": "/study-abroad/canada/universities/university-of-waterloo",
+      "before": "8d29374fbe7021d11b77a9f723c05ee9721c362a48a68ed22004d58e3c4d10e8",
+      "after": "9483e169e4f463a6c9694589cf2f1ef0318cd8416df1d821c7aa473800f57305"
+    },
+    {
+      "route": "/study-abroad/canada/universities/wilfrid-laurier-university-waterloo",
+      "before": "6185a74fddca7d7233c4497825d91dabc9b0b90cb5cd1b98c0531ba90cbfb708",
+      "after": "02cd11add72d59209247efd2cbae083aa0291950a3caf1c4216e3c400b3a0d9e"
+    },
+    {
+      "route": "/study-abroad/canada/universities/york-university-school-of-continuing-education",
+      "before": "7e3509f55d02b42d8b6c16ccbb85e901d07c9e1fa4af4a99b62642e0a56b4352",
+      "after": "6863c9db1fa4f47f1f4d3dc38acf4880122e9394007ffb0c9c9d43045db3db71"
+    },
+    {
+      "route": "/study-abroad/china",
+      "before": "0138bfe20c3faa30cfacc3fc1644978748512aa8912b4b865536c38f885dede9",
+      "after": "d6effbce181ba0fe976561421dcd69f5a1c61a3625b75830fb156b64d88305f8"
+    },
+    {
+      "route": "/study-abroad/china/cost-of-studying",
+      "before": "bd388604829332276d42195e486a4bcbdf0e0685e9eeacc914d43da722e8e567",
+      "after": "733e4084e1c0f774119d105bdf4b3d5dc85113ecee010d7cc9d11e6ae1e6756a"
+    },
+    {
+      "route": "/study-abroad/china/proof-of-funds",
+      "before": "515c04358b220808e14dd33d48df32367ab9aafe8d77798a37bba1cce76f886a",
+      "after": "fec2228d42365310e98645c88cecd78b8102a74bb3af53f3ce56e671fa9643ae"
+    },
+    {
+      "route": "/study-abroad/china/scholarships",
+      "before": "2067c1eebb5a7772696e346682959d14862cbc768d6fb0c79bd7977c25599419",
+      "after": "4f47737bfd77d63883244fa9efd3d62083bfdc775e796737c3633ca96b39f7e4"
+    },
+    {
+      "route": "/study-abroad/china/student-visa",
+      "before": "cc4a888f6a1323291550eb7b48d86ceb4b9db2fc83de48350f04fed3e0b1035e",
+      "after": "aa95d82cb1c4ed51cb6258d1f680ab40b28e6587e8b246ab979a5061bb01d801"
+    },
+    {
+      "route": "/study-abroad/china/universities",
+      "before": "49420433371204628ddc306586773058b542234297e0670911245da402cb142e",
+      "after": "69f9eadf3f6eb2fbae529007868eef7c92ed56fd1b74da37b0c60e703b16a2d4"
+    },
+    {
+      "route": "/study-abroad/cyprus/universities",
+      "before": "888a2927670f075453852b5dc759323dd2b626c8d0179182581d02eab9b37e5d",
+      "after": "9ed49d5c862a84fbc8c96a44d3b44c9d1b0e77250f7ad43e53d9fa1223c2d70e"
+    },
+    {
+      "route": "/study-abroad/czech-republic/universities",
+      "before": "bd13ff184e135ea51589966e872a86db34198a296e17caf52873b9f07d728f0b",
+      "after": "0aff95435131ed7b819f1a8559fc0440ce8682bd2372712551d5d8de0b204b83"
+    },
+    {
+      "route": "/study-abroad/denmark/universities",
+      "before": "4a5ca6d81f11f39dca8cdc31c0b92aeb2fd474a33371ffe52b81bb8aa48b5485",
+      "after": "6a70749477c8a74d20ac59f700af64f27ee2d80432a4adad60a7ce921a8fc02e"
+    },
+    {
+      "route": "/study-abroad/finland/universities",
+      "before": "249bf5783c142303bd71c48193eb10e8a8f6282107bfb19f3e3f604378f1bc50",
+      "after": "a43a55fe7633547c7dfe70c85b627ea7d8ffda67ed0f77b9cd39b6fc8b64a571"
+    },
+    {
+      "route": "/study-abroad/france",
+      "before": "1ba27f2b82b88c614d2fbf4cb94186ea4cba0bfc7a7aeee769be5d01c4214a9a",
+      "after": "b14b1c60ef43126a08b06a78eb5c3973362ad33aad2b9243168aaf59ba278b00"
+    },
+    {
+      "route": "/study-abroad/france/cost-of-studying",
+      "before": "f138092a50ebc060798aa8f6b006280e76845b616e03b3a2138cb04b9756cfc8",
+      "after": "5c63b63b30906e34be4479bc6a6c42f0b73157345c847225244fe55baa9036ad"
+    },
+    {
+      "route": "/study-abroad/france/part-time-work",
+      "before": "1e5571c12d35441893b7d50e6212f16dc224636ef57c721f73ade63492a55ac3",
+      "after": "1bac5a9f11520d1cce78e2685e7769f20fea587d6e029237bd332fe253d6d894"
+    },
+    {
+      "route": "/study-abroad/france/post-study-work",
+      "before": "9e5b4ab55eb80c86bc833b705e53bdc6b3d1ed08416a7d32128ffc7d0ae8065b",
+      "after": "54b03f7617c4079a76d4a0de804ba16089cf6eeaf77d85967b3c4713e5bc9627"
+    },
+    {
+      "route": "/study-abroad/france/scholarships",
+      "before": "99335f4829dd0df4e159f9ff759cb4783805d05b60596875ffa68628ae8ba0ff",
+      "after": "ccfc032f213a0642388cefc2b7d2bec191f9a219ce18e35d75f3dd344679c836"
+    },
+    {
+      "route": "/study-abroad/france/student-visa",
+      "before": "290faded86025eb21390449b2f18a94850aa10998fb110cdc8e077d445c7cb5b",
+      "after": "861bafbe16283079cf83636fe07abe8cc3b16abf935add64fff08f1606ef9f7f"
+    },
+    {
+      "route": "/study-abroad/france/universities",
+      "before": "ae1208d0e0d0cd284a4531243b482305a7e567eb7bbf52e1fed79d58c53dddb0",
+      "after": "03b867c0f5dc32115e7e23c2c2c1a2581560fa7cbfa98f5f2735b59e67614f8a"
+    },
+    {
+      "route": "/study-abroad/georgia",
+      "before": "5a5066e8f210fd79a4a23dabcb88238406510c6bec17112924768498e988a690",
+      "after": "babde17cc02bf703105a8ca60c33bbd15541f7d99faaac05b283763f94288d07"
+    },
+    {
+      "route": "/study-abroad/georgia/cost-of-studying",
+      "before": "cec9ee3f0446ff19e87a79e60941de42a881f7876f48d3ab79365e6eabe6039d",
+      "after": "191b891c1550c219fe6de343e9d5733ac8d2d37190a0cc84ff30d1e1518f48fa"
+    },
+    {
+      "route": "/study-abroad/georgia/proof-of-funds",
+      "before": "4ac3fe8f48ef51f0f202d0f40723246a3e144d531803ca701c71a217cfd3d59f",
+      "after": "e664c9b79cd7946043a43d651e9ecbcf5d58655344687bc2694eb1829d3ecf40"
+    },
+    {
+      "route": "/study-abroad/georgia/student-visa",
+      "before": "b77cbd8b549a2c407d7436cdfbcf0b777c1628aa02090a25040803ff930803d2",
+      "after": "d4b8386dbdefcb7fa77e71863fb652d27f1797374ce6d970dfe805778be3568c"
+    },
+    {
+      "route": "/study-abroad/germany",
+      "before": "933d281e7bf1ff5dfbe67fc5cdae21aee959ac42865570e23b1a0c52cedafb05",
+      "after": "8de5fcb4d0481ecbf902bc58fae9f8274ab755af440aaaabf247a12de3948a6f"
+    },
+    {
+      "route": "/study-abroad/germany/cost-of-studying",
+      "before": "200ce15504c1c52be51398e6507214e69200481b48582fd58277afa750dc356b",
+      "after": "c66ee9871387e3dbaee506d9158859b179b434d4d8afbb752c6007cb0a32529e"
+    },
+    {
+      "route": "/study-abroad/germany/part-time-work",
+      "before": "4bd95eb2bb30c3583b3148cd8ebe2a814e48f723c733f48d2e7f47b035fe2a0b",
+      "after": "4834d2bab9eec47aea8627b1f21042f1ab130c57a3e6da461425239ca686581b"
+    },
+    {
+      "route": "/study-abroad/germany/post-study-work",
+      "before": "b48a4b5ffb3d5f7833d3e54160f7fc558b8bdf3a8db638ad35cb27f3a4ba9d09",
+      "after": "a9003067219f75c7f7ba7b7641b091aef291b666e9f916e35d51b6b5cff19d0b"
+    },
+    {
+      "route": "/study-abroad/germany/proof-of-funds",
+      "before": "b3f8fd0b73c142887c4efbc4e82d9d54e064ea891404ad22c35f71c8ac48b795",
+      "after": "4545ca503887ce39e43ae1c153d512392139fc02500df09a338db3aad71ecfe3"
+    },
+    {
+      "route": "/study-abroad/germany/scholarships",
+      "before": "227d8d92f7df20bda6233292d87126d0c4264ddf24ae3d336d717d9ff1c97f43",
+      "after": "bf0220bce1faf693cb0be975a59c3e0895ffd1f740b99e416d3df35b1afa55b8"
+    },
+    {
+      "route": "/study-abroad/germany/student-visa",
+      "before": "52eaffc878ad655885d364d861097777fcfd28b7d35efb9c82e44d381c14f463",
+      "after": "ecf8c506c92303e0253e533c3a6c8479cb789a7a4030d4168ef189919b0e4e25"
+    },
+    {
+      "route": "/study-abroad/germany/universities",
+      "before": "6ce2fc2dafb096d4e7f201e9bddbca5630d6b4399759564e6350da4309ea4581",
+      "after": "b6c7457c0ba9d132bbfb17a1b349f32c5f4e8cfecbf41cbea30ec5d78bef8b12"
+    },
+    {
+      "route": "/study-abroad/hungary/universities",
+      "before": "9856f0e4cab9358b1ca5e104f8b9153bcfcc2c3686a1de4738dd6f733eb6f23b",
+      "after": "2bbef142543fb5837b9fd6eb8a2e04a2161803d1ea0abc10ca536c3ad09e7ed7"
+    },
+    {
+      "route": "/study-abroad/ireland",
+      "before": "506fa855fae5f95761665e79fe6cfbdecf1d42d67f632fee7e0665f9726f3ee8",
+      "after": "153655f4ecc073d2e8fa283bc2860829e484afcc178db372544600ce543e8baa"
+    },
+    {
+      "route": "/study-abroad/ireland/cost-of-studying",
+      "before": "5568ba76ba825b0709ece0b186904f34a6cc567ce8e97ee403b1c1b6714eb69b",
+      "after": "d9529d3552b37f408e8a93c11d8b20d45d67a0767ee2a07a07879ecac56c09b3"
+    },
+    {
+      "route": "/study-abroad/ireland/part-time-work",
+      "before": "d3b08c20dd56e63b2668a50cf53881a0537466da2cc41d669d9aae19d4aec356",
+      "after": "e9d6722111c76a2b3ad61a40ddd70925b0ea3276b031dcda407915d05433eefb"
+    },
+    {
+      "route": "/study-abroad/ireland/post-study-work",
+      "before": "7137373c0abcb2ce89d42741da2cf9eb2b3500ada4717d8ba650b8ce91bf9dd5",
+      "after": "b3ed223601fea9ec30044d93dc56bfe7845dcd20a39e84ba5e67a1d1ef854973"
+    },
+    {
+      "route": "/study-abroad/ireland/scholarships",
+      "before": "2b4d0df5a1a927c3ec47c2b2cf947d8776d10f4cfac8dadc704475e92a09b3ab",
+      "after": "28eb2c3e4535233cf0ba8b26156b62dcbfeaea7fa2bd57f0a235cbad94c65e0a"
+    },
+    {
+      "route": "/study-abroad/ireland/student-visa",
+      "before": "b92f500696a76c552775c80fa61296cb7d304d94ba6e67a206d748c99a126529",
+      "after": "d324bc9c46b424279c0bc34e4e2ae3af5c163702ce7b3f9169ed6598a4360e3c"
+    },
+    {
+      "route": "/study-abroad/ireland/universities",
+      "before": "b0f5b1446960ac57cda40cb89ef387df826932165487a59f40979dfd3ca16642",
+      "after": "12d5d82e31c8fe429efa82fa3415ef8800908e9c5146af0abd13d89ffef28417"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/atlantic-technological-university-galway-and-letterkenny-campus",
+      "before": "e1d860ea10a62e18350b60ef42ac2bd5f28610c803cb57574c8c08dcbaa960dc",
+      "after": "b49ee4fe7be5c4025abbc97baf5965bab411ab978b3671f4d3703fdd5df15975"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/cct-college-dublin",
+      "before": "c407718a4a9431ae86e9e19fa8d0a7fc1af9cbb13332d8d260db97f51cef09dd",
+      "after": "2323ca14235aa46f30d419f68d7d466a5b4c3f40b2d591f846e08db8e936701b"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/dublin-business-school",
+      "before": "7eba1490f016e912c742e8f53c4cbd26b9cfd933329741b6bc378bc52a70db72",
+      "after": "f830fb3ae4199b2ef7d82d11c4c49a8cbfbe71d83c05ad13afa547c58a4faaa5"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/dublin-city-university",
+      "before": "134faa2dc76953a3a3d533c782b6779cfecf46f60d29bbd24f143f7ac35c0a6e",
+      "after": "7364c841a25baa9061977465d5e040f9c876fb2084e1a8787a8a277d88eeefb6"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/griffith-college-dublin",
+      "before": "f82159ffa4e1c1e325662acc1041a990b98b9dad45b32ac86aaefdc965509aeb",
+      "after": "29de97072d2c3e48a928aef9332d87fc1774975894cd150ad41c45f4ec167ee6"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/national-college-of-ireland-dublin",
+      "before": "4392de9030bc8d94975eae4889d920426414d2a00de72417079c335621aa374f",
+      "after": "65df5b7b1302861dec28c486fff9983c76f9190e24fb8b24de1d15e321d1b932"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/technological-university-dublin",
+      "before": "b49ffe29561cd8cbd4a69bab790531c8ff5364ac53e361f44730a4b8e00cf8f7",
+      "after": "4dba8a99f1f046f7de1bf00df21e03f0f87857433578803428489a313f3aa2e2"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/technological-university-of-the-shannon-midlands-midwest",
+      "before": "2f27798661a562cfc87ef623b7696093d5f9d0bfda1126288f080b0b7759a60e",
+      "after": "15d63bc14012866acc81b30def985b490fc1058b060f30354f5ec6d11afbfca1"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/the-national-university-of-ireland-galway",
+      "before": "76e41193c9760d418deaaed1f28b74f5589bd9e6afc0705bbd9925ff402e6f58",
+      "after": "f91adc5e3bb85983e893a1d117b67e6969f3a73f4ca26e2263be68761fc1702f"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/trinity-college-dublin",
+      "before": "fbed283e4f51158667954eb5e6c0373ad54ac7a0344520fbad9739a5b81c29de",
+      "after": "9ef5ba8248765adef26fa87287f6b58c6aabcc5cc5857f37655f4a5aa1c488c2"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/university-college-cork",
+      "before": "1e5c35399046360d386ff18d34f4f88a402a1380bf61b3cbed1114e928e0bab2",
+      "after": "220b2ca930964682afe2d5482229fc4163a5ab3240e686edb7a0e5568f44c485"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/university-college-dublin",
+      "before": "d2ce6c63bcdca5c40b4412f725490f7cf9450ce1de5ec69fc799558e1d355f65",
+      "after": "923cb617cbf6c8cd1f67d3d52b7ceec1d081d08bbd20fb6af468a4d3fc3ebfff"
+    },
+    {
+      "route": "/study-abroad/ireland/universities/university-of-limerick",
+      "before": "e381ee16f6e3d3875162745ff2acc9862b7d6b7939a409f8f9e12d256c2787f1",
+      "after": "673a1d6ed9824e67fa33c517e6a6528e5d7c69a126461e98b0bb73c5809b5d72"
+    },
+    {
+      "route": "/study-abroad/italy",
+      "before": "861d852ba4ee5f4c465076225bca0e17269b8d7a42c9913dcd2b4001bdf4fd93",
+      "after": "bc5e3e83dcdb625580a6cdcab3ddf71de93739fc3134f98abc510dad2589a0a5"
+    },
+    {
+      "route": "/study-abroad/italy/cost-of-studying",
+      "before": "2883762cbe1898b5d05948d94ea615fc6d14c29f3f78016f8a80501a17648728",
+      "after": "045a90d34342e9c5db0f8eaa3903903dc1b5a8ae575e68cfb34cd800b00a0a57"
+    },
+    {
+      "route": "/study-abroad/italy/part-time-work",
+      "before": "e34c64a0c829b985046d556e362f97f1282357f5f7a321f1dda43d9bc5e96b17",
+      "after": "16237313ae3dc5f780a633a863893c2cf13b1ada6c7d8ebd1c3204fa8bd969d1"
+    },
+    {
+      "route": "/study-abroad/italy/post-study-work",
+      "before": "7faa30055eba6f4dcc1388828749deca3fea2532eab17c7a4878153698c50609",
+      "after": "2afbea7ce9e5349d7f1a0a47102da67937d4c7f6da929dfc7a330ded97da6e81"
+    },
+    {
+      "route": "/study-abroad/italy/proof-of-funds",
+      "before": "8ea696eb98938f4782c7fb6960a05fc197ebbf304f665095fcd45a3f81701186",
+      "after": "906bec3afd4b5ec3391da5cb41f165121edacabaafb521067f339c639961ff4c"
+    },
+    {
+      "route": "/study-abroad/italy/scholarships",
+      "before": "62f1ac1b02683e11d0c941f971b22539fc6dc373651e3b23833a7fdf10141cdf",
+      "after": "73c00019545ad5f711d62c9160750e5f586adbaf13dd901ea13467be627754d0"
+    },
+    {
+      "route": "/study-abroad/italy/student-visa",
+      "before": "b6665725030d7de1b5b5cb5cb647b6e7f11069371ec2b18b2d145a21a802400f",
+      "after": "f1ca4ebfabbf0b94282e4059d1720ee7b79a30d7fdf69cf5f9de164bfcbc42a7"
+    },
+    {
+      "route": "/study-abroad/italy/universities",
+      "before": "ba0f1cb7cca2a583e62bfa2ffc8648860fbd448685d3e6935cc0c933938b43a2",
+      "after": "0f74cb652128bf128df7724dc314b1c56bee3b3787966c3c99b3d17c511afcc2"
+    },
+    {
+      "route": "/study-abroad/japan",
+      "before": "f6ef2697871b58e0c979ff8a8d8c46d1a9a88bdefd3e8cebce320c5dc1f32105",
+      "after": "ff158981eab6d1cd0e6420ea1d8904f6695183cc993e4bec69b013f3cd67fc40"
+    },
+    {
+      "route": "/study-abroad/japan/cost-of-studying",
+      "before": "30e3009832f4baeab906f9df80745a8f48977a04bef909369d942577f8095843",
+      "after": "b52742b27c0c6862e2bdae491693237ff2a29f4a4c73389fe201004589a4edb6"
+    },
+    {
+      "route": "/study-abroad/japan/part-time-work",
+      "before": "2c4a2f0a667e11bc9a30cdde5b7952cd684b622faf765f163e8b925282254300",
+      "after": "a3b6a1363b86d70cb8d15e9fd75c5765041b81f3997faee1d20bfc6ef863ef28"
+    },
+    {
+      "route": "/study-abroad/japan/post-study-work",
+      "before": "b271f2f52494eecbb800c576327c23a6d1c18082a34ff7e518d28612174b6bb6",
+      "after": "bcbcc1657212737d6e0e9915d8ac47a61d61078dbeb5c080b4b04901a41d0e5b"
+    },
+    {
+      "route": "/study-abroad/japan/proof-of-funds",
+      "before": "1fbeb4665b923d549bd998371cfc9728500b3cff01f2a1dc6a0ee871efea5868",
+      "after": "c84849490df4b68297ef8a9c05cd4df2217cb059659ada949ff732b813a122af"
+    },
+    {
+      "route": "/study-abroad/japan/scholarships",
+      "before": "e64b6a7b6d3de2fd969a55eef77cbf65bbcbfb815e0d355a61676425219b1a8f",
+      "after": "db37fecc81e6edcc0bfdc25a32567a745a71ad7e3b936a449d727b8b87fbe49a"
+    },
+    {
+      "route": "/study-abroad/japan/student-visa",
+      "before": "306349dbb70df87de7fe4f3196b0a48cbdf138296d7536240ea141d6ce3dbe1b",
+      "after": "6856ce0cb875a4f52a3569feb8f585bfa4d36601c9b02836e05e40b1e09dab3c"
+    },
+    {
+      "route": "/study-abroad/japan/universities",
+      "before": "61b41a66e27a126c52e144d028631e4a1d60ffe3d2041929728e75969371f51f",
+      "after": "64c37c5329344a1e7b9031ec14785ab4c134bcc41f41d1cb1933ba15242b25fe"
+    },
+    {
+      "route": "/study-abroad/kazakhstan",
+      "before": "1b57a77ada9eefde994b03aca615eefcceb067493ce2d00f4232ea69818cba72",
+      "after": "d2040d01b0cd450f8248db0b1278b8cf4939a95ae83d24724a411fc20f5a9b72"
+    },
+    {
+      "route": "/study-abroad/kazakhstan/part-time-work",
+      "before": "d35a2b2db12cebe509baea443297221505b72837b410116af737b922acac5134",
+      "after": "68c6ece1a516bf547f2b7a0050a8b9f26d04dc5b3d6dc7d2a09fc105b8863e36"
+    },
+    {
+      "route": "/study-abroad/kazakhstan/proof-of-funds",
+      "before": "28b21a70d26f85d09032830d9632ed3454ade0e9a5bc16c070d90b0a9aa1c9f9",
+      "after": "be270999632cb216b6e32148ea71f805408a000eca4489bbab6ced6d3fff505c"
+    },
+    {
+      "route": "/study-abroad/kazakhstan/student-visa",
+      "before": "d1cb1f027ccfcfefc8fc1af0562574f435a64922f775358721cf246882361912",
+      "after": "eec7e71c6e8e9326c35817862d4a835644d64b4ff725ebe315dde7211ad68e25"
+    },
+    {
+      "route": "/study-abroad/lithuania/universities",
+      "before": "37313da44759412e55ded82fd23f822e490e7f9aa3750ae477bff77a89a75862",
+      "after": "ae6290e835fcc982f1559371f3d28bb8105c60d2c58ad7e8529f47fcde9c96fc"
+    },
+    {
+      "route": "/study-abroad/malaysia",
+      "before": "ce01a744a35fa20a902c845f93ebca1e01f114827398f821bb3fe01ed5f5ced2",
+      "after": "9ab478286738662e76ccaaac28271a403e949ba6504ad58544ae17af681fa3ee"
+    },
+    {
+      "route": "/study-abroad/malaysia/part-time-work",
+      "before": "6d56a8cbaa271111ac2c3a9a60c18cfdd7f3437db04b650e7dd17fdcab00e885",
+      "after": "03826accad84b3141bc87e56b86615c1becf154ecbe8687076c8442fb810e00f"
+    },
+    {
+      "route": "/study-abroad/malaysia/post-study-work",
+      "before": "80402c595f11e540932b439531cb60e1366866ff1a0ee9044f0fe735435e92c4",
+      "after": "40d4e1727167b02ed1c9c6ebda40aa14b8a4a6066e3ffb38b48c29a830fd2aa3"
+    },
+    {
+      "route": "/study-abroad/malaysia/proof-of-funds",
+      "before": "1f017f0b1ba0f1885ae01c07f966208189a55ce998c55f34d92fecd32e12be37",
+      "after": "d4c3f47746840344889cb3f01006b90c849839a17ee513b3e99d919613575c20"
+    },
+    {
+      "route": "/study-abroad/malaysia/scholarships",
+      "before": "09e529545f2d3f9ecfa2c96a61f82c0ec593806e5d71875159d74c506d48a15b",
+      "after": "5cdaad6b9b1ece69c2290b29d6b332a5399b81c91f757d572c03a809420f723f"
+    },
+    {
+      "route": "/study-abroad/malaysia/student-visa",
+      "before": "c96a4d8289f270ef0568dd6aa4e3a805d450a2b360f7ccb925c34d27ae2393ac",
+      "after": "3c76ebd167c15c3dc30b2138723c6c87dc6cdf7713c95eafd8b6ae547586f74f"
+    },
+    {
+      "route": "/study-abroad/malaysia/universities",
+      "before": "07e9ea5b2de87eedaef6c12688472eed2f17e28185978c481c6608c9bad584a6",
+      "after": "01ce1d0ed9b4ac5c4aaa2d4a6396baf01aef401eadfe0102c493eadf93679552"
+    },
+    {
+      "route": "/study-abroad/malta/universities",
+      "before": "47cded18fdf55583d4ff8f48e0267cfcf6504c01fc92ab22f5b5faae6bd095b8",
+      "after": "233c9dd5796ec17ec5dd4620648eb31c17820af51f761f278aceea6748a36cfd"
+    },
+    {
+      "route": "/study-abroad/mauritius/universities",
+      "before": "c203091833141a47065bd9ee8d1301eb59ef34fbb8c14fdf9256bdaf5e185608",
+      "after": "ffb9eb63a06d5d0bd880e4aa64b13954f69284ec57c581f4611f3714c130db77"
+    },
+    {
+      "route": "/study-abroad/netherlands",
+      "before": "72067eb024c5f392bb247d79d006391145c7c8f54b7918d2036c8ace05202830",
+      "after": "71734c7e0fe26a197be2e66a2dae56425605b4601637230a3d2611aaf54df304"
+    },
+    {
+      "route": "/study-abroad/netherlands/cost-of-studying",
+      "before": "3cddc118c42cc246e3d4379c77b68bec6fd28511c05cf7bac20435e49e5d98de",
+      "after": "519c181a808fb3ed84582518c478d8228a8bcbcf8e812f1d33900d5c392d5292"
+    },
+    {
+      "route": "/study-abroad/netherlands/part-time-work",
+      "before": "0169a17de9a8e88b8b64148c2a810b322e64d88b72dcfec697889408d02d9545",
+      "after": "4865652cf4838d349478308f374f6db70800e6ff27e02e28363120d0d455739c"
+    },
+    {
+      "route": "/study-abroad/netherlands/post-study-work",
+      "before": "47b1f44127cf5d416427e59babfe10382925f0b638cb97d351bf8a844bd752bf",
+      "after": "149d329b1216c51f15b19dc17c366a8db21adb6af0467860829af6e7c6b20a7d"
+    },
+    {
+      "route": "/study-abroad/netherlands/scholarships",
+      "before": "8201b1b862859b183b4c11e412529955ef06439e7ab2ce6cbb62756b36bee3d0",
+      "after": "7e398daa8645431ca0a121ad58fa6fb6b4e5738e5c82ea95713b3bb50802defc"
+    },
+    {
+      "route": "/study-abroad/netherlands/student-visa",
+      "before": "e421a90956f60e94fc649e8c0056870afc4329af8f86bc052cc8c0cec3b88fe1",
+      "after": "a20e9f32d09650fde72150019181eab8cd40853acd01ffab4c6876c9f8e908d7"
+    },
+    {
+      "route": "/study-abroad/netherlands/universities",
+      "before": "a2103b02e5dd3abdc73ea70de07eca44011411f612caae653a1bc62c2c4b9cd7",
+      "after": "968cea87441e616be17bee1a0375b59b9e3784e8defa543cfdfff4d7a969acff"
+    },
+    {
+      "route": "/study-abroad/new-zealand",
+      "before": "41a87811811bb909a3d13aa5ce188b50371940bfb1e787f59e71159a8298b916",
+      "after": "a94f40630ac9771c64273b41b315e6b2ffc1280836fa0c6fdff7f91efc3a9389"
+    },
+    {
+      "route": "/study-abroad/new-zealand/cost-of-studying",
+      "before": "acd9a12b0547cdb5f73d046ecb2f74c6b6d526832d815dca0457d680f907b652",
+      "after": "fa27a1a5057fdc15c05a49ed976e8114a4e99eeed8a1eb1ad9bf9bd7138048d0"
+    },
+    {
+      "route": "/study-abroad/new-zealand/part-time-work",
+      "before": "a52e3cce17093a74266e74a277b69b380362f286e8091a2f22c9489d53a718b1",
+      "after": "e5a8d7875c5a4f63b737d75411110639b47208d13093dfec756e2916fb848001"
+    },
+    {
+      "route": "/study-abroad/new-zealand/post-study-work",
+      "before": "69c46b067409b2e13fda9c4e120b668e43bf4975215316025302924376b536a4",
+      "after": "1ebaf508dfd1b376143321b3635d2988ca8f52935f4b749d0936014a901e0e2a"
+    },
+    {
+      "route": "/study-abroad/new-zealand/scholarships",
+      "before": "f5ce645273a6d07f8c7dd09209e0e838d2033d8cd43dd17bf2b17c05f48cacd9",
+      "after": "11ed4a160b3f8ac33b6c98def8cbc98da8102f51a06c30446c9371a91ba18df3"
+    },
+    {
+      "route": "/study-abroad/new-zealand/student-visa",
+      "before": "97d7aafdaa8de8f2e00ea154a2b75ff8d818decac8e1aa661929f892194d2d93",
+      "after": "7c7da832df765a0f4188e68179e08677ca55e9d9f5bb50c770b886ead0473294"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities",
+      "before": "323b1bb0a63f7d881af539a95aa18308e116efcc2df8dd09caf0b7b6607c69d8",
+      "after": "fb282ee624f402dff7e7bc783a0e9beb16b64200af742b8f22c705ed0b029251"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/ara-institute-of-canterbury-te-pukenga-christchurch",
+      "before": "478772ed5bd85d2cd2f9b3c48ef080a66fd6c7dee402ef1cf1310d201f586130",
+      "after": "b943167fd7ab38fbac8f75a7fda8c3931658769cd248fb94c6388470b04e1527"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/manukau-institute-of-technology-te-pukenga-auckland",
+      "before": "b89a25fba5110828fd39c27d1c6f709fb35fe27d17890fd21cfb722dc418174e",
+      "after": "bb55d87ef79845e7690edd320ac882609f54e269f287cfbc42cfab7928b394af"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/massey-university-palmerston-north",
+      "before": "8945da702bbf5e0e58db895244e559c991cef4bae79a1303ef4566ae5ebe23f7",
+      "after": "77118b2d09574100db5e096311945dfe586be775cfceb7303de02eca388bf199"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/unitec-institute-of-technology-te-pukenga-auckland",
+      "before": "ef128f4ae564bef9e75e0e8288fdd13596405ab75714d761a470ed30555cf955",
+      "after": "ccd7e6c2dca36ec686db292291c2970faf89654e4aeacef6b1eaa10047706754"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/university-of-auckland",
+      "before": "a64953e540185ef65c859f28e81f3293ea854b2f2ea54dbf7a77bdcf6c83f32b",
+      "after": "2b281fd25c462b6f92a5c249072bbfb0313aa8809c71211fe4b3b36b3345634a"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/university-of-canterbury-christchurch",
+      "before": "2d3c7ace6e93b4376ff9d6c3881e4fc7130a609ec291dccf5b43b8935525049e",
+      "after": "c54d554203b80dca8093922cc83047bd05a1aa5cd07238735f0ecb2819aa7ec2"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/university-of-waikato-hamilton",
+      "before": "770217a9137ccd304921163fdd96d29110ececa6c288069d0674c0950622eecd",
+      "after": "6cecd91747c4ad13e837986856e299b8c96513867e1d5476632ad8c5ac683710"
+    },
+    {
+      "route": "/study-abroad/new-zealand/universities/victoria-university-of-wellington",
+      "before": "f5153fea30a09d87edaf77bbd24c21ff32422c5bb7f638df27cbd135401b3a69",
+      "after": "4d00605cdd3531ce05da076ac6e1f66889971d18c27a2b46da137d3e218e1ce8"
+    },
+    {
+      "route": "/study-abroad/poland",
+      "before": "d4b815e99592ba8dc158883af43845b77dea77b1fa8d20a1c20f3a4c05113f91",
+      "after": "0cd475e0f22a73d33970576f6f8fe12ca014dd27cbf3fcec62c2c8455df99540"
+    },
+    {
+      "route": "/study-abroad/poland/part-time-work",
+      "before": "c391f0174e63b709e34e491a6f8315516778b359f00308ab1529a86b3abc74d8",
+      "after": "8bad5e42321f7c0b4236f35707c31182196b64edef607dd9611a82110d0c258f"
+    },
+    {
+      "route": "/study-abroad/poland/post-study-work",
+      "before": "8742b7af734b815222f557f5a2c1070b020952d1a56005006609b5b6265b1d5c",
+      "after": "1348776a4b7302c3df232342c64b05274770aecf239f6d98fab463ef4a9cabea"
+    },
+    {
+      "route": "/study-abroad/poland/proof-of-funds",
+      "before": "9f144b0a9633193cd6a178e95f8ccb781588d2f58fc36ecf7ee60f867c17907b",
+      "after": "df761510fc6e59827271e251f88f80fd21efa32b418c2c9c9f3d62c2f727116c"
+    },
+    {
+      "route": "/study-abroad/poland/scholarships",
+      "before": "6ce3b3c7917a138901faba51a46d358874cd5cd787726e6b57d44530606250f0",
+      "after": "51c8aceef4fcbb25bb6136d7ec7cf91320e0fbe877263a3cc37d3a2bed5801f6"
+    },
+    {
+      "route": "/study-abroad/poland/student-visa",
+      "before": "b9927d4208fdc9591a2b2fda7bb28e911acb58f86f509a5695ad27529e87eedb",
+      "after": "3e790d9b675774c5d27a20eeb0d17e27b0936acb0b201be5dc8fb3a71bf76dc9"
+    },
+    {
+      "route": "/study-abroad/poland/universities",
+      "before": "f56f2ae11e879781ca10166f2825bdb104c7cc624ff05eadfda70027e386c939",
+      "after": "96b61776f43a40836f2b6ec907eb86adb0a53bc0af6a1aadb77e3623e327513e"
+    },
+    {
+      "route": "/study-abroad/russia",
+      "before": "15d6bc2562907e72f3eff4b0f2bdd4a1eda25cf73d6a1e28f7f922ef4c114db8",
+      "after": "502abbdeab40c38a6a0ff2e48f99d7d52bc6bb6ea48c7cfda9624d107cc4beab"
+    },
+    {
+      "route": "/study-abroad/russia/cost-of-studying",
+      "before": "7f247f88355be7eaa35be494f52ecf62bc29b73b9e30267cf4d333c8e57da5cb",
+      "after": "f32f6a98cbd212fcfe4f93593ff76c4d43b2793a9b70f57796e01a530849b651"
+    },
+    {
+      "route": "/study-abroad/russia/part-time-work",
+      "before": "ba9c06628bf45b0c90e2c5d2efd20d9f10f46f6d49433095d4382f2ccd6bb014",
+      "after": "09071378c7d86349bfb84185d0b013f73d79c6a1fcb8802ba536914be6e9dc27"
+    },
+    {
+      "route": "/study-abroad/russia/proof-of-funds",
+      "before": "990a72716e4b1adb05ea95774994a2c05155937d96cdb2b91da0187023845e67",
+      "after": "454e0289a6186d0d53ec05fc2fe366e5bcb9f0f2254cb0f224726feb261c6d36"
+    },
+    {
+      "route": "/study-abroad/russia/student-visa",
+      "before": "66b825993b61f4074ddcc13b6fc615de58cc6e44c5845e49dfea6a2d4c13ac34",
+      "after": "e34c8ce98296a9f570f505552e180af2832c4adf34627634065cad1fd0c9b55f"
+    },
+    {
+      "route": "/study-abroad/singapore",
+      "before": "5679da5fb131d5e181fd3f179423235ad784dabe19e2c08a993613708b493eb7",
+      "after": "5fc48621326eef9aced01a4110c005fd7603c53cb09181bad3e6b5ac11c8a28f"
+    },
+    {
+      "route": "/study-abroad/singapore/cost-of-studying",
+      "before": "9c2523d9660a0e08ded4253f89d58b4a30f70f031060e5a72f1312f99d69f08a",
+      "after": "baa1c6ae72528b8de7875e895ee1b0de94a491f48bffe24963b4b7354e6934d0"
+    },
+    {
+      "route": "/study-abroad/singapore/part-time-work",
+      "before": "a67a29b8dcfe721b928cfe02fccefec780f0c3963eccbd4d3e26cf5c20ac23f2",
+      "after": "4b745778e99e2e394594dec05359aa89d896a8aa0ab2e9422afb658b581a1274"
+    },
+    {
+      "route": "/study-abroad/singapore/proof-of-funds",
+      "before": "dbe0435de0927d76c6197100966838c5bf716ee7577fa9164f44885a8c9537f0",
+      "after": "ac0abba2d66e3b810165eea652fd078d1388f34521fbdaf939de7e6311cbd8f3"
+    },
+    {
+      "route": "/study-abroad/singapore/scholarships",
+      "before": "a1055d66d3b28964673f21412f6f48ac36acfe3d037a77735f389e2ac329b6fb",
+      "after": "cb87e1dfbb7fbabb08a1960c377360ee471b08bb60dcf6b6dbe8197bfb7d7169"
+    },
+    {
+      "route": "/study-abroad/singapore/student-visa",
+      "before": "5c60464cc95f6034d2dda112ca951c24f111330c6741f411a0a0b0840a468c16",
+      "after": "d47739d25df41cba729dbe7d2319049f091faa9d5ca9ba0a1c92e6373cdc864e"
+    },
+    {
+      "route": "/study-abroad/singapore/universities",
+      "before": "dbc10fe91f3658b754523d82e456f9752b5ea3a8d460800ba25443bab1a15980",
+      "after": "18f1a2c8b3d6fde875d4d5bbf2fab49963d40e3991e1115d165cbdda315f1626"
+    },
+    {
+      "route": "/study-abroad/south-korea",
+      "before": "327d9d9b9d4bd117f5fe779a82c527ffec3d25b1c6bd9e6724e68e48057011a1",
+      "after": "8994e6b1f8e537151816dd6232171aeb8f393a9a5275714035cec7e25ded0588"
+    },
+    {
+      "route": "/study-abroad/south-korea/part-time-work",
+      "before": "379795946310f854fe37234e710812173f634e6b8390b72c492d0bae32af4909",
+      "after": "8e30ad73d649c509a58c7fd853903bb0f5d000b260d0787cd49be8aa3badc058"
+    },
+    {
+      "route": "/study-abroad/south-korea/post-study-work",
+      "before": "487c3ca530975bb980e44b9e23308142118d37ed4fc9af36175c5ab2cf25ac91",
+      "after": "c30f35678d9c035ee1cab85834c89c67f28475b3a47bf15e6948b019e084f3b5"
+    },
+    {
+      "route": "/study-abroad/south-korea/proof-of-funds",
+      "before": "31d6ee9642fc574ffb1b2ca33011a567df65180d66f5ecb7a69d47da7c6a6818",
+      "after": "8c4cacb2c12c419aee74b16119e2c70f9bb3b9df14bc0e76b49b1ec76c1d21cc"
+    },
+    {
+      "route": "/study-abroad/south-korea/scholarships",
+      "before": "5d121d4d9addf9b1325d9fd70b82e30f61d143dab39531f12534dc3f0028cf44",
+      "after": "bbe39131dce054bea90bf9c69b27fff2383a98710cdba87c09d7aa8ae502bc80"
+    },
+    {
+      "route": "/study-abroad/south-korea/student-visa",
+      "before": "f3d1577ef421e47d50348194b691d1d95672a74e1132015c42596476764c2865",
+      "after": "7a7dedce6ec8f99b1cf1361188dd907fd6ff03fafcd1aa6023f48ef7822f958d"
+    },
+    {
+      "route": "/study-abroad/spain",
+      "before": "172c9c999548082811ca0ec3e62053c84a638e16d263e97a77bbe3c39139763a",
+      "after": "612fb1d2b4d238f2046a9aedc280e597004cca491e056757fb27add0a392d211"
+    },
+    {
+      "route": "/study-abroad/spain/cost-of-studying",
+      "before": "6fe9ac8331d2da2a6f1cf0de346cec5b4825e3cf57f469bad4717e8223cd74f2",
+      "after": "532ed9953294988cb779be025cd42035909073727dc05dd3ee2caa41b73eedc8"
+    },
+    {
+      "route": "/study-abroad/spain/part-time-work",
+      "before": "79becf57f17b8b2fdbb2ce9e89a9ee78ae495b04ce5ff0741892150c6229f53d",
+      "after": "3660e71e361d11e8286704039abdf0f93a1e9b8ed81cadcb444bbd1138bad83e"
+    },
+    {
+      "route": "/study-abroad/spain/post-study-work",
+      "before": "4d71178d962ee79e5f65ca438f3e999b3907465ca6c48544e84f499a1b912034",
+      "after": "6dc326fe0736925e751ed0b23e6b43b9ce6684ca5cecaed12a97c46cc07df1cc"
+    },
+    {
+      "route": "/study-abroad/spain/proof-of-funds",
+      "before": "a92c2cfa2a713cf60a602f3840203d75745742d024da0c84cea7a544ec688aa2",
+      "after": "c14fdf059058e2fef6e82deff40907a64fe4cd53713a383498faeb7e995b657e"
+    },
+    {
+      "route": "/study-abroad/spain/scholarships",
+      "before": "1d2809ba3a753f305d4404bcbfd5c263d9a8210521b195d51122ea80387496f7",
+      "after": "fd45095b8ac57751f2415ae707acde622d04b529f59980558ba982f141233087"
+    },
+    {
+      "route": "/study-abroad/spain/student-visa",
+      "before": "8616f53b155d583102d982f6556df55b6f9e5135113129bbd2db507f6c1b24f9",
+      "after": "0ec52abdc1491617069c6cd97933a43d6d86a818795d0cd0c7310200353f7ce6"
+    },
+    {
+      "route": "/study-abroad/spain/universities",
+      "before": "f675f82c6a76e169373ac2e0a4432066fbd9b58b4a0be2734de0f84c72971394",
+      "after": "8f4e24c954bbc0bf75882e75c33a738edeedd4135439dad48cf13e923b338d3c"
+    },
+    {
+      "route": "/study-abroad/sweden",
+      "before": "dc2eb475bcb10713bbd48ea87a091b7cd00687a33d295ac3229cdbbbe124ee27",
+      "after": "79f96b13c2abd9e3c0b32ae45e50985776da4ca19474e27bafbf09d7d8d3f96b"
+    },
+    {
+      "route": "/study-abroad/sweden/cost-of-studying",
+      "before": "8934cdf15046b07c846012258163d430fa3b7ee7566e999ac23fd29055f31b09",
+      "after": "e3c102a73102133a0bd446449f30a321127f6c288adb28926a64812bf0b2cdc7"
+    },
+    {
+      "route": "/study-abroad/sweden/part-time-work",
+      "before": "d30da6d56e790cfb03cb4a252fdceaefcf4f6e408f56c660173ff1014af259c6",
+      "after": "70f84ffe1a2964487fed476e338df9bda77a8deb49f285ebeff8166a9450a797"
+    },
+    {
+      "route": "/study-abroad/sweden/post-study-work",
+      "before": "1aac9b93c35763620eb8c98cff700abdaadee9dc74214d6c8b387233a39a1a11",
+      "after": "3be43ac7ff690c629cbd2cd1b1e8e9fac7e2b8669edaf6f4efb22e9b6a0e3109"
+    },
+    {
+      "route": "/study-abroad/sweden/proof-of-funds",
+      "before": "90f09ad81d588419286eadd76a95192d5957b55f66f92832fdcae6ad1a4c0e45",
+      "after": "2a0e86ca1617b3d43b170e3caccfd932cb4186671e27de45b6217bde16439c65"
+    },
+    {
+      "route": "/study-abroad/sweden/scholarships",
+      "before": "2883617a13f6f3f48a5017962bca483824d3523ddaf42a72bb4dabcda7eb1aa6",
+      "after": "8c2ea00a19035fb39074c9fafbc7e0779e7f96ed168f45238246f1d3b5fd0e80"
+    },
+    {
+      "route": "/study-abroad/sweden/student-visa",
+      "before": "5f6cd75c986c68b813b717ae377ffdf65868e51bace79bc343980bd3a9f0e167",
+      "after": "4f1a931a064d2cee60986aff93b0e8d5682f4fa0e8a033969c25e5edac17485d"
+    },
+    {
+      "route": "/study-abroad/sweden/universities",
+      "before": "2a7a5f2d5c939514eab9ed088da155b7e33e8dfd0a345e28b68c12ed7641b5b2",
+      "after": "aea01ae8050798d2b94d0b81ae62b0c45a76f26413459716015ce94eafdfd4c3"
+    },
+    {
+      "route": "/study-abroad/switzerland",
+      "before": "9f0c4165050c0ed0b7149ac654ed5523c81edac5b8246ed6f607b4fa58facea9",
+      "after": "5e1b40bbf4c88919901096c1114c9887c6c7019738dcfafed238256f1197df9b"
+    },
+    {
+      "route": "/study-abroad/switzerland/cost-of-studying",
+      "before": "8e35277463a6631f10010576edcef313e9ce285d1d1d1629100e3a984fa4465b",
+      "after": "046a00f36804b46029b635417932d6203bd8814502fe1abb1a35e45e860743d8"
+    },
+    {
+      "route": "/study-abroad/switzerland/part-time-work",
+      "before": "997ba9b05e9cd243a3aa0d5b967a4d9c714580e50809c5b4d32ee744d7b706b8",
+      "after": "2ba898d0539401a193b315e22d31ebf66118dd464931aa99679c877fdc2c9b1d"
+    },
+    {
+      "route": "/study-abroad/switzerland/post-study-work",
+      "before": "462e4a2c658bb5c5cb516729c31a166cd0ed9ec15f6aa4b298314efa9ef83060",
+      "after": "0558873b6bbde0e74ad9b8e3722f7056afc44c0691a41c49044e423d5b9ae701"
+    },
+    {
+      "route": "/study-abroad/switzerland/proof-of-funds",
+      "before": "744f2f0fc5e043fec625b064ecd5baaa9751d3c7c55c31267d36ca5bcb9abb94",
+      "after": "8364581a71d094653ed42ad2736279914f43eec7aacd3b194bbd4ebf5dd93118"
+    },
+    {
+      "route": "/study-abroad/switzerland/scholarships",
+      "before": "c16fd0ed0b321220e5347f25322377c674ec4f9edfe52a2a6b6e0d37b969fd5c",
+      "after": "b99333acf366e321de9121aa5785acf963ed1ebd64dfadfe824a5641dc74683f"
+    },
+    {
+      "route": "/study-abroad/switzerland/student-visa",
+      "before": "14ba58f895d5ecc01f9f28b7b121d5a9eb22cd0e9d13a98a8d647427770246e4",
+      "after": "4a838137b1a59c2cdc08d04b72297cc96fe6402e69c61b62c2456c598d1fb1cf"
+    },
+    {
+      "route": "/study-abroad/switzerland/universities",
+      "before": "2e7b6f31f7b62aafe6015bac2501fbcade7e47bd47bcbfbac782770655c85e05",
+      "after": "4364e469da2fa2ba640d21e7be7a526013c0ed25cb96f055f4146f4f98ba83a3"
+    },
+    {
+      "route": "/study-abroad/uk",
+      "before": "4e2ffb6e981644d2fae6ad75c3e6074300f7b7d5b5b22b82703605866481ed56",
+      "after": "b1ba4fae656a767e2a2b43e4403916a7a6c19530b581d87a3200ad1e72e7ef6e"
+    },
+    {
+      "route": "/study-abroad/uk/cost-of-studying",
+      "before": "657829ebcb1ac298d4f30d5c15904c74a042decfc075c3a43a188b10bca7cef2",
+      "after": "3c081f6b739954e52c40d13e48134c3a0a173d5202d47deb51ac2fa3591a82a2"
+    },
+    {
+      "route": "/study-abroad/uk/part-time-work",
+      "before": "34c4cf56d7d815dcc539c7d0ee6ebb6e6a31cc8288c4e35a68b5679546b70a42",
+      "after": "1b528efc45078b441c57ada12842437c2d97ca7ed0ae587bfd4eee0c8d30451a"
+    },
+    {
+      "route": "/study-abroad/uk/post-study-work",
+      "before": "fd5c6301b76af15587ff041264b8a3da325d7046fccf0fd4ad06b8e8eac5f0a3",
+      "after": "1cfe3e8253107179a7cb138604f236f5e053489ebf75fd47078b1966b972cc41"
+    },
+    {
+      "route": "/study-abroad/uk/scholarships",
+      "before": "92555d209ef25e315c7f3400a3ab5af463c63fefb6a3838ef0f1b356ff5191c4",
+      "after": "f1e302364ce9a3d2cff35646f7324a46fdaa60994c72d9d7fc34eee2cdc53a5e"
+    },
+    {
+      "route": "/study-abroad/uk/student-visa",
+      "before": "2431772180d84172d3166064dde78a2fb8bce63fe3387a1681ccb2db7039a8de",
+      "after": "14095f20c82cf806e35188a23db7a04b317e731eab932de152c742fbf4f1b343"
+    },
+    {
+      "route": "/study-abroad/uk/universities",
+      "before": "d92c94f0132d928209872b47b28c589b6abf1bde94d8467bc0e4222db983bc7a",
+      "after": "4ece0414a5de10642b1ef1379fc337a96f3c2f8a256d1952489cc7226e676ac6"
+    },
+    {
+      "route": "/study-abroad/uk/universities/aberystwyth-university",
+      "before": "06715ccfadd3b826721dc8c57d819839f8141933e9b202988bd0800aedc56612",
+      "after": "3248432831dbe8aa8736053db6a7f458ec83e7d4ee0192037673349cf84591e4"
+    },
+    {
+      "route": "/study-abroad/uk/universities/brunel-university-london",
+      "before": "0da02dbb996f04f19088ee310c8d0bc59fdb3fd2342526c586c6df1e8139fab0",
+      "after": "1d98b32953fa9ed051a69aa32b520fb7146ed35d43bb323bf8b9780593fbbe55"
+    },
+    {
+      "route": "/study-abroad/uk/universities/cranfield-university",
+      "before": "af1adbe5f1f06391cb6fc13f8166314031340322403d5d672398df1d1a66ee56",
+      "after": "010c0f220bb33d9f586b9b667f03f6fe9a789f847bb85ebeea4aab36e5ad64b2"
+    },
+    {
+      "route": "/study-abroad/uk/universities/lancaster-university",
+      "before": "1064ed069582e38cccfcbedc9911dbbd1368a668fbd1b60d7ede59bc3a344d57",
+      "after": "2e2447b6a8b2cf201d7b0745b74ef55bc261f64b09d8459fb0e15eab1faa689e"
+    },
+    {
+      "route": "/study-abroad/uk/universities/loughborough-university-loughborough-london",
+      "before": "0010ce7ea04c3308cddf6c8c8cf1df83f1180e8498f7ab782973a341661a53b8",
+      "after": "18f65ec8e32a1d989ace8258b9556b99f04bdf40a93fcbacf4a934893800968a"
+    },
+    {
+      "route": "/study-abroad/uk/universities/oxford-brookes-university",
+      "before": "8fe8e1c3f504ea7900c3ef99df0caaf3bb2782a67bf9b392e8fefb02a00f982c",
+      "after": "be3462bea220b406ede44057da29d583a3841d48c1573b6cba3c6af7328c2ad6"
+    },
+    {
+      "route": "/study-abroad/uk/universities/queen-mary-university-of-london",
+      "before": "9c7abaa4b0cc4dc626bcbf6fbfafae5ca3e52a05e99597459d61b64507c68346",
+      "after": "62d107e2a884c088f09dc90efaecbf3364521766f2425bc3459c6ebee73d100b"
+    },
+    {
+      "route": "/study-abroad/uk/universities/royal-holloway-university-of-london",
+      "before": "c1eb4aa84bd49232202fa4b90e8a46911a0a0021be602e7cbcd5ff64f7196743",
+      "after": "65779b9f596fafe7646f0b79fb09415b378d1f714cff18e1888fcc68a3485fdc"
+    },
+    {
+      "route": "/study-abroad/uk/universities/swansea-university",
+      "before": "2e037429c103638da5d6fd9170112a7e4fcf9ce1dac5d60e43c24cd41e226379",
+      "after": "6979c5b5eeb45616237e570d2dac264412cb0e3a03ccc7cc5baec4c8ffa8fc06"
+    },
+    {
+      "route": "/study-abroad/uk/universities/the-university-of-exeter",
+      "before": "24291f0aacd9bbbe726842fbe725c3406ec4a37175ba5aa5877608825afb6aa6",
+      "after": "5eb9ac13376c26242cb3e8d117262db9f6b60accf52e5e18b101880ce73ffbca"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-aberdeen",
+      "before": "f8e9fc98aca7e268a30a52c78cf4305d558eeb3afb0c1d01e8d68182e7cb1f6d",
+      "after": "0e98cb2047f29aba3623a69406f330dc86757fe4f0b6952981d91eeaaf08f2ca"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-bath",
+      "before": "1f0e32226d7b4efd5f1212385906723f422ca3b65b3430fa1102658258688d26",
+      "after": "260091cdadfcb3ccd0675ec21af6ae51caebc0fe29be116e561645fba44894e3"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-birmingham",
+      "before": "2d8a444449588415d8346a1e7a6f2af6203801594a8b1ce27d57bafba353e1e9",
+      "after": "8fe225f4114dabcd2776c0a17c928a4078ee83d035a726334a8131d7b9afb2bd"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-bristol",
+      "before": "6763d40b6d0927e1513fbb470328e3d5e4d3e5693f4f166048980477ffa7e7de",
+      "after": "b7c12ffcfdd7789beae50840e8d2e9da0373b02010a484112c9f980d8ad5d9bb"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-dundee",
+      "before": "209c62264e7e6a24a45849fd585c81108bd5c543c5dfa0d9beed42f72033ee41",
+      "after": "3fd57d67c0e7e515e8cfaf2974f8eb3a1b981f2bcec6ce1b1f8e5847d39c30be"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-leeds",
+      "before": "1afbe0b2d547696582b2df60736c348584724befc0acc2d0a72d23849fed2d2e",
+      "after": "0e65b807ec895f86a91a4412db6ae6249a87b4a766797abdb2b9683144f3befb"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-liverpool",
+      "before": "dc9ce5fa3e41ba237c73dfde394c8ceb071cde5e47c488e8d2a1f1f833f795bc",
+      "after": "4b2f3e3f5fde2eb28268c7efcd175ef3cde0f1bd2e23b5ecef4b0772edfb732f"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-nottingham",
+      "before": "d8a3d631efce14343867a9b7ce8ff1cfcb39b56fa3f485443165db521c73b0d9",
+      "after": "f752ec3cea9990d3e35804f1c3ded9ed8d5b03c033338f3759553d89a4bf372e"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-sheffield",
+      "before": "2afc5ba62fb75e1c63e202a677bc2373eb1899c95780ca2d5a8aca6ac1bb3ef7",
+      "after": "cc8b4a49c22594705c76d7e83be36ac3917953cabdc104896ab65eabf32a41e8"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-southampton",
+      "before": "a83d0104f78d7e6536df995f4e6a97daf8644450bf13d69ecc88a8de0965cabd",
+      "after": "bc8cc0edfb2bfe707d96d4ff3f4f1b0c8ccd1023c3a6980b54c628b4479dbbff"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-stirling",
+      "before": "25c1f7869055cc5b2684e47a222cbbe42c4ef0e6f3b77d832694d97570b21991",
+      "after": "a08818512eaadb4cfaea01b80a63e13940e7a728b9746c6f5ba28fe24f368fe1"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-strathclyde-glasgow",
+      "before": "7d63e0fa7615667d889dfb0d15f4485b548629e815b7fdd2459ff01451da2154",
+      "after": "e489f990378d1726636eab2bdadda9084346c4b8e8c8f4d57d300ec9d96603eb"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-surrey-guildford",
+      "before": "a9b1fa29c5c0b58518ec8134cabd37e734ac02f9b6b7f69d89bc6a891385d4d1",
+      "after": "edfcd17258432aa0ce0ce6e872800018def1293789a993ba50808edd699802dd"
+    },
+    {
+      "route": "/study-abroad/uk/universities/university-of-york",
+      "before": "e4701231b4e83be75168b6616496fa2c7621b7ec1d20a27b6adde556d0f0c588",
+      "after": "7364e1e02ebe2cd3ddf8d2460e9ba7143c5e3068fa4531af6f7b097deadedaac"
+    },
+    {
+      "route": "/study-abroad/united-arab-emirates",
+      "before": "86887e87dbc01f874dbd026549c6b10f5cbe1795b61ff7bbb495ec4eb179c76f",
+      "after": "9374a5b641ed58aff6850ea257bed625319b41eeafd90d2f6cab3a52c2748e28"
+    },
+    {
+      "route": "/study-abroad/united-arab-emirates/post-study-work",
+      "before": "f09cf5822cfd9cd26a96f227f336e5541e9c5c082aafa5e9c23b5eab0767c5ac",
+      "after": "90ea0d3d0994738a08b5070915002cda006e20742ab4e28fe29f21ee28753ee4"
+    },
+    {
+      "route": "/study-abroad/united-arab-emirates/scholarships",
+      "before": "9a10721e7402718f4a64ff3ac2249a6dab44a2496cb8744bc9518932b7595058",
+      "after": "16af606804a8825abe3ac7d54f0cdce26c95be498d93afb30764d4690a7930c1"
+    },
+    {
+      "route": "/study-abroad/united-arab-emirates/student-visa",
+      "before": "6c806f4f10cc77401768b396773212438c8f64a1969e60d43905834680ed4bc8",
+      "after": "d2284eb0ee58c778b64dd97e2e80bf28bec748221eee60e5e947bb22b3f2e0ad"
+    },
+    {
+      "route": "/study-abroad/united-arab-emirates/universities",
+      "before": "9e450e1e5c94553792211e07f3ff49a30afd7dd8b7a564ca19226fed2d419d9e",
+      "after": "05b224fe773ffa635719fccda6162be17f3155f362d96b3d353057afec7eea6e"
+    },
+    {
+      "route": "/study-abroad/usa",
+      "before": "cfa11b6a147b7e066e1b99b73e8e4af0f17abe26c49b8f028ec0b6000de3618c",
+      "after": "8a85a16f3d01a011e170a80e5c4c2bec59600891df265acf63c7efe1329669ac"
+    },
+    {
+      "route": "/study-abroad/usa/cost-of-studying",
+      "before": "597fe3db610204f12b6540fe0a1b344f59f0d81db380bae2158aafcc7dfaba99",
+      "after": "1745c6040ce8a6908b3f0c15e62dab4991dc3a174430d70757efb6099fe52bf5"
+    },
+    {
+      "route": "/study-abroad/usa/part-time-work",
+      "before": "2b2d7b62757ce8fa7ea977dff6aee3dc7192d8d0df10e1ba55a9b1402307f7d1",
+      "after": "d440687e20b79d1a522c8436976eeff9c6a501b312e070bac0265302768a1843"
+    },
+    {
+      "route": "/study-abroad/usa/post-study-work",
+      "before": "fa54d93f79f283e27e5db0f36ca085f6b2c27c287c78aa7c11920c9e9ec0c0ba",
+      "after": "26798fdaee58d570d3c0f3c9383e704d1ea20c6e8ae63372ca0b3c1c6a7d7295"
+    },
+    {
+      "route": "/study-abroad/usa/proof-of-funds",
+      "before": "9016c2767b184fd5b89ff8541d12c42a2c438b4bca2584dc65a73e68aac5bbce",
+      "after": "c0861d10b6baccaf847a433322b5c7f11416bf77cd92166fa1a37750484bab0e"
+    },
+    {
+      "route": "/study-abroad/usa/scholarships",
+      "before": "a5dabe263c520d094f2b766fd252ba447ecede9cb7d90c96419b4bd992ffae76",
+      "after": "a1455144c4f1bbe34e2bd0da4622d2cd8f785c3cb27d81ce0c4802c6eb887cdb"
+    },
+    {
+      "route": "/study-abroad/usa/student-visa",
+      "before": "1596b82d82eca3ef238e6f020b627ab016036467feb178e052344eb40cc0ad41",
+      "after": "3e0b881f06643f5813051db624bf8b25ce71c2b3f426e5cdef79e3e7e08b5a52"
+    },
+    {
+      "route": "/study-abroad/usa/universities",
+      "before": "9187253ab61657c6ddb187e377634bdb71242952f8118c700504874dd3d1e0d3",
+      "after": "f263424e45b1f6cd6e163203beb7d595520b6108eb7e7b5f4d8216bac096361a"
+    },
+    {
+      "route": "/study-abroad/usa/universities/adelphi-university-new-york-garden-city-and-manhattan-campus",
+      "before": "d68b8b188ff81cb4a06c6ff57ce141d00128a6d80457942325160320f589370b",
+      "after": "9d3c51cb4ed1ab88809a4c1449d8029b9df477348a99fd4dd4baf493490c2d10"
+    },
+    {
+      "route": "/study-abroad/usa/universities/american-university-washington-d-c",
+      "before": "42abbfb1e2de8a0874e4c50703da5cd31c6c4f2f1b0b65cda27992ad4b811cd6",
+      "after": "31a2e4d0da1c04757358b6bd034f7e522f0652d4b2220b96559e6187565b58c8"
+    },
+    {
+      "route": "/study-abroad/usa/universities/auburn-university-alabama",
+      "before": "1a53610344106aadb1317dd39a5d859ac785244057e6266bbfcd61a86ababec8",
+      "after": "cbdcea554ba215bb981d0eddb446d63fcd190dd8d61294996b1fd5340706a97e"
+    },
+    {
+      "route": "/study-abroad/usa/universities/baylor-university-waco",
+      "before": "e2acb59b9245c1f0e334f29638ba7790bafaf874956ca50b908d8d71d981ac56",
+      "after": "87124f9c694dd924741429bbe831e09257d820db9b5c8d6e6adc2b580090112d"
+    },
+    {
+      "route": "/study-abroad/usa/universities/claremont-graduate-university",
+      "before": "bd49c0d744d8f13263955f32c649801f101b1a24b2f5dc184ea1315160ee84df",
+      "after": "7dc128ee3822e4bf5271227cf0a79cc71b50d0cd62f0bb71f0eabb4ec4522640"
+    },
+    {
+      "route": "/study-abroad/usa/universities/colorado-state-university-fort-collins",
+      "before": "312beabd75d0b47307c33c5a7a2cd6666ccf71ecc984a4fccbb342e1340a65a3",
+      "after": "772ae85acb563c4a63e731c798604704391d453cad81e39748f782b3df9d6ad4"
+    },
+    {
+      "route": "/study-abroad/usa/universities/culinary-institute-of-america-only-ug",
+      "before": "1d1bcb5b549c3428a659e4b6d552fa9f453463bdb7787ec4b2db04c850fa6a55",
+      "after": "76153516df305fa445787a47da316af6272f5ac04a8f21cb57ce8be3c9a4a8fd"
+    },
+    {
+      "route": "/study-abroad/usa/universities/drexel-university-philadelphia",
+      "before": "ac88a79b439164a7dc68b4f1257ed029a4abd179f801b3f15e036b9b9cbc1ccc",
+      "after": "74811455ae70244c3054ec9fb519a89413aa52ff9a8b5a8393235e70780cb6b4"
+    },
+    {
+      "route": "/study-abroad/usa/universities/duke-university-durham",
+      "before": "c38e74c2fb58c73a9f309eb2dd93f6682ef262e2399fc22d5a1e4de212ec4edc",
+      "after": "592e0631d7282059afdcd1cc518c4d9ce0a45065392782df6da91654cd3c9237"
+    },
+    {
+      "route": "/study-abroad/usa/universities/george-mason-university-fairfax-county",
+      "before": "01d066ee38571508e48027ddcf30489f434e52a7602102d8066707b0dc3524b0",
+      "after": "4fdf4034944c3136b7c824f83790957c3b00f694b165b81e3ec69a142f0c25e2"
+    },
+    {
+      "route": "/study-abroad/usa/universities/louisiana-state-university-baton-rouge",
+      "before": "7653cfbdc8b10da9e5e6266d9a5bd4a39f3431b75ec30367b4b84690a52a8c3a",
+      "after": "385b903d55be7cb95c2e20585acc6f6a2f212bba1998b7d5b87a18e5151a4acb"
+    },
+    {
+      "route": "/study-abroad/usa/universities/massachusetts-college-of-pharmacy-and-health-sciences-boston",
+      "before": "058fdbb8829a90b8560aea06f945b2fadc9fe9f633eada64dbf9ec2053959958",
+      "after": "d70d8033a4ff27bf820738baefe327b6df2f40fff5a42d1ab4bfc65af0902398"
+    },
+    {
+      "route": "/study-abroad/usa/universities/missouri-university-of-science-and-technology-rolla",
+      "before": "86f3e1bd6dd8cea05931fd458da2f643f5ec6dc5cd3c57aa7fd6e4027d9132f2",
+      "after": "97d3dd143a12a3dffde18b547fca0588dbddf63cc92c6f5ec5ca57b7321c68f5"
+    },
+    {
+      "route": "/study-abroad/usa/universities/ohio-university-athens",
+      "before": "28ed94ae1206f93afbf795a69372408eb6d2f383cf8aeb89c836096a63b0e2d2",
+      "after": "dbf56cff1b7f70a487ee4b9f552a1b1d86b5a1ce7210c8e31bc5690cdd007add"
+    },
+    {
+      "route": "/study-abroad/usa/universities/oregon-state-university-corvallis",
+      "before": "e1b42ace3c9c6ebac9ca778e74e88475e622b6e5384a44f8bae175f88fe7eef9",
+      "after": "cd0623021456e66fd3316a2489ddeb51ae845d73e8875def6a7cc4d39f6c29a3"
+    },
+    {
+      "route": "/study-abroad/usa/universities/queens-college-of-the-city-university-of-new-york",
+      "before": "02cf3904d3c6ac738579ebe582e3e5d1d806e8a3b8444affb53a05fd0e227b2f",
+      "after": "fafdf0ad8fa4b305d6957cbb9c6e3f5370c141384187e06a30cd4734c09b5de8"
+    },
+    {
+      "route": "/study-abroad/usa/universities/saint-louis-university-st-louis",
+      "before": "d08ebe389c10ec4fba3779bf14d9fe71592ab7dd62ed230dec08beadc65e3ace",
+      "after": "89ad0089995a654a861e65b962256745a80d0f9103bb06dfc54c3acf8b1e4227"
+    },
+    {
+      "route": "/study-abroad/usa/universities/state-university-of-new-york-at-fredonia",
+      "before": "9f3b2c7dec9a15831783a18f9cfcebe527347ac4f72ee008916f1cf1483d08c2",
+      "after": "a48f2c7f19d0c6c6c1408ffb456cc679450dffb865240608de14719e13152d7e"
+    },
+    {
+      "route": "/study-abroad/usa/universities/state-university-of-new-york-at-geneseo",
+      "before": "dc26625076be04e131157aa0986fd6daa87c27d7637dee9aeecc3b7427f5ce56",
+      "after": "d8836ba556e7d9ca2957e27cd9048402993060bcf6f41307d27a682feb988b5b"
+    },
+    {
+      "route": "/study-abroad/usa/universities/state-university-of-new-york-college-at-old-westbury",
+      "before": "0df9e7e5c30558538d13688956103f4aa6e9b4c0faf7947c990ce8883705dc4d",
+      "after": "72bc0d96bb9b2e03a7b6c82390e9c630a33da043d9094f705363e5f94d831f9d"
+    },
+    {
+      "route": "/study-abroad/usa/universities/state-university-of-new-york-oswego",
+      "before": "38f36191c7aeda778ae5009ea3d2584b5c12aa19819f488929b94ff214189d6a",
+      "after": "c077f7b40847dbb1e8371fc0ba02d404259ab828570062a8f15f974c8b924e6e"
+    },
+    {
+      "route": "/study-abroad/usa/universities/suffolk-university-boston",
+      "before": "37fd0b2bc3783c49f64cffd1bd639924a3f317080dedea837011de09346b9933",
+      "after": "ae620a4db2d5203c75a3cbf351a421ecfd333f412ebd96cfc348e215247a4087"
+    },
+    {
+      "route": "/study-abroad/usa/universities/the-state-university-of-new-york-at-new-paltz",
+      "before": "eb025b9e9e69ddf4689972bc6c551b839f13c9f442ccfa9fcafa7c685f70753f",
+      "after": "fc52a0d7a55ae36ba586080d4d575dc1e6bf2b0ef589cae04065c5a3771d4f4d"
+    },
+    {
+      "route": "/study-abroad/usa/universities/the-university-of-alabama-tuscaloosa",
+      "before": "0e631b23c289fcec251b79d1bd41b36bb82d77d42796046b2a268965f4df9e00",
+      "after": "66ae9de74aaf2a78eaa220784553cb12c9b3d722a4b95e74bd8f213d61e81c7f"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-alabama-at-birmingham",
+      "before": "97f84fb0ca51fa5d3bdb371acc3cead2e6b8e8209e852816c14d27baeb87a337",
+      "after": "34f781c25751288904df569d788fcdefa56867b85470e9d6d1e397c310860701"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-albany-the-state-university-of-new-york",
+      "before": "4dddd400b831d7acf7b3a93348d21f535942ff42dfca0f7f1efc09d0e43c0574",
+      "after": "bfdf83378c4f3d9ea887a10ca461316440d80a336e05cb584a1094e5e990a1bb"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-arizona-tucson",
+      "before": "d16c2adaf41e85ad779820d07af5fce6e5e77b28abcd587e3d47c9736d4c0b5f",
+      "after": "c7eace57e94f9deb5c21b3becef7947ca63004cfe5f0ef571c05c8e013a5cb19"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-california-riverside",
+      "before": "8d63e28a67536b20050d86f2808a307ef3da56ba709e96c4b1e3cd53813a12fa",
+      "after": "28f7b0da3ed90c097afac26d9e747e26fc8c7e24a36d2aa529f619aea28c6412"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-cincinnati-ohio",
+      "before": "1bc7219cdead24e9eac3b0a6a7ee38978a6a7e31b65adf1bef2ec52239ad903c",
+      "after": "1964139c568a13aa03c38aed67d85408a07d898fa186cb1428a3b6dd4170285f"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-colorado-denver",
+      "before": "f58dd3dd5247015dee15e47c6feae8002a2f822072fcdc0d88873c279713e4b9",
+      "after": "1ce2de74c6ea97ec04c277e3899db32dd621ca2b45a8098de75b2bede9d85f5d"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-connecticut",
+      "before": "5e412be5b86b4638b7c5b2d276ea2b79dce85231a5071a0af905eeada5ab328a",
+      "after": "0db5cb0b3196a9bf608f5b3007c5088ec96e7ec9649c4de8fdd86e7fb5fc665f"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-dayton",
+      "before": "709058174780df9f7aae5ad3e99ac180bb53d2261911baea43a95724648d2575",
+      "after": "17bf0f3329c3cc23a8fa96a18d47665594608ce6ade542b01c37e77a5f18025e"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-delaware-newark",
+      "before": "548a9843f57c0f4a5445524779bd2bbf27218d0f10a20574b41ede3672d51498",
+      "after": "6a6bf8ea00e5a45329b9ac022afbb1c2097b07ec6c558c596879bf3caa0e2c6a"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-illinois-at-chicago",
+      "before": "1a9525c8cdfc4cc72f54aaef0b7502fa779177a925aad475a83778386318939d",
+      "after": "e4273d7ebfc0b8cafac2e722e3c06ccceb533e2e9285a32406c8de43ac10a8d0"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-kansas-lawrence",
+      "before": "1cb4623c8527cca03980061bef2b36c785de48dd49ffd6dc0e9f85fc55e8e723",
+      "after": "392b497d02fbd185b296b81e205287ec145a1b408d8930e42061d5c2fdc3b54e"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-maryland-baltimore-county",
+      "before": "ca3d4a56d6622da5d6049e659e177ad0a510e796c129fa1c14064220336905c6",
+      "after": "84d23d159176e9ce72f41cc1762e0c5928280638452263bb7598b3342687b277"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-massachusetts-boston",
+      "before": "bccabfef39fcc0c473e4185c79b8868574e7ff296cebc9e0016c07595a291ebc",
+      "after": "afa61d8f2441a1d1c83c780ec15b1cc98dce1e930333dfb03549d88ec498cc71"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-massachusetts-dartmouth",
+      "before": "bfe3f59d82c6600929c52c9dda2205e868c7c908353d9964310d2a82d406dc9c",
+      "after": "18a5286a47e701cccf6446f8dddcc4574d76d0c6dca4f916fddb75f90517783e"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-massachusetts-lowell",
+      "before": "2f867037c018ce53248991672241060e6b6c1dd550de9087c6f479131570192b",
+      "after": "dfa3e75ad8fe872fff85cce727d16982074629705702aed8b8c1bfea48ac63b5"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-new-hampshire-durham",
+      "before": "bcce31b3a58debf58e2be96d6aa9d726fcf9b232abf45a45b9d54f4545697c60",
+      "after": "1d84d67984983b8eef1417b4908ea52742e1477f414f876d6e3b25d5c8ff7d4c"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-oregon-eugene",
+      "before": "344f0c862ae8447e1cce9cb40a325c2ee1afae9ced63a1dc6ed965579231249a",
+      "after": "e85a3d7263adafca327b60ecbe0174a308a05ccebb268a4627c068dad82c6ea5"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-south-carolina-columbia",
+      "before": "e2a9646174b56c5b00054a8b9134b523f0c9ee52bca581ce6e8c3e6b0f728e9e",
+      "after": "b0201fa5d74e6fe4a7a9c2658e5b7695c2cecc318a36f9c23fc4ae0e4cc29452"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-the-pacific-stockton",
+      "before": "1ad60ae8e6c7f0047d73d9638a3811f8fb848355cbde3b654c064a55aa3b5178",
+      "after": "9056fe72d94baf2584803cc4f950ddbfb234822c1be24f17a55d9c974bea5a29"
+    },
+    {
+      "route": "/study-abroad/usa/universities/university-of-utah-salt-lake-city",
+      "before": "b6d71fec9fce067554cb953a176cd3d1f09514b7504e8ed962eb09ce7dd85bc9",
+      "after": "5079339e9a5823989f1fc7fe27eab656806ae5b0cce75797c409e28f9ee8050b"
+    },
+    {
+      "route": "/study-abroad/usa/universities/virginia-tech-language-and-culture-institute-blacksburg",
+      "before": "bbaf60d95bc6985b44f4860f6ba819c5eb92c616b66566271c924b5747d29dc3",
+      "after": "b372598cbab5a4805d1a27b5968727846ffa9a7d595716219f9e70683394e649"
+    },
+    {
+      "route": "/study-abroad/usa/universities/washington-state-university-pullman-tri-cities",
+      "before": "43f49c6c8d165f8b7122529b0ab7ce2fddea9e27675950f46f00a410edb4facb",
+      "after": "4b9fbe07a98684d664432da206805863377550c21adbf92a65df0a783215d3c3"
+    },
+    {
+      "route": "/study-abroad/vietnam/universities",
+      "before": "3074257fddfe0620687191dec327d8dbccdd5642779b685e6602cc0771536349",
+      "after": "8887f6996808c51b4357884069ca0b0b0c47467fffc52c162dfd90eeaab8369d"
+    },
+    {
+      "route": "/universities",
+      "before": "1b7f6fd11b40ada6307cf1c44ee258ade1e75b5d5efbe23b99f55de63007ebcf",
+      "after": "7881a2028e2e112d5292afdb98f168b09a24be11e3acbe7704d4b58f3e6de228"
+    },
+    {
+      "route": "/study-in-india/cities/agartala-tripura",
+      "before": "27382e7ce1f8a88e2d16d8040b3872ce5d5ac795df7b51fce574645f95c96351",
+      "after": "36cb352658a2884b8f794babfc267c0a3c5385fdffa6232fe1b11adfba2f50fe"
+    },
+    {
+      "route": "/study-in-india/cities/agra-uttar-pradesh",
+      "before": "a33050b443cc4bd8a84c292a6b8aa80f78695c10b7d268d2095eedeff357c59b",
+      "after": "31a57941f4ca83425b7f6ca03abb6f8c35ff850f156ce8a590feb1055cda7962"
+    },
+    {
+      "route": "/study-in-india/cities/ahmedabad-gujarat",
+      "before": "eb6f88c5b694df2ea0a1c4c70c3678416a81ac138812dec5dcfa7c7717a504fa",
+      "after": "eb966daf32117207e7dfbdfa9f48d319e6eb83a3d65c330752f48362890a4ad6"
+    },
+    {
+      "route": "/study-in-india/cities/ahmednagar-maharashtra",
+      "before": "4b421a716bc0265e3446ba4931af718540ee9e9c356cc74b2ab7170e92578397",
+      "after": "678228ca7ef3cc58bc3054ac99e33b0f317c34911120c832e81595545419719d"
+    },
+    {
+      "route": "/study-in-india/cities/aizawl-mizoram",
+      "before": "9f057e187160639c19b1701ecfd61da97cccc7c70bc3c3163f761f0e14f716c1",
+      "after": "5943b56b4ace1c67f8b962cbc4485e8f93255883bcfb150c95c67b29a6890f65"
+    },
+    {
+      "route": "/study-in-india/cities/ajmer-rajasthan",
+      "before": "164c3a531d8747d8c946fbdbd882dc1198b237e958eceb115115005ba8c9ddff",
+      "after": "4792442a338fde4204b87d3e561b326dc46c993301c0989012e8c3e487415b35"
+    },
+    {
+      "route": "/study-in-india/cities/aligarh-uttar-pradesh",
+      "before": "b399dc79d1a879b17627d3b5fec06067e3c7bc6663edf5c6f910b5e21b881f9d",
+      "after": "0f28d0999663d665e25b9d95c0c33ca3bff67b4592ec60ae8143a52bdebe6b4f"
+    },
+    {
+      "route": "/study-in-india/cities/allahabad-uttar-pradesh",
+      "before": "176de8c74ae113b3ab07c0318f2437ecb915806db2f47407b9814f889bdd0cbf",
+      "after": "13fadafcf4622b4666f50b55bb130c7da354b868736081623dcc3057745fd1dc"
+    },
+    {
+      "route": "/study-in-india/cities/alwar-rajasthan",
+      "before": "07700aaa3b5a46579ab35205ef637042e3fa0955c7bd3b981dd17b20cf8ad3e9",
+      "after": "eec2f0b5a01428adc3c625001e90ea1fe834605187bccb887aba0117a649f3a4"
+    },
+    {
+      "route": "/study-in-india/cities/ambala-haryana",
+      "before": "31c1aea0b454234184dfddc4cd5f4e0a120f4be63f999606843e320bbc5ab67f",
+      "after": "e9c9a099db6132b7a19a9dbeb03c039c0f0e4540f907c4c0bc974c0b6a9eb0fc"
+    },
+    {
+      "route": "/study-in-india/cities/amravati-maharashtra",
+      "before": "9b4b43a76eaff446e63c48b5187bf527fcdbaeb4959249d9b2e2ca2a64fd5c0d",
+      "after": "1b027f371d9299080fb3ff541b7383a186501c4ffb4f36e3bcd089dcadb35e04"
+    },
+    {
+      "route": "/study-in-india/cities/amritsar-punjab",
+      "before": "090644c880b2962a997e40adf7e742053a9c6d38d196649339de0bb6e7026548",
+      "after": "24d1570216c8800ce5e53f3b60795e8af129bfac90adb563cc4a8e702b9cab26"
+    },
+    {
+      "route": "/study-in-india/cities/anand-gujarat",
+      "before": "137676fff914a843abe9dbabb9581050118dff9440b43c4d04a1971ad005db63",
+      "after": "1aadca755c27a0e4c1b34cc8392b49767567d0144d04a7c67f1bd3ff43b9f39f"
+    },
+    {
+      "route": "/study-in-india/cities/aurangabad-maharashtra",
+      "before": "96dcd2da935a60b15c4288fb1fd388cfb64595c437738a4f5c023909c27720b9",
+      "after": "aeca70f6b8e8a74183cc74bb616a717258353b04b7db1c19005680b5e71b0071"
+    },
+    {
+      "route": "/study-in-india/cities/ayodhya-uttar-pradesh",
+      "before": "064e3cc0d33d215792937e83e16799604a4b66c377eb6b7b24363cac8c9bd196",
+      "after": "f4f52dbc200b76248eb57b96743d8f682a4762eb38973bbc118acf1a1d6512b4"
+    },
+    {
+      "route": "/study-in-india/cities/banglore-karnataka",
+      "before": "aac843af15de87aad39c522dda5ecb01766e3f4c55977e9a9ccb13d49687a2f3",
+      "after": "f735f8a017011c4083f6bb3427647e02cf86c3ff599d139c6769702cfcfebc90"
+    },
+    {
+      "route": "/study-in-india/cities/barabanki-uttar-pradesh",
+      "before": "6ff90eacede6a9b6a028c69d21fb735afd3c40e4dbbbeb21c92081c18e4c765f",
+      "after": "ab703b3e00e76023cf84165d6fccd0dd77aaaf4a8a99c3ec612a1d5c64a312a5"
+    },
+    {
+      "route": "/study-in-india/cities/bareilly-uttar-pradesh",
+      "before": "f72d30154e9bc52e64c285577b82962d424f175351e063838f626c3f9ee6a6b8",
+      "after": "300d48f130078b0d14b873092917d37ed7b97229876eba12e5167cbc58372943"
+    },
+    {
+      "route": "/study-in-india/cities/barpeta-assam",
+      "before": "e6bf4bb3dda3fbb2ccf8726c99e229c454538ff0b9f183567f8089008de6f7c6",
+      "after": "6be247120284343ddd7e23e6016a5c32a7e0686ade35fd6592f90b1d7de3626b"
+    },
+    {
+      "route": "/study-in-india/cities/bathinda-punjab",
+      "before": "fd71b16aa95dcee395ad005866bae1473f050ce28b28085c4d51d419acad9a2e",
+      "after": "4d2cdb0b43c6905dec1dff027e91d1f14e064bcc8734454e9244f0a2dc14c422"
+    },
+    {
+      "route": "/study-in-india/cities/belagavi-karnataka",
+      "before": "095ec15ed1a1b22900045c733b552cd3000abb4e8710fa60a8e520b7dc7d9c0d",
+      "after": "b4d01a8aa3d9d1c0ab4ff808eef11297d1df2754d42db7198b678c46f3c0d3ca"
+    },
+    {
+      "route": "/study-in-india/cities/bengaluru-karnataka",
+      "before": "35198470b133ab62dd4bb1dc58dd3dd514ead2ad44d1ee7e02ba31c6d4e4f74a",
+      "after": "b79692354e145180ce4719d2a1335a22a7e7fddd901a9e8b86606097a2188843"
+    },
+    {
+      "route": "/study-in-india/cities/bengaluru-rural-karnataka",
+      "before": "fd749fea0ee79f0052e16bafb49e1932030b7c063a4a7d0f09d1e9a6ee339e53",
+      "after": "a8f36d779eb0b17ad1d29805d8470e4b45849812b404cb7869a1e19fbcbfce7d"
+    },
+    {
+      "route": "/study-in-india/cities/berhampur-odisha",
+      "before": "16af498b90446ff9905afdc77ec2c401f3b521a4be67f18c29847eb7c5937f0b",
+      "after": "b4e510137d5f17a2a51f75fb3e1bc1488fe6271820417c5bcaa7891e553cf6c3"
+    },
+    {
+      "route": "/study-in-india/cities/bhagalpur-bihar",
+      "before": "f14f3a145fa7a8db2a5c75108bc85b221ed16ce5feed8bd74a46a95d69f14ba3",
+      "after": "ab9ed028edad801d2a97b9fcf1a3b3fb1b143c4d212d741ab661e165fba155ed"
+    },
+    {
+      "route": "/study-in-india/cities/bhavnagar-gujarat",
+      "before": "42629c59591a49b5a551147031bc9d501963b1932a72776a9b5b1bbb4142e5e8",
+      "after": "533ddb5e514c520dc242876bbd363fde476a09c8b156868d97ec9146a4fcde0c"
+    },
+    {
+      "route": "/study-in-india/cities/bhopal-madhya-pradesh",
+      "before": "3e28cc0538d7f822a060835637b9a6d9567333a4ae94ed43c8cb27b427aa9f13",
+      "after": "641f3a36861b666065b0425a7cdf0488691d4269f0425d61a4158b9c645ceb4c"
+    },
+    {
+      "route": "/study-in-india/cities/bhubaneswar-odisha",
+      "before": "bfd135bd1282f16162213798513a94a25d3f068dfefdd29f44113caa9f08519c",
+      "after": "0e342c58183f568ce54ee046ca6da1e4564bb0498eaa84d4d99fd1c262a01a49"
+    },
+    {
+      "route": "/study-in-india/cities/bikaner-rajasthan",
+      "before": "d4d706156bf0e74c0cd17ca27a57aeac595dd540ae081ca71ee7109a9699d612",
+      "after": "ade06c6736713fcf0b24337552e4b1f0617b2303d60b967749f9f5dcf5fc8c92"
+    },
+    {
+      "route": "/study-in-india/cities/bilaspur-chhattisgarh",
+      "before": "485d7695794cf138bb70fb815ae46ad1c3206c51c19fd2e6b4b1b780e9ab19f5",
+      "after": "16e2616b8c5c2a3441ae2c5a0d19381f5dd77febe700fa02fe5195efe2c61041"
+    },
+    {
+      "route": "/study-in-india/cities/birbhum-west-bengal",
+      "before": "4853ee7b247abe2d9aa207ea29d42abd228679465bd80e9b51e5d7fe28fb66d0",
+      "after": "d0d0ae123f16f7953357eee7d301deb100368b26f1da60339e9e65c30f2ee3b5"
+    },
+    {
+      "route": "/study-in-india/cities/bodh-gaya-bihar",
+      "before": "a450ed8bd28588e0c8cb47576ba70238c28f8509fe916ba5134d3c1ed8d664a7",
+      "after": "587b6a9ebed3ebc23e4ab57457fe9827a98e5436cf37d787749dffb587c804be"
+    },
+    {
+      "route": "/study-in-india/cities/cachar-assam",
+      "before": "26612971d58cc2eddcc8d3f979a8f905e025ecbbe0fa2bc68b5b2bd3db2e3b84",
+      "after": "acc6813f71269a354e8d1ec723212ed52b95949cfe14651b5fa0a084658ddffc"
+    },
+    {
+      "route": "/study-in-india/cities/chandigarh",
+      "before": "529e64e571d0dc277ac5bd6538e9b994df35b27a976d69738ecbcd8b29281352",
+      "after": "25dd5c18e5d998eed4a44b8334b9421c37a821fcc36a9bbad2bee415aee5ae9d"
+    },
+    {
+      "route": "/study-in-india/cities/chennai-tamil-nadu",
+      "before": "0b8f1dd2032ad1ac6c6227c82438775bca2e6bc43f458d12888fb290dd484b43",
+      "after": "548afffae52bf698605db26455e7ec64b60bfb770ef9f87a1ec58a4ecc37c828"
+    },
+    {
+      "route": "/study-in-india/cities/chhatarpur-madhya-pradesh",
+      "before": "97d570d8a393377ff94cdb9666f8de035fd422e60b6529e6300ebe97139ddfa5",
+      "after": "e6a42049b748b8535fef27c89253a46fd732ba5ae9c70c714629a77c21149e2f"
+    },
+    {
+      "route": "/study-in-india/cities/chhindwara-madhya-pradesh",
+      "before": "1eae430fa43b8a9bd05a4e587ab6aec1e52562f54f43b40b6e6f47598b440fab",
+      "after": "302932a619930f3ee4fc860a525ebdf8f955f11f43cd021a4754c974345f2332"
+    },
+    {
+      "route": "/study-in-india/cities/chittoor-andhra-pradesh",
+      "before": "8e3745160ae2d9b188af6bab6ee5e21e6c907d8ce8f1846e91cec74771a4681e",
+      "after": "01a0b38bc029feee1d4ed1ed7aae8cbbf65975c8d6038c7468145f6dab318e8c"
+    },
+    {
+      "route": "/study-in-india/cities/chittorgarh-rajasthan",
+      "before": "8fdb343be96fba18ac11ae66081c25b35124130299e939b8529b0aab78a81a88",
+      "after": "d35d32b12b8fbf01b2aca75c76a73535c103c59f63aae2b0d60b25ba24acb733"
+    },
+    {
+      "route": "/study-in-india/cities/coimbatore-tamil-nadu",
+      "before": "24feeef13789e722c1d3ae9b9f76c8c678185118cd92007636c362d134cc43ac",
+      "after": "e74b15adb0208a4283253b677eaadb6fd72b939c1d83dd8e5c26a87816558b7d"
+    },
+    {
+      "route": "/study-in-india/cities/cooch-behar-west-bengal",
+      "before": "dd98509945f2647c52ea7016e0657a215d238234d0c8cd1173afe9e227e78215",
+      "after": "eb51ef232d7a6b95d0c5758f32fa8c47297f1577a5e1ce511406c160f0d45da7"
+    },
+    {
+      "route": "/study-in-india/cities/cuttack-odisha",
+      "before": "775077d2a2a98032067a398c126537c06235e4ea29d952eb50f0f4ffb2267853",
+      "after": "b05070ae5699c81953a8e34e0f8cbee12452f3f7e7fb6843c95e44d8e5e361e1"
+    },
+    {
+      "route": "/study-in-india/cities/darbhanga-bihar",
+      "before": "70fb949d137ab42fa37cb91d40a968fa3d17f9f9da2f7a4faff2e6e2452da7d4",
+      "after": "2236dc1d2aef751915f57279c24ccd57d839d9a5c86e8b3226115282a51b10d1"
+    },
+    {
+      "route": "/study-in-india/cities/darjeeling-west-bengal",
+      "before": "8eee475142658f4f11313cbec348716da49e859fad1f45724ce87f3724a2053e",
+      "after": "e11701af9436b74eabae9929ef1110d33fc7090fe9e522e05975272e806d9b24"
+    },
+    {
+      "route": "/study-in-india/cities/dehradun-uttarakhand",
+      "before": "c51f9cec6ccbc610cad75ef048e549d349de06ae7dfce6a325aa7c1c44c9963d",
+      "after": "f1405a13e39763e3e301f5f5b922c350f85f25fcfe0eaeccd1aa6785387f17a4"
+    },
+    {
+      "route": "/study-in-india/cities/delhi",
+      "before": "6bfb9d9352d0a78ce4a1492883fa16b4402e89eecd031959c325d27188fc95ca",
+      "after": "65f97041b5db9e477a452bf0f6ed7bf6a9c9d63bd6d26dd7f67f8f6348c3d297"
+    },
+    {
+      "route": "/study-in-india/cities/deoghar-jharkhand",
+      "before": "cc6f259ba0296153a4aa997a785ebbf205f79fc339a09dbb5eeae39c8ba88507",
+      "after": "c0e1f56b899d368f2cd41c57fc49d2a853412f444f89280fd30b4605de7d599e"
+    },
+    {
+      "route": "/study-in-india/cities/dhanbad-jharkhand",
+      "before": "200d2a9dee3767db58f55af502f4e3a48768ffa59e23f03b6d1d6a59417fece8",
+      "after": "716f05b18fb1da5851dc70dc71591d8dacfa54c5fb47cc4d001321ba70cd0e1a"
+    },
+    {
+      "route": "/study-in-india/cities/dharwad-karnataka",
+      "before": "27ead001b74a80e9715488e8a6121222b8a818c23ee8e300c82e89855727d674",
+      "after": "709191e4e4526c0f58f6f6f4e136baa743c48366c4c42145abacb3c9a3301045"
+    },
+    {
+      "route": "/study-in-india/cities/dibrugarh-assam",
+      "before": "ae774e80fd7779cb5c008fd8a05192ae106c6be11be55687d89afe23770010a5",
+      "after": "0905d489774c031d4ea54066f3158597a875f30b94f9aa17f5097a37a4604dda"
+    },
+    {
+      "route": "/study-in-india/cities/dimapur-nagaland",
+      "before": "a6abe0cad9456f5cba8090b0948b9ade4978d7efc7ca6b2bc2978850d5c29a99",
+      "after": "02324f67b5cac441a4ebe5db0e08474db4845a5665a01eef922f8a7ea1426dba"
+    },
+    {
+      "route": "/study-in-india/cities/durg-chhattisgarh",
+      "before": "c9cd11f8060019e5156012f21ac6e640805dd79c7ed1bb37047681e7adeba2f7",
+      "after": "8c7a5c4a162fccd7a70a7173d229d22ba0b0c5326637bc949050c837f632dbe4"
+    },
+    {
+      "route": "/study-in-india/cities/east-sikkim-sikkim",
+      "before": "61c2da841b65e75ffe2a078a2368155fe9d329b6b7612d228d9e66a3f5e6b9da",
+      "after": "b39d121e2f6fb50983f1da336515418ddf1f41a6cf95a4ff9953ce84a9e93c6c"
+    },
+    {
+      "route": "/study-in-india/cities/faridabad-haryana",
+      "before": "616f11e2cdbdfc22151274d48a194b3cd9e1d4630a090866facf7787d058f7be",
+      "after": "d8e788ab75b82da4daa4f7dbccd5bcefcc15a6333ab4c9e5f15693b9caa30dab"
+    },
+    {
+      "route": "/study-in-india/cities/farmagudi-goa",
+      "before": "023251cc41478dc0e723cbcb65c7dc4be20445479e17670680a0309826e3a104",
+      "after": "a482c9b72a8e77fa5204830795b61da8fd88bd0a9b42da0d74ea28b1c6ae5e84"
+    },
+    {
+      "route": "/study-in-india/cities/firozabad-uttar-pradesh",
+      "before": "15231cea1e9eda0766c81437d569ecd8381c2c5e527d2741ab0a5a984165f352",
+      "after": "ce5c557d491cce2a9111e3b5f5a85b91eb1df3db4865d5f3ec86a1588b77d5c2"
+    },
+    {
+      "route": "/study-in-india/cities/gandhinagar-gujarat",
+      "before": "eabbc769cc373ea71d7d2a9fb4683e8212f3418d3c130aa49793b9209857468c",
+      "after": "c04797c182472d3be6a02c009a317c26f4d350c68dbb8968607c3920f9f8775d"
+    },
+    {
+      "route": "/study-in-india/cities/gangtok-sikkim",
+      "before": "44beec2f178e9adab684fb6cd660620d89a7b66546a654ae606be446117ba3c5",
+      "after": "0f3bf070c6dcb8fb492dd6a4cf64f31f7050eca830c44b81e4f9a214fbc37b75"
+    },
+    {
+      "route": "/study-in-india/cities/ganjam-odisha",
+      "before": "8c70dfc73d218084d2fc8dfbfa39762b1ff997fda436bc8bf5823e70f6a38733",
+      "after": "0fd4df348cbfd60d5197eeffc7a0a6965d4333356da59fb48c81a01dfe02c9ad"
+    },
+    {
+      "route": "/study-in-india/cities/gautam-budh-nagar-uttar-pradesh",
+      "before": "c343c17701e113880d39fc2ccbc06cad079a8b7733a2644b16e031f9aaa339a6",
+      "after": "65d493e3a5a6baad02a9e610ec2df11fccefeabd25d2100fa14de3e3817bab36"
+    },
+    {
+      "route": "/study-in-india/cities/ghaziabad-uttar-pradesh",
+      "before": "30e198c8d5c0deea241b3f434e47328b0063af125f8de940ac53d95b97f30606",
+      "after": "fe73c5e211868f5ababc4480e04de9f5897f27daf2f9990f608358b2c02648d2"
+    },
+    {
+      "route": "/study-in-india/cities/gorakhpur-uttar-pradesh",
+      "before": "500ac2f339d82a9e9592941f7287935a53032993d5da2bb50996c134a9b81a13",
+      "after": "fcf6e8544b1ab020d3f0ef1b4e659b924d7b29a8052e67ba1331ccc72c98fe66"
+    },
+    {
+      "route": "/study-in-india/cities/greater-noida-uttar-pradesh",
+      "before": "9c1203d95618d17c511e48a443cc7bae7028c85ecd91ca7ae46c7d01fc66a9ca",
+      "after": "b2d544b97de70ab9b55d4b591ed097c410a3e4bc508825abac568c77116c837e"
+    },
+    {
+      "route": "/study-in-india/cities/gulbarga-karnataka",
+      "before": "beac87f226bdd4bb88ce4d2184b08f9c99f94fee1d22d0f2c7250be151b8c3a9",
+      "after": "0981e5b47f3a4372ff7e4e7c868da149869d7cf4487916d95bd6a384e25d4745"
+    },
+    {
+      "route": "/study-in-india/cities/guna-madhya-pradesh",
+      "before": "216782010ada6ab2635aef8a48ee4fad49cfc713b76c75feb703b45a3faf6708",
+      "after": "8369821d8e509d26442984978e23e902328614b9bbc85ced9215c3bad89850cd"
+    },
+    {
+      "route": "/study-in-india/cities/guntur-andhra-pradesh",
+      "before": "3b670dbb476dfdb3d6c326247fd9e4e5a1af27cc5f76705f510c0dccacfde9f4",
+      "after": "ffc48f9e1e44d1484e14de00c84dd4d14e4b4670ed97353bc4e8ad2b22487170"
+    },
+    {
+      "route": "/study-in-india/cities/gurugram-haryana",
+      "before": "c936906c12c26c61004b72e917fc7be7b6846974af3abd8c0a6fa9ffba5c8bc1",
+      "after": "56e397d12f5965095ce0b112291d212830e42cb22bbf962fbd97f5cdf927f1df"
+    },
+    {
+      "route": "/study-in-india/cities/guwahati-assam",
+      "before": "9c19b7bd54da14f7cec8307d00031c754008f00ec54d317f63f6b68ad6531ab0",
+      "after": "567b4e71300beb1ce8198722f2eeb4a5060a3dcd2f58c78fb65010e8c5a887b0"
+    },
+    {
+      "route": "/study-in-india/cities/gwalior-madhya-pradesh",
+      "before": "4c7bd8cc6a81518d4edac17dc7a440fbb340b3bd209c729b5e70985024fc9774",
+      "after": "35db880fd28da8e4065f839e885f5c21502b81b25c2431c7438184e14cdf90c2"
+    },
+    {
+      "route": "/study-in-india/cities/haldwani-uttarakhand",
+      "before": "d705e2cb74af46c3701a923fb0baf01acaa01bf2dc8b82dc6be1cb8c35b3c95c",
+      "after": "fb5120c27ce1df49bb34f3fb6a42971dae08accdad213c13e6b298297dd6d964"
+    },
+    {
+      "route": "/study-in-india/cities/hamirpur-himachal-pradesh",
+      "before": "08bf79b0ab17e471b5e05638ad70b21db0b562d8812ea3989d6d819540d9dec7",
+      "after": "16da7efc2dff5c797262a4d423007f7b0eb49977cf43da663213bb549228da61"
+    },
+    {
+      "route": "/study-in-india/cities/hapur-uttar-pradesh",
+      "before": "7f5cab421cdaccac0b6ffc38780b832ef235293c053baf22ed55eb5ecc279015",
+      "after": "592c7c4ea66bfd21c8388079d72e758409eab34fe0fb9feb39adf7cd974a93e6"
+    },
+    {
+      "route": "/study-in-india/cities/haridwar-uttarakhand",
+      "before": "b59b7f0e6c76d78f4d20a6f187f19d2e0e3e5fd206a713790a69722769e29368",
+      "after": "76188dfcfc73eb72e2562689d78e44238c5484a71bcb63592ca92b4f74dd2312"
+    },
+    {
+      "route": "/study-in-india/cities/hazaribagh-jharkhand",
+      "before": "987474daebcc28d280e70f4ee6e9ac84bccc4a71c298c3c6b081626ce7375368",
+      "after": "d85fddc9d434eb9a22d7a5044e9b3c0cc6fb2a69ab15e4f5a22b70e6627cda07"
+    },
+    {
+      "route": "/study-in-india/cities/hisar-haryana",
+      "before": "6a42bc5e4dd37fd632aebdfb40e99877ac3f18e130f12f714f4fb43f3f150e44",
+      "after": "9b81676d7ce475c1769e26e536be3e032da4e8e079d56e1d60ee598cb2c2f692"
+    },
+    {
+      "route": "/study-in-india/cities/hoshiarpur-punjab",
+      "before": "4c0e5879cd18d578592ebf1162920da15e369159b21e8e0500e92148ab49907c",
+      "after": "676259923f81eced40bda19e93d7460594ca501974b0c8375d46c387c8e79b68"
+    },
+    {
+      "route": "/study-in-india/cities/howrah-west-bengal",
+      "before": "0e856c8676c082ed400db3e2b269e5b0190e5245fc342a34933d6561e5f20c3d",
+      "after": "ded0ef46591a72618db6f9e158e193542166c20f4331499bd558cbc4c3f2578b"
+    },
+    {
+      "route": "/study-in-india/cities/hyderabad-telangana",
+      "before": "45891ef7c509666dcf0670ff17c009de60f4dcd80ee4e4a5a7fdbbc66c5e8e2c",
+      "after": "69517563f2c4bf1908d8c43b964ff99650744f903a529f4e00677c0153facbdf"
+    },
+    {
+      "route": "/study-in-india/cities/imphal-east-manipur",
+      "before": "831f822d7bb80bc4f9c9e09b171369c83368db5de546306da0e6241909a55afe",
+      "after": "8340a091cf38ca687c95e19321a05dc18e7d51ec70eb10ab8f0a7532acdd5ec0"
+    },
+    {
+      "route": "/study-in-india/cities/imphal-manipur",
+      "before": "ae00284ea834c23bd5f1eeb09a866eb9d61c514765275f64f2f89ce692f35eea",
+      "after": "9345a60c9142ad395e439c4b428ed91e8c6c56deaf2b6c879225b75ca4d9b15b"
+    },
+    {
+      "route": "/study-in-india/cities/imphal-west-manipur",
+      "before": "24d87c62137579915b488b50df292ba8673dfbaa4c521fe1174cee1d9e7de8c3",
+      "after": "ed258d2605ad9f687cfc528f19bd2215b207d37afb1b6dfe23488e86df3b718c"
+    },
+    {
+      "route": "/study-in-india/cities/indore-madhya-pradesh",
+      "before": "5f3425b9f0933103829fa2f6d9aaff59445a0d677b67d7a61ced348c6f53493d",
+      "after": "16d2c785c5674ea248ace9557839452cc264985646c249a277e89d9ea1cd9bc8"
+    },
+    {
+      "route": "/study-in-india/cities/itanagar-arunachal-pradesh",
+      "before": "3a26189c7ae2d71bf31829e50b1edbd91e1ba92abba299cf84a0241badace7d6",
+      "after": "d6ed3fac92c46134d70c0504c0e81e5cbad157351ea686072feae13fa0b279cc"
+    },
+    {
+      "route": "/study-in-india/cities/jabalpur-madhya-pradesh",
+      "before": "e128504d9bbbd4406c93483991a542e5c182763f44205c3620ce75e898a2b155",
+      "after": "32641e61f0700b7f4e9c5fb95acbd3dd7ee02074a63845d95b7b64f2b9bf0985"
+    },
+    {
+      "route": "/study-in-india/cities/jaipur-rajasthan",
+      "before": "b2af8f4e11153779df94a0d1afb80fa91449974f6e02666f6c86559bf04b1b17",
+      "after": "73c341de5d261404954b8c8642327bff45941962eb88ed9747cd10343bba1318"
+    },
+    {
+      "route": "/study-in-india/cities/jalandhar-punjab",
+      "before": "e574c23418b60e04c7f33cace68b5002f969f79a999e255d3d3b6dc4875be5c2",
+      "after": "7a14efc2371b92471e3855d794c6478010178092b00bfb4b6d999db733c7a124"
+    },
+    {
+      "route": "/study-in-india/cities/jammu-jammu-and-kashmir",
+      "before": "9a3f52aa0e2a919143203f6d8b9d7b09f0f3a542d10ba382760125ee6eb494ab",
+      "after": "791fd0f8935b16f175a23751ac902f7d813f6903e76e6ae3adce38b7b5358237"
+    },
+    {
+      "route": "/study-in-india/cities/jamnagar-gujarat",
+      "before": "83dafde4ffa3eb8e4e5fedf39c594392138a64aaee867baf37d28b6d3fd1ba0b",
+      "after": "75250096e25f28e11f4cb2843e841ac7b7bd8532506f8737e78c1ea6f1b1f1e9"
+    },
+    {
+      "route": "/study-in-india/cities/jamshedpur-jharkhand",
+      "before": "8bcdd143486abc14e14e52ad14acfc904230b28a4a202135e61fab2e800017a3",
+      "after": "404a26636f0a477972f5f78e621b44dac77aa2c9f3fee926013a11a77f3e5366"
+    },
+    {
+      "route": "/study-in-india/cities/jhajjar-haryana",
+      "before": "a9512a1c159af36a4c018c7285c916b1fce7237016cf81212e9968101a9c6530",
+      "after": "36852fb1c9d016698d1458ccaad62cb2011e4f09baec3cbdccf22e86aca2d0d7"
+    },
+    {
+      "route": "/study-in-india/cities/jhansi-uttar-pradesh",
+      "before": "1953e9c4e04ccff46aadb3790ab818adec1d8b784e397ad77b187c4e5d395168",
+      "after": "e5837b798d4be7a778110a80c390090fcff6abcd2b7a2173dbe5d3adbc418d8e"
+    },
+    {
+      "route": "/study-in-india/cities/jhunjhunu-rajasthan",
+      "before": "5070c68a4233baa1236b4f5e0f76d2dcbe005a0171c6b09f59b767194f91a362",
+      "after": "75fa38566a071c4dd25337757cb9f865adc400b4252907570a7a8bf9310e6afd"
+    },
+    {
+      "route": "/study-in-india/cities/jodhpur-rajasthan",
+      "before": "b8e6df6b81a973595e55c534e6bcefd8679152db47ae22bb20e9e315aba534b0",
+      "after": "9ddcbc5939ed01a3fb954db608b52d27b327f4e54067fb587abe6827d1dcbe14"
+    },
+    {
+      "route": "/study-in-india/cities/jorhat-assam",
+      "before": "629a397ac8ce5a47f455840509980e604ee05b910d3b6c4f3799432b7c58f956",
+      "after": "988ebc04ecf24f138a895a04aa1a47b54e9bcb2b65b89252d3cd465df14963a3"
+    },
+    {
+      "route": "/study-in-india/cities/junagadh-gujarat",
+      "before": "534d45a25d4f7d2bf0111650a92013b7e330cade60f66bb62bdcbf1b1bb6dfd9",
+      "after": "f40dff7d635df0a633c58bee6ce33a9d634a34bf0c178e6dafd57e2f3614264f"
+    },
+    {
+      "route": "/study-in-india/cities/junagarh-gujarat",
+      "before": "a9f7e2d90ac2b87a2490ecdc77b6682007d81e6d2182ec5bd3840534b563abba",
+      "after": "d24c8e5dedcfae6989db4ca6cccf270edd3aaecf3cac15e7677b9b53dcb23b9c"
+    },
+    {
+      "route": "/study-in-india/cities/kaithal-haryana",
+      "before": "7d782b09a479c45f4cf4f34f03a4c817bc9403ffbd50a0e6697fe052c01a9394",
+      "after": "529687139fd94a45710298c1f21cd94bae73198fcc8f6d37423654b1ec6c44e9"
+    },
+    {
+      "route": "/study-in-india/cities/kalyani-west-bengal",
+      "before": "7959555e6008cfd991c8847c8c26f403caca86cf12352c6eb18bde3d3e60ccc9",
+      "after": "4bdfd684037749027254a0dc5bc6fc08f281272b61754eeb02ea43426f52c2f4"
+    },
+    {
+      "route": "/study-in-india/cities/kanchipuram-tamil-nadu",
+      "before": "a53afea2a1074179c680a4b93df672227291b58c9c6495114d6ba05472555625",
+      "after": "127a96b28b7dad06a6afb48df0cfde99ae585a4c982e651371aa8d877ac9c2cc"
+    },
+    {
+      "route": "/study-in-india/cities/kangra-himachal-pradesh",
+      "before": "5a6c3b6eb0c62700ff57aa2a73869a7a314c86091ba9c7f5e76b8b5943bad7f5",
+      "after": "a6a27cd4c8e3ca45cf43be9b20a35c495f837ca66aedde66e2487c4ae4a05eef"
+    },
+    {
+      "route": "/study-in-india/cities/kanpur-uttar-pradesh",
+      "before": "51ca5a9a1d98ce4f94f5b3627739d675aed5ae0773899e3849c67216b3d6f786",
+      "after": "3c67c8508c3fa487c4845367236b6c8337ce5f27c1258cdbc26dcdf79d694ceb"
+    },
+    {
+      "route": "/study-in-india/cities/kapurthala-punjab",
+      "before": "d033457169906d749f07544a1dfd6dd1cbc8f42769d8dd7075d70f2c9006844f",
+      "after": "61f678754a81c327fe1e35043dd85a37ce5566c6fc56f7314ca97075729ad529"
+    },
+    {
+      "route": "/study-in-india/cities/karnal-haryana",
+      "before": "d80a20d9bb6a19f93b51f4bc49c1481366dc2907a86828e9fc46545ce6c42628",
+      "after": "23e78244d3c65883cb2157fe0811ec8dce28bffe7af3d8348fafcfae1a5270ae"
+    },
+    {
+      "route": "/study-in-india/cities/khargone-madhya-pradesh",
+      "before": "82d9a1cfc270b818f563e40f7747e119790fed40c1b6579c7689c594219cb0cb",
+      "after": "9541af281c418add3b0462dd779e48cca930374eda23401a8b35ed653f9f923c"
+    },
+    {
+      "route": "/study-in-india/cities/kokrajhar-assam",
+      "before": "edbd73911e0f3c12a0451dbc9dd91c32ecea401e69dab5084d7f63f3a13f18f8",
+      "after": "e631fdde08758da67a2fcdc9757245bb4b70c6267cca0ed058d94fc30d359cf1"
+    },
+    {
+      "route": "/study-in-india/cities/kolhapur-maharashtra",
+      "before": "1582274d6ddb0816d8043a9da1f8a3988b9226396eebcc45cf9718a5ef51b6f8",
+      "after": "3ebdea0d3f996613ebd220c10e68945d36267a571db848f3c2df6c5ebf030379"
+    },
+    {
+      "route": "/study-in-india/cities/kolkata-west-bengal",
+      "before": "d4ea22794426c158aaac5b8ab80037737c92f73a40a1f2fef3d5481a52516748",
+      "after": "d65b1e28fdbbff092582ff48a48726751777e1afeb6e23afeb75ddf7aaea0de2"
+    },
+    {
+      "route": "/study-in-india/cities/koraput-odisha",
+      "before": "b5b034b83d64a376d76b4a78df511bfa7375a8fdc6648ebc9ae5a04c8f4e2247",
+      "after": "338c553d277a20205a03a8bb5177433670be61fc6ee5625c2de98c70e96e6fa0"
+    },
+    {
+      "route": "/study-in-india/cities/kota-rajasthan",
+      "before": "0e71009c09235d28b6de2fe9a5d7b663fc86484da2672be673f1c7b60fc9255c",
+      "after": "9c1f618b9206b3c478b8af63302d0c3796d9d921e91a7e28345262849112737e"
+    },
+    {
+      "route": "/study-in-india/cities/kottayam-kerala",
+      "before": "53ad13359a40d0bb24416ce512d2a5a2653d2504e7d158032231d7dc2950bd00",
+      "after": "7e7059e732a260f2d7d84d1988ef105072b19b3598106e76d7634433d50b1a34"
+    },
+    {
+      "route": "/study-in-india/cities/kozhikode-kerala",
+      "before": "85ce50e955869bbd175dafa44aa553453481e4ba7b95eab0be8f7e1df54c072d",
+      "after": "24aef2a5efa5335187c3c24ff52df12632358cd5c7f9508a79dfe54fdb9d97e8"
+    },
+    {
+      "route": "/study-in-india/cities/krishna-andhra-pradesh",
+      "before": "105299fc52b24afb684947ef4d03de95f2f12590175e6be3caa548f9152bf4b5",
+      "after": "bc2753e4fcdc31d8ba08a6b10d5694084687153b6d5a43225010cbf30453b28c"
+    },
+    {
+      "route": "/study-in-india/cities/kurnool-andhra-pradesh",
+      "before": "b8ab16c75fffc67f0046052629021121a4635264ba437358994ac0906fd75645",
+      "after": "58885dc5ddf2c8460c0c076cb84c9c87f8d40f6471bd5e4fa1486e00a38aa0e1"
+    },
+    {
+      "route": "/study-in-india/cities/kurukshetra-haryana",
+      "before": "eb1fec25e582bb97eda2943dba1436486976ab9ea38043fb3a9979bff5402ae0",
+      "after": "de07745bc955e83557541dff8eb6022b0d5cc75bd43fe67e68c85168e28bfc42"
+    },
+    {
+      "route": "/study-in-india/cities/lakhimpur-assam",
+      "before": "7457179628603c3017fbbb6cb7dad9735864bf44280adc3b703d30c9bcf06f09",
+      "after": "94a0cea4b18e14cb26a1d78a944bc5950fd363a7b7f233510159076e65a736c3"
+    },
+    {
+      "route": "/study-in-india/cities/leh-ladakh",
+      "before": "252c7ee2d86c6f9929677d4a58db58682c0ade90b345e3a0845545b230306e88",
+      "after": "3a84f16e916d4f637544462eee5b94214c03b8ec757e88bafe9e0d3b44aa38a4"
+    },
+    {
+      "route": "/study-in-india/cities/lucknow-uttar-pradesh",
+      "before": "b7cd41f44810b72d794e860510c6b4d9bba4585bfb259c40dc75890f5f7993db",
+      "after": "6644c1c231bb82d88cf422c8b5ead7b426055c5778d1b4df7c0d45e83a389247"
+    },
+    {
+      "route": "/study-in-india/cities/ludhiana-punjab",
+      "before": "aa12d6245fa6ade369dce63b6991c890bff9d9c79f093348bdbb030802fcbed7",
+      "after": "048c8d0e0e5faf625afdc979b2bbda68e5356fe125f21c0fbb799eb6a133ae92"
+    },
+    {
+      "route": "/study-in-india/cities/mandi-gobindgarh-punjab",
+      "before": "d2dfd6c0a18c27cfa16616e7e3904950fa235ec8a0e5f99bda087a9934b2292f",
+      "after": "4290ef58b913efeaf48ef0ecacec235ca9ab2ac83f619164752389377c84189f"
+    },
+    {
+      "route": "/study-in-india/cities/mandi-himachal-pradesh",
+      "before": "b6695a69c803f3883e45f210ef8bd0f8cd41670ab8648627584cb1cc2e848247",
+      "after": "afefacdd365fd07f518d1397d4bc6cc9f98322e0dd39c54669a6776b81454f93"
+    },
+    {
+      "route": "/study-in-india/cities/mandya-karnataka",
+      "before": "d1e3bcb1226247837ebe338aec15baa13ac390da01283df43ef660b9cb4253fb",
+      "after": "bca75a3f1acb8f546b590df4c2afa58dfd9de412680c57b10de5c41bfd641d5e"
+    },
+    {
+      "route": "/study-in-india/cities/mangalore-karnataka",
+      "before": "81592e430224fd86e39748e5da337e2af0c4e28fe3a23eef89e9d4ba26de0409",
+      "after": "3812be1bcc307e3fc278c4fc7024dc4817fae90df44fa907700aab440a9cbc0b"
+    },
+    {
+      "route": "/study-in-india/cities/mathura-uttar-pradesh",
+      "before": "b3d77012234dec6591be2a993713ca8da1bd7769684f3d380e4dbac8881bbdbe",
+      "after": "16c02d53127533556562278ab27f5b15bc5f7d08ec9d2f43bf39b2edb6cdd9ab"
+    },
+    {
+      "route": "/study-in-india/cities/meerut-uttar-pradesh",
+      "before": "24b7654289166f7558144c33851d997813ccc55feb0649edcafa28d332a6917c",
+      "after": "6e47b1d3d42ee50cdc340e512a3a34f7f204372431db1a07f534dd38485b4c13"
+    },
+    {
+      "route": "/study-in-india/cities/mehsana-gujarat",
+      "before": "ca43f3919eb5e48095941dec2f962329217476057c87ee708e9637680ead114c",
+      "after": "849aec6c4a5d303ac8a288485ebf40953f559aefe44305d5bd2b27f9d18731ce"
+    },
+    {
+      "route": "/study-in-india/cities/mohali-punjab",
+      "before": "068c49963aa54be3492d1e972b3f7efac3613d8fa35cdaa2dc233a91ba1deeec",
+      "after": "ac5da0cb215b0c4fc5ea330d577313b8bf403b61f0ef05b71a878e2954b3bbca"
+    },
+    {
+      "route": "/study-in-india/cities/moradabad-uttar-pradesh",
+      "before": "d45a332cacf5bec283b81323d5597c7f7bacc7c59d1ce19582e4636c33cbab05",
+      "after": "e34e3864e18f90b479d8c366067d7fda32e93e9f880b67a0fd24994451f6cf0c"
+    },
+    {
+      "route": "/study-in-india/cities/mumbai-maharashtra",
+      "before": "db4a594bd3caec93b044c5fdc1921f388b5b36177f44786cda5be36ff800c8aa",
+      "after": "8a911ba53def8c4b05eaabc096db22ceafeced3cb0539d9e08ec752f7455f9ac"
+    },
+    {
+      "route": "/study-in-india/cities/mysore-karnataka",
+      "before": "8ed19025778eeeb0e69444c8f4b1b4cffe715ef03a7388987f9ab8d0d87a44df",
+      "after": "2929b5c820c02a5b31b68e1720c70a485f39a54f3796adb0db5c6c827d3c5214"
+    },
+    {
+      "route": "/study-in-india/cities/nadia-west-bengal",
+      "before": "1eb7e1b02e92fad08f0dc8752cd409fb4b789d9d0c86d30a26aefa270ee12ce6",
+      "after": "72fe01126d31ba14bcb1396c4148ded3b83d820724eeec5bd6a0f1d833fa29ff"
+    },
+    {
+      "route": "/study-in-india/cities/nadiad-gujarat",
+      "before": "1a3b861b15b1544de6b58743b5b6ad0781d298d1300df4183f8d539202e09563",
+      "after": "766c951f5f5c765705fd2e0653485a9b34e13adbdaf28b75dc1b252df393a63e"
+    },
+    {
+      "route": "/study-in-india/cities/nagaon-assam",
+      "before": "b4ea1fe80c0f063643eff8fde997695cdc442f95870850e7909a0a10c25707bd",
+      "after": "5e9127a82cd0641bab92066382382aae8cdd3dc45940a2bdb29d0f4d4937818c"
+    },
+    {
+      "route": "/study-in-india/cities/nagpur-maharashtra",
+      "before": "dab4dc1baa471357813e8ce33051595603f31492ebfb9d54e7cb92ee30a3e16c",
+      "after": "59dd7c6f9496bdba61f6b3ea5b911463cf025b96a7e763d72ad6bb71d4ee822f"
+    },
+    {
+      "route": "/study-in-india/cities/nainital-uttarakhand",
+      "before": "4d6d456eeb9a12f6ce8df14e0f11538fd83f4fe7e199696127fed8e1125b0e5b",
+      "after": "4622b4c91ccde75a20be291fb905ed7d340b8595aab89aac2d027d0358880939"
+    },
+    {
+      "route": "/study-in-india/cities/nalanda-bihar",
+      "before": "ac90c4aabd2b5a775e3700e5a46e2ac6574473ac6a4edebfba9f984d26027f6d",
+      "after": "fde9e7e2bef8aceb614c6b8efc91902da967e3b45bf25101cf87f8ed60c88138"
+    },
+    {
+      "route": "/study-in-india/cities/namchi-sikkim",
+      "before": "6f7829f625400f398458c34f82669bc09a6be445c8ba2183feb71ac44156747a",
+      "after": "16475381c9e165182c3b8a756b419f4f5f8e1af81a58eb9907934a8019d8fbc5"
+    },
+    {
+      "route": "/study-in-india/cities/nashik-maharashtra",
+      "before": "54f8ff42d2dc6b763cc8dd2a4598bda38a895b2d01abedabfb610d32e60f732e",
+      "after": "8e06b957babc35c83a4d26222d37a1c5d3cb0d8046c6601fdd81b638a53df681"
+    },
+    {
+      "route": "/study-in-india/cities/navi-mumbai-maharashtra",
+      "before": "f3c1827804d9274235d7a7136b4f49ec1510b91999090da5921a3e0a8a3f9c42",
+      "after": "f5053cfb83aa31477951cffd8fb562d4d486928a770a0b98456296ec86e708dc"
+    },
+    {
+      "route": "/study-in-india/cities/naya-raipur-chhattisgarh",
+      "before": "98ab26dc1d2b24c6f49d838fbe297916c561f7a78330c5e2d467246e1a3bce77",
+      "after": "d4638ee49d94eca6693636873e46a87f26f20d0af13577cba662af1e6ed1ee5e"
+    },
+    {
+      "route": "/study-in-india/cities/new-delhi-delhi",
+      "before": "610a0c3528d3f7a6108adb312bf7b9b16ab7f8924c9c3aaa3d21c822412e19a0",
+      "after": "91575521fec3b23cc0639f7c960874ac3610553e67c0b9b16b0b53a8e9ec2262"
+    },
+    {
+      "route": "/study-in-india/cities/palamu-jharkhand",
+      "before": "1a4dd841668953a5a8a0ad083e1d665c30506dd47765b1003b863f6d1846b391",
+      "after": "7d68affa5d8059e4d5bb4daf4c61bc275384e5c2e6549ef360c0b6b74c9a6bae"
+    },
+    {
+      "route": "/study-in-india/cities/palwal-haryana",
+      "before": "1b27b2ff98f0c949273881b9f2536b0b42879625f1d351aa2d385ca23232c146",
+      "after": "0cdc7085a8c1588fe2a68491977a13fcd06e59e2522ba05d9885c393e3352c70"
+    },
+    {
+      "route": "/study-in-india/cities/papum-pare-arunachal-pradesh",
+      "before": "94b73c03e92f75e9eb3cf456b5c1baf5053f92a1aa08057a38c35ed05346c934",
+      "after": "cb9f99fa8c2d98bdf473df885c1f0581b2f74e7a63dded0f2dcabbae70b7b7a6"
+    },
+    {
+      "route": "/study-in-india/cities/parganas-west-bengal",
+      "before": "2bc604b5a813e5103f470e084eb540e83686fd85cf6b0f6507591925eb6ac63f",
+      "after": "9b609dbca281a34819218ae5cc9a7d58ea9a48bcfdee1ce7edfc915affa5a9bd"
+    },
+    {
+      "route": "/study-in-india/cities/patiala-punjab",
+      "before": "6fc38cc0a2fbc4cc75df53dc12ec4e9585610caa30a5edd357381181a12405e9",
+      "after": "349fd1eefc3145d15e77294d6113c30d34b6d9ba25cea6bf6ad2a19ae1334692"
+    },
+    {
+      "route": "/study-in-india/cities/patna-bihar",
+      "before": "1f310f6aa6f326c33635d0bc0447e4b74692d88cccf88710e66f1e7147cb8cf7",
+      "after": "50ced0cf482071e8ff5deb35efc0c82cd270a6a27a22c3b03abe74c0f43cdc7a"
+    },
+    {
+      "route": "/study-in-india/cities/pauri-garhwal-uttarakhand",
+      "before": "cad40f884d994641a7b7f9576c4a195cf43ee0984cb281ad9161c12899631b67",
+      "after": "f8c62b821ab646445363c8297626fbfc4a41abf9ba713141aef35a1cf389ed20"
+    },
+    {
+      "route": "/study-in-india/cities/perambalur-tamil-nadu",
+      "before": "799a7f22aeb5723feb0c04ff56d98a4c11711785fe3f25042957113fa171ee89",
+      "after": "bb50cb6f6586b94d32b11843b81238af4eaeb6b7a6f109a9440117f95d5a1ee9"
+    },
+    {
+      "route": "/study-in-india/cities/pilani-rajasthan",
+      "before": "c68b3d34e302680b64b27b79fbddb9bbe57478a59303afbd561a22e61561f331",
+      "after": "ad131939c5e19590753327a7898e9577fef4fb367adddbe5d738da68ad336d9c"
+    },
+    {
+      "route": "/study-in-india/cities/pondicherry-puducherry",
+      "before": "326382b0d7d2e904b60d8982eb1a9a42e9e4d577ca07eba201973c7e9c2ff8e0",
+      "after": "104a23908a2d5d9628b8a82486e3af38a06fbcfe574c459ebccacdcd0368ff87"
+    },
+    {
+      "route": "/study-in-india/cities/prayagraj-uttar-pradesh",
+      "before": "64a4d510bd8cfdef8fabbf92d47b9c1f95ae32b921a508c524fce9b7104a9d34",
+      "after": "010773bfa0cf6d550916dbcad085a914436359ca39d4f154947dc79d7a395aef"
+    },
+    {
+      "route": "/study-in-india/cities/puducherry",
+      "before": "3afdbc94678a570f5d82daec1517fb02890c0b05fb85061abb3540d84e4bfc12",
+      "after": "4cf19f5d63c39a133d3ccc16ffa2441d96fb2ab74f7e51e233468d97022ef4a6"
+    },
+    {
+      "route": "/study-in-india/cities/pune-maharashtra",
+      "before": "f0b438bb5d63abd2225cd4db858534e2db8ee03072cbde4f38a7d5d075adef9e",
+      "after": "d4fe7e9f36746a29d350ccf54134721fc76e1416c7636a63776933225f902315"
+    },
+    {
+      "route": "/study-in-india/cities/puri-odisha",
+      "before": "24f7650881de309cd24da048f99662b52a94e9d2da5dac9a42d11292962a6444",
+      "after": "17f37df8cf0965d0413a3f89c92cc984649bc83bb510c5921e86e74d6061925d"
+    },
+    {
+      "route": "/study-in-india/cities/raebareli-uttar-pradesh",
+      "before": "cf1de29af3c3459e7eb0de073a332d4d3746ef2ef31db4da6c1ca4760a5d4394",
+      "after": "c2d6ceebb33d2e2dac3e455c6378f4c37f869f82f2159a9e6a6970bb00867c7d"
+    },
+    {
+      "route": "/study-in-india/cities/raichur-karnataka",
+      "before": "97dad45165c8731b8e1000cb7e7597bc791612fa87690e1eae47a841ddc8f507",
+      "after": "3771e5b441d6ddcc34bd25ea79dea84398f0d44ebfe5cbe8d4dcdddd0a817e48"
+    },
+    {
+      "route": "/study-in-india/cities/raigad-maharashtra",
+      "before": "ceb56cbbfc93a909b3811e577bbce4526e4d3c581197b9cd8c4d90530035dd73",
+      "after": "6160bcf621f0b9d44ff697a9fa0ea14d4e3309f0c030e265bc92f2b10e59a1d7"
+    },
+    {
+      "route": "/study-in-india/cities/raigarh-chhattisgarh",
+      "before": "8ae4b870648cc7773e4c030b2c846c923dd6244cc3f407865eac2a0bec22f4a9",
+      "after": "3090fa5787034521520cdc17f314cfc4023a5f9276a2c8a4cb1493b08e4be838"
+    },
+    {
+      "route": "/study-in-india/cities/raipur-chhattisgarh",
+      "before": "c85416a90644523b173a61cb7bc088f26e39ee5822e3082d98f9a6b64ff49741",
+      "after": "6fdf9841bea3ef8b0c96ca0bac2505838c980d56a38806b4cfb1ac48224ce8bd"
+    },
+    {
+      "route": "/study-in-india/cities/rajamahendravaram-andhra-pradesh",
+      "before": "36b9a614832b5191b272e3f18206161200d8e88b7b285dca9b322d28f4d79bb3",
+      "after": "ae92110e5e90d886c39840dbbb7db509cb0f45ba961b7b5ceded743c8c97ab7c"
+    },
+    {
+      "route": "/study-in-india/cities/rajkot-gujarat",
+      "before": "af22609ee01dcfb13574620fb65e61e3719dfc5d7aeed1e5614e4bca7a999112",
+      "after": "2bd1e1f488eff1307b9bce423b13933bde6d80a2ad2c89bc59f57309b8e536bc"
+    },
+    {
+      "route": "/study-in-india/cities/ranchi-jharkhand",
+      "before": "f1b9e46bae862186d39ed6dfbeebb0eed45922b5d2cd4808d27a72b811cf96e2",
+      "after": "4fea878ae349529f32a93df69672cb039adc9778606e3203cf0830cfe0710d0f"
+    },
+    {
+      "route": "/study-in-india/cities/ri-bhoi-meghalaya",
+      "before": "c43cc632b5a098af33e060b3f21155ebecb0edf056d5770bdf6ae691cf596e49",
+      "after": "6eeb065ccb4d0859e82f1787402415e4aff5df6d77fe5e72d9fdbb64a18d8d3c"
+    },
+    {
+      "route": "/study-in-india/cities/rohtak-haryana",
+      "before": "284dfc78ad1d686659c3c9c1f67c660663f81a1a1fa3958231757343bc6fd961",
+      "after": "8843df4ac328a129a56f606cad5df006763fd827af1abd375ba30fc485f7ee87"
+    },
+    {
+      "route": "/study-in-india/cities/roorkee-uttarakhand",
+      "before": "565fe8d444d42131fa923c9eb8d36ec6d12e825bda5c3a909b5e8073c169c6c4",
+      "after": "3490960374692d82218e56f82556c577799c091666ef8a8f49c4ea51d3a323f4"
+    },
+    {
+      "route": "/study-in-india/cities/ropar-punjab",
+      "before": "9c2ed2eab8d52a390382ae51f61498fd566e8a2bae654e77bdc1f2e991fb172d",
+      "after": "920b7ba3f827b18be97f547195fb589d452dc04f159d782c39f23a799fdc35ff"
+    },
+    {
+      "route": "/study-in-india/cities/rourkela-odisha",
+      "before": "8a815043913d10cb8e17ff183f9e7d1b4310b22dc47f34a9205e0b0e7c9f9274",
+      "after": "c540f08b195757461ea7ae927dcc6cc1f1311e7a46bbd57159cdd4fbf08457f6"
+    },
+    {
+      "route": "/study-in-india/cities/sagar-madhya-pradesh",
+      "before": "91f0c7b0a09e73ccc94a1d94f2d2ca97a62426f8b943ab1f76eb615de7b03cc7",
+      "after": "81fe6947dc271808e716c435edce08e3452adc18c2b0f0206a6bc7e240eef44e"
+    },
+    {
+      "route": "/study-in-india/cities/saharanpur-uttar-pradesh",
+      "before": "f8fa025a9bcc7ecb8c1380bba175af27fd2fda0c95e36d9cab01bbfa219a8a1c",
+      "after": "d4306676077681ba57da26c16f5e95326d0a381b78b0aece2611b5b82d0182df"
+    },
+    {
+      "route": "/study-in-india/cities/salem-tamil-nadu",
+      "before": "1695f6f0a1c3e4d6c25f0aa3c33d8667da44917ecbdac88cb2be80204418c92a",
+      "after": "62a85551da79d3d72ec688bdb22e9759801a79919f8ab2177e4197d3197b5161"
+    },
+    {
+      "route": "/study-in-india/cities/sambalpur-odisha",
+      "before": "a44c10302d29cc3d460ed649e8601526e81fca5eb9622b9f6a0aef879d43f965",
+      "after": "0d3b76eb844a58f7cbe2ffee98b77f59c804305bb0dcf2902eb852be8858a183"
+    },
+    {
+      "route": "/study-in-india/cities/satara-maharashtra",
+      "before": "7adfc274df81b2963a6bb0d61c08065cacdef74492207362825c991396deeee3",
+      "after": "49f90582c8745b6bc48ad7a03bee809c1c9b59290abf2cc3d773c8af475ef107"
+    },
+    {
+      "route": "/study-in-india/cities/satna-madhya-pradesh",
+      "before": "af29566127899277eeb77103626e646dc1bbdb6f6741d20ffd0df7c99b577c3f",
+      "after": "5a5c3f90e52b1de0caea7592ffe28d2c22e3a04bd5bb062e8439768c28a58394"
+    },
+    {
+      "route": "/study-in-india/cities/sehore-madhya-pradesh",
+      "before": "c5126561b8b78f05a961c27fe5daa6820976f515db0951277a431cfce85bcafe",
+      "after": "f23c191d95bf37ac7067760e11a2f43a957a024abbb1b7b1418ef592a0808838"
+    },
+    {
+      "route": "/study-in-india/cities/shillong-meghalaya",
+      "before": "2ec6b9bdb83f0cb6f5f64c7aa84d235d64f17716f2520396a4bb55424d7aa39f",
+      "after": "8d11a12c5a519b66f884e2dadb88b80f350462a55fa315e573fb858ae2439dca"
+    },
+    {
+      "route": "/study-in-india/cities/shimla-himachal-pradesh",
+      "before": "af580e64cff1ea6ff3e7dd4dc7d581b4339d034f8a7c51043c1890079ef31a3d",
+      "after": "1fc5291bae108bc360960b30f6ed2259cfecbee5495a4e7042ac6d3bc2f0e60d"
+    },
+    {
+      "route": "/study-in-india/cities/shivamogga-karnataka",
+      "before": "bec0a3a92106823f7bb6eec0071838c23f57cc6c2b22510e98a79513ad26c128",
+      "after": "20fd2254eddf648f0efe080880acd7780452d1e7c24f361b5ca817b9fd99dd97"
+    },
+    {
+      "route": "/study-in-india/cities/shivpuri-madhya-pradesh",
+      "before": "42b77002b2833d4b83778545991bdc04669c85d89270bf1763b7cd8e907dbf10",
+      "after": "e6aa99d6895aadbeafbc62a1aa53bcf4f44629375b49ccef11e113096324e101"
+    },
+    {
+      "route": "/study-in-india/cities/sikar-rajasthan",
+      "before": "8b6fff78c066594891dbde97d4252b5b5945a5950751dea4bc732278dc2dac5d",
+      "after": "2c8e1f2231459ec10b693284c92dd8e2ad03b669bc154243a2583e1789b117a4"
+    },
+    {
+      "route": "/study-in-india/cities/solan-himachal-pradesh",
+      "before": "7c04f428b31e80852b57226020d6a86dcb6fe08909a3d2b1e4e4e05959139a58",
+      "after": "ec8d07a9cf6cb4cc7c4d58a08b9496d8ffb4bd3a3bed504cd97cef889ae59fae"
+    },
+    {
+      "route": "/study-in-india/cities/solapur-maharashtra",
+      "before": "e0883485ffd538c7bb75cd65b6a5b635cba389c8d78865191e11516edbab1f1d",
+      "after": "b03ca8a05fdcc5a8a7b501b73b1cb6711190fef1be7def30caf7dca6b51c6faa"
+    },
+    {
+      "route": "/study-in-india/cities/sonepat-haryana",
+      "before": "0900f9bc3fcfa9124ffbb24653c59b6ac939c72e72cdff4e419392e6e89fd78d",
+      "after": "994b1afda25dc967927e7ba627e7ef3daf6cd0254403ae215241a2a136f6a6fa"
+    },
+    {
+      "route": "/study-in-india/cities/sonipat-haryana",
+      "before": "90da1b4542361bbc6761d3014b15d57428545b3e8d8c3cc152138a4b64283a84",
+      "after": "fb5b586aeccadd200460d23082cc7a4c0eb8e02198d23c757da3b6915a3aa9a8"
+    },
+    {
+      "route": "/study-in-india/cities/soreng-sikkim",
+      "before": "b1c32465b04424238139b19f06e9754874339c643bb1870a2aa5a4093c2a4eae",
+      "after": "b3a10bf0d336beb60db6d191af3e35fb841b7bc0583546723b41efe6fbf6d4cd"
+    },
+    {
+      "route": "/study-in-india/cities/south-sikkim-sikkim",
+      "before": "a780cf35dd3f1423ed44ee45dddece2b280dc0eec36a7be16c6e5867a4a503a4",
+      "after": "df25ece7ba99501ec5e8f6b1f0a6e6da53f1edf538ab28518e524a84cd935f25"
+    },
+    {
+      "route": "/study-in-india/cities/sri-city-andhra-pradesh",
+      "before": "ca2c56ba343b28214c2ac555dc24441a87b8a8a2273369432cbe463f55c3e9d5",
+      "after": "bc0970ced383601b9004eaa4361b75a55ef0f924b767000284b3aa200493c7fe"
+    },
+    {
+      "route": "/study-in-india/cities/srinagar-jammu-and-kashmir",
+      "before": "e0a4ba64a8d04929e643465bd728a8efb52e36df941a65bf4617096f520753cf",
+      "after": "e2a2aa600fe26eafbd702751c8a2437e7cd1b0a3f4de1068df4c65c0408a8cce"
+    },
+    {
+      "route": "/study-in-india/cities/surat-gujarat",
+      "before": "376dab380b37c7d0214d12a09a2b7e0a522d46180a3d148b7d02385519eef8cd",
+      "after": "fa3a98954723a710e480ec3687a1c985e33c34501f35b3c7c1717584d4a1ba78"
+    },
+    {
+      "route": "/study-in-india/cities/thanjavur-tamil-nadu",
+      "before": "60806e8438ea19b0b13adb3c9f73690893e96ff86af8c34f70c91f6ca0a36924",
+      "after": "bb3d96e0c65431843ad4a8e0d91ac8e527b564224226c70252ba56f59423898b"
+    },
+    {
+      "route": "/study-in-india/cities/thiruvananthapuram-kerala",
+      "before": "d27e369364f0c5db50ee031859133eb99a408f88be078b21f40eb84f4488cbc9",
+      "after": "092328a8c3c7de4630260c1acd6fff644b4cb9a30cfcb48770f73288532a8a59"
+    },
+    {
+      "route": "/study-in-india/cities/thrissur-kerala",
+      "before": "f8d67578cd860f10aa54fc852268f5dd71a51d69e4ccb9e3280a73fe3d723c33",
+      "after": "c0db828060c3df1afe49d33e41d54a12b685fdc33fc76c19e93ba41bafaec769"
+    },
+    {
+      "route": "/study-in-india/cities/tiruchirapalli-tamil-nadu",
+      "before": "64e8059b388e78b48988f7f690e2e6eaba2f804d67838ee8c97c652663e68cd9",
+      "after": "88ef5535878397f223e7b91352bf15fe26979912a6dfd9923d0a8b381462159c"
+    },
+    {
+      "route": "/study-in-india/cities/tiruchirappalli-tamil-nadu",
+      "before": "0ac50705212833daf205cbd475fd2a11c665137a8257c5eeb851b1e87fd6fd21",
+      "after": "58f3574af5f408cf7680dea3216b693e2c4afaa57d09b714486e1f6a0d16c3a3"
+    },
+    {
+      "route": "/study-in-india/cities/tirunelveli-tamil-nadu",
+      "before": "8041e6abbfd7bda49de61757f8b820e6e8ff4569335ea0b2a6dc381692c3ad43",
+      "after": "1948e52807f8ef99a938f05df7f75e1d991698c4795abee541d09a1505b79fdb"
+    },
+    {
+      "route": "/study-in-india/cities/tirupati-andhra-pradesh",
+      "before": "e766bb47ca8cdf7b2ed74f7827a9aafe1977a31d66d61d22c6bdf8d4929d861b",
+      "after": "f757ebb50dac21f1e128e7c8c15485824769fb1eeab8f5cc662d121f7a0bdb34"
+    },
+    {
+      "route": "/study-in-india/cities/tumkur-karnataka",
+      "before": "b0f73e777ff99f6c48032bb57dcb021d6895497f5315c01c89b36d28aca73457",
+      "after": "b3d395f8168e2d1efb263247fe124a616ee880af79ea9b5319e8fd1302262478"
+    },
+    {
+      "route": "/study-in-india/cities/udaipur-rajasthan",
+      "before": "ab89841bdc62f243a569baee180eb612b5b4c4ca54983d33b4a0f464feed6d9c",
+      "after": "4e1cb842c213d7590ef43f806f02dd76377f53019e3b6f975ee1a1dc3dbb19e3"
+    },
+    {
+      "route": "/study-in-india/cities/udham-singh-nagar-uttarakhand",
+      "before": "3e88ebabf576526c72d6edd8854e8016352d9daea87f7da451faa6dd7b8e2493",
+      "after": "d2663d878a7dc8de733086fd5de8ad19cbee1914c572e5c09063b3284dfa9a75"
+    },
+    {
+      "route": "/study-in-india/cities/ujjain-madhya-pradesh",
+      "before": "263b7f89af9f381025a339ded0bfebf652fc43628dc9fa730f6c6f1979be4f80",
+      "after": "70155afa52473d5d9a08b47332e464bfadbceb30cc77d9464efc5934b450d483"
+    },
+    {
+      "route": "/study-in-india/cities/una-himachal-pradesh",
+      "before": "33a54565291a2e8f57d265b31444485b1d3c76bc3520a3e9f0de867e275e04c4",
+      "after": "aaf20cc3c70704039ba91b7858fdfc40301ee12ca19c293e648523a583e93811"
+    },
+    {
+      "route": "/study-in-india/cities/vadodara-gujarat",
+      "before": "a775875229e321214da67386876091137d2ba723b5818a34a8ad19bf72a9c246",
+      "after": "a143f720747429452c13c5d5c15fd6e49171a537b582c8624e8bb0cbc14273ef"
+    },
+    {
+      "route": "/study-in-india/cities/valsad-gujarat",
+      "before": "8908d15baa1a5662b11f1fe3076f617fb13eadda80f5e3ead5f001d848ce43b0",
+      "after": "ded4b00a94295d96ccb9520d2a291343fca2f86f0dd3c36246eb1cd08d7d161d"
+    },
+    {
+      "route": "/study-in-india/cities/varanasi-uttar-pradesh",
+      "before": "662f4ad87847f9f74b73c81f0d116c817094897c6af42233506b281e17792a5d",
+      "after": "a7e4acc4241b5d510e7d40f1752a6d7d0e7944cb36fa3bea63850696b2e4b5d2"
+    },
+    {
+      "route": "/study-in-india/cities/vellore-tamil-nadu",
+      "before": "909e317d0e78cd659cb7d7659ecbbec21ba7c2c58aa2fdb8db530867b55f48bd",
+      "after": "acaf9d08d15f768a28494e120a78b11622746157b262ba965ef411d590c19583"
+    },
+    {
+      "route": "/study-in-india/cities/vijayapura-karnataka",
+      "before": "2fa15d5ea6bdb01e338d588d4abefe8fb9f44dce919a66e4e5156b06b32029c3",
+      "after": "74fb8f90a3ddf5b18430a6318430b63e81fe4155673ebcc9b5212baac3d20ba7"
+    },
+    {
+      "route": "/study-in-india/cities/vijayawada-andhra-pradesh",
+      "before": "86b00a98fa3792ba35dceda7a779cde691c00a292ede641a83088f6b425a4053",
+      "after": "0a384e45c2d9c2ed4dafa3d8209aea1555f7e6c8238ce6bfb0822d7038aac92b"
+    },
+    {
+      "route": "/study-in-india/cities/villupuram-tamil-nadu",
+      "before": "50d2211c5f5c90db8ce45ebcf1f2a740a5c85c9a8cbee1d1e92b5a9e6948b6f1",
+      "after": "19a9340bc87df30328021e25522b61cba47fae67044cac23fa03a1f11dd8969f"
+    },
+    {
+      "route": "/study-in-india/cities/visakhapatnam-andhra-pradesh",
+      "before": "d1dd3dcca8abd5e7d4de5671c9727334e6f7ea2c50b8d9b9084201768865cdb3",
+      "after": "5030d6e1ed8300b844a872a45415ef30e3bc43802a4fa1538434ca95c1fce5a2"
+    },
+    {
+      "route": "/study-in-india/cities/vizianagaram-andhra-pradesh",
+      "before": "20a4bd72292a4c88b97bf0ebbb0d0c5c048034e05518ccd3a1cb3e1979e41068",
+      "after": "7ee6332fe569a36a2a58435ec7f23a26d30072bec170e3eeaaec30a2d861a028"
+    },
+    {
+      "route": "/study-in-india/cities/warangal-telangana",
+      "before": "9183063ce880e7bdcfeac99e429a33e73c24403cec2a7296ac5ec2230b80da13",
+      "after": "8a05a797e39223d9dfb5517df136e65ea0f62eaa8e5fbcd224cfbc74249b308a"
+    },
+    {
+      "route": "/study-in-india/cities/wardha-maharashtra",
+      "before": "3a3fc29b0af923e1133bcbca159f350e6fb8ecccec366b3701e578872497e27d",
+      "after": "c92527cb47991f4bf8a880db228164fdf0e278740f75fac958ba1e8c434953a5"
+    },
+    {
+      "route": "/study-in-india/cities/west-sikkim-sikkim",
+      "before": "3a9ae70b4d53d717adc38e3891bd3a6d58a335251ddda7a7986db85156d319ec",
+      "after": "4b7e7043b5384521e13c0abb7d28bfb081deaec2d4bbe478d99f91bded0ddd51"
+    },
+    {
+      "route": "/study-in-india/cities/west-tripura-tripura",
+      "before": "01f22f50ef857e1ea030951c0d1a643b6eeaeabc24d926f17f0b08973e408951",
+      "after": "ab4d7325a937f16f0fe8b5eb651e3fe7b5261774bcac753a8a86395ded03c2d9"
+    },
+    {
+      "route": "/study-in-india/states/andaman-and-nicobar-islands",
+      "before": "10d40c5e18b1004c18ae3e224aa68925bd90a2b7a484b7f0cb28725e78da458e",
+      "after": "c5156f2802d97a15507e4ee938e66b2e0ec8c39ce15fe9daaf89b5d6f8f6771a"
+    },
+    {
+      "route": "/study-in-india/states/andhra-pradesh",
+      "before": "5132c3b934e067450a42876dfbe631a6e590c68dbdbe4bcf696ac440d216839c",
+      "after": "0d0317f22057d3609e3b858ce3746a974b2f893b1b633a04021c6872de327d35"
+    },
+    {
+      "route": "/study-in-india/states/arunachal-pradesh",
+      "before": "aa8944a76242cbbc506b8091ec905ff4c06e81f1e369f7e9ac7602a2cb6a97b5",
+      "after": "a10e3ed2b0bc01dd5a57594f0ce86c9738959e5bb44c371817df29866554a837"
+    },
+    {
+      "route": "/study-in-india/states/assam",
+      "before": "2c21635413869ed8dc3a642bbe48a7b1ee25f5a10d04fdcc1f459a6a0404b5a1",
+      "after": "affd0bb370399b3c175115b4e6ff8eda9bc78f0a978fb21a6aa15e4cab7ae948"
+    },
+    {
+      "route": "/study-in-india/states/bihar",
+      "before": "79f8b0dc509b48d23ee0195ddaa3a1e0e5f48b4be36ff424dad2a30355393e1f",
+      "after": "5e1e25277fb0c63b9233c379079fb79c39ce82a0bbe372917495ca1ac2e84c5a"
+    },
+    {
+      "route": "/study-in-india/states/chandigarh",
+      "before": "9922ec9d1224f23155699fcca0c6aea68fb8860cdbdfe64b131e97b2e0c1b3e4",
+      "after": "a6c61ee0332a4f008b493ecbe89455157ff7f7505dd399b8e6377595207b4e8b"
+    },
+    {
+      "route": "/study-in-india/states/chhattisgarh",
+      "before": "c525f47d7c9bf7e65e12631d6f2cdd6bbe5c2343008a859906c73724c77797d4",
+      "after": "77d7123c310785ff9d45506bdca86e0f92b1ce6a25d2e67388c35b1dad064d44"
+    },
+    {
+      "route": "/study-in-india/states/delhi",
+      "before": "122595aa3220c588ef945cc6c639e00a669c57a30f72c5e6fd76643ddff7e1ae",
+      "after": "0cc7383b8590eefa921cf2b0c2aad67b2fe97dc0bb13a7c91d094e8e18f57d57"
+    },
+    {
+      "route": "/study-in-india/states/goa",
+      "before": "54e26e27084b9e0427aa676ee3a5a1adf83a7edaddf14165294ed169cf66bd50",
+      "after": "232357009399b017490c7b296317e758eb994a17e319184d6c16671b7b395776"
+    },
+    {
+      "route": "/study-in-india/states/gujarat",
+      "before": "401d994474e78b016ecf3bb6448dec234071a2dfc0d8b9e21caefb6c83647dee",
+      "after": "c716c528131ba6b3ad2587efd7cca55edf312713de9469b9c4971a22d2e9699f"
+    },
+    {
+      "route": "/study-in-india/states/haryana",
+      "before": "28f561af9be5e711e5b2ba1ca8dc7d5a42e0a9de87a1b3951c3397408b7c48c9",
+      "after": "f37ac9204c1faa0a564eabfa5793b50e0918d0b9994d47411c60fa6f7387a695"
+    },
+    {
+      "route": "/study-in-india/states/himachal-pradesh",
+      "before": "151c6854f49e5498d8e8500cb9818857a3fd6df8659b7476f937b56b3600ebb1",
+      "after": "5a57db19bc44a8d106a7c9c45f438c680b966dad3d05309c387436d62712d2d6"
+    },
+    {
+      "route": "/study-in-india/states/jammu-and-kashmir",
+      "before": "1c7a31ab6f59ea93614f57265848cadc3cf4521e615861688eca68f9515a616e",
+      "after": "c5cf779f65b366ac5750a40390e8072ee561d45439334abe3e9deac1c93b8250"
+    },
+    {
+      "route": "/study-in-india/states/jharkhand",
+      "before": "65eccf962d0698ecba99375ab9cbc4adc8ea0d5dd786674036c1e32ef2176d83",
+      "after": "a5a33a53eb065cbdba3a90c7bf9a1c79b8252b37a725ea7ce27f14b756cfb9fa"
+    },
+    {
+      "route": "/study-in-india/states/karnataka",
+      "before": "6be1bfcf6b0979bac0a5ba1c5df16fe83145980cd43ff8db4d38d2550bf81fa7",
+      "after": "63b53a556c334a84d09324f2cb8b8a722a2096f8ac855c5b98336c5a1cd6a828"
+    },
+    {
+      "route": "/study-in-india/states/kerala",
+      "before": "e1225e3608a35e4205634a432f57acb30d62a82b8c2104071612560f0e466deb",
+      "after": "208e94fe42d3a77647e5effd724dbd6408c0b638dc48bc5d3d86f967dac2ce34"
+    },
+    {
+      "route": "/study-in-india/states/ladakh",
+      "before": "b4cceac7828a806c2c36fab5e6506461db5b8f35a1e8930bddd4860904b616b9",
+      "after": "671591f44378882846545c8ce5458327fa69570265876b1b552a4b14435dc77b"
+    },
+    {
+      "route": "/study-in-india/states/madhya-pradesh",
+      "before": "d43c8dc70a1d637cd19debf27716b0bf7e445cfd1ebc4fbc66b6cb3b683825e5",
+      "after": "f6c771037fcbe457c0d10fdaa65de4da684c6728b6dd2c45fcc457adcc9b8458"
+    },
+    {
+      "route": "/study-in-india/states/maharashtra",
+      "before": "9188d854cc3ef897ba32567a48dc55f00120055b4d785a6d352658027c9873bc",
+      "after": "9550a6f95e4748e42993af18a28a9d5b29e0384ec27aa861f587787792e32fe5"
+    },
+    {
+      "route": "/study-in-india/states/manipur",
+      "before": "2f7361cd3d586fe35b6da766402a19737439bb6a2d00b70c831737a5c690a255",
+      "after": "83cc08724d4acf7293386f68cef75e63b00dc57c7bb7cb0ce81622866b5e639f"
+    },
+    {
+      "route": "/study-in-india/states/meghalaya",
+      "before": "64a6282adad9134bfcd853bb78949e4c69b4518eac7903a2c2436ae2a890de7d",
+      "after": "c687e997c9f04ad0c092d6d49f32b4940788eabeefbb73bc1fc51aeb4f02636a"
+    },
+    {
+      "route": "/study-in-india/states/mizoram",
+      "before": "be5c5e98aafeb87ed5adf9a5ad7726c109dfbd106433099fb14c3992e593640f",
+      "after": "80b53046900f8127cb85c245bb5030d6d3efb850cdb9dc06ee01a13627c06155"
+    },
+    {
+      "route": "/study-in-india/states/nagaland",
+      "before": "36bb95c3cba64ff78a0b7d3fe9be0b8714b7c311ab7d8d02e58973bdcac8985f",
+      "after": "643fa9071d14189120219d70f2a65051cdf807e875f264ddc9ea167f4ae5d541"
+    },
+    {
+      "route": "/study-in-india/states/odisha",
+      "before": "5b0745ed91d6d64c8cba8cd01c1b61cdba14e0998a9a1076f1d24901060678ad",
+      "after": "35d69804d51bea26731377fc287e0816f41167b12b868b613b5d4dfbb1c3fef8"
+    },
+    {
+      "route": "/study-in-india/states/puducherry",
+      "before": "3ba6a3ecd681e03906b6e26ad3e7c472bcd6a3895e43d22f4a6c7a1e77f7b08c",
+      "after": "0e0466b095c27bfdf71c6f5cc1629f7749b1dbc1a0828747847b46df1c7791a1"
+    },
+    {
+      "route": "/study-in-india/states/punjab",
+      "before": "9bd2c10d88a5d07b746b3440cc7df1107bc2873629545d3d3f30763ba0715601",
+      "after": "1309c7bb61d9a8a537d6b3b2146735fa939df673e4ff4ae3efd76ce38cdbdcf2"
+    },
+    {
+      "route": "/study-in-india/states/rajasthan",
+      "before": "7ba9ab8812a47d846ccb78516cccaf5d3a798a3091ecdca9b3e5afdcfdbf26b1",
+      "after": "2d3d8919fd14c684bfec7311e6fc13dbacc412a625da051c5acbee125e05ab00"
+    },
+    {
+      "route": "/study-in-india/states/sikkim",
+      "before": "de37b5c24133f8bffe8aecf3a298a63f65fdc80363dfdf59f6e12e4d091199a8",
+      "after": "09f7880495b7ae60484a42f282abcae7690aa629b6b38b42c4248188c52de161"
+    },
+    {
+      "route": "/study-in-india/states/tamil-nadu",
+      "before": "99c397b4e174768298d211e578882175592bb581ec232cefc5fbb28b2d25d9da",
+      "after": "fd357ccac1f5ea0cf51048c4774e0af774872933a3db922c1bd1c0a3c557d459"
+    },
+    {
+      "route": "/study-in-india/states/telangana",
+      "before": "b3e00ee94bc1619facf7062537fe037720a8c2f4bf79884b0d9c1e11b2ffde8e",
+      "after": "83ee6ef452fba0a26a035c69ce537b4523fcc421ead4be4c6b7c60c699dde010"
+    },
+    {
+      "route": "/study-in-india/states/tripura",
+      "before": "a3219698ae4a0822d3e83ced8e5c2d353d63dd10153490c52b10aeeb64e3bd68",
+      "after": "98a0612ff63151dad9d644282c830f1e5cb22816b4156a9c0c9b6c98f10eb6be"
+    },
+    {
+      "route": "/study-in-india/states/uttar-pradesh",
+      "before": "48092df4c8b3e817f0368ac9b3465ab92c87a44ca6bac5c9555e565fbb3faa89",
+      "after": "b8646aa90bc036b60200407e690a0b064a867e284eb48d6b8963c1a850183d3e"
+    },
+    {
+      "route": "/study-in-india/states/uttarakhand",
+      "before": "55917b6ca2aa78d57b9d6ee2ed7616a64e86c3ba3a8af0a50921f2fc1ff2844f",
+      "after": "2de820f449beb5eb52a4e2c10268af7950c4aef2e96dfe04b3c51a27c19461cc"
+    },
+    {
+      "route": "/study-in-india/states/west-bengal",
+      "before": "f8342425015a09496cd58bf071924a2589ac99b17fec7fbbc86e35416aaa0a82",
+      "after": "7863bc815b916c84ef176e10b67083f86ee7caad245f8ebff574394efde0924c"
+    },
+    {
+      "route": "/study-in-india/universities",
+      "before": "12b13bc3215de108ec6523d93ee859d691770e301bb863ee4a78ef1774b0b4d9",
+      "after": "76080b94313bfe06ae9171ff8647c85db8561a853a1f4b3c43453ed98bf53ff7"
+    },
+    {
+      "route": "/study-in-india/universities/all-india-institute-of-medical-sciences-new-delhi",
+      "before": "ddcd0d9068c34ff58bffa5db34f4f71b4581eff19f708bf1c485ebc61fb01c4b",
+      "after": "11db1227296fe9a81390704b9a5ba1b21c4ee3cf06b43a65d6241a593185a307"
+    },
+    {
+      "route": "/study-in-india/universities/indian-institute-of-management-ahmedabad",
+      "before": "bdab09dd94d6558efe398e119e4bd76bcafb54a05aaed4ae14c9d9597252f299",
+      "after": "3435a17a8c18e7b13451122acffd537aab020d5145a4c3107533902f25c9898f"
+    },
+    {
+      "route": "/study-in-india/universities/indian-institute-of-science",
+      "before": "dda61b588babaadb503a502989165c9b4ebd17d953a4568ed5b593467b5b1c95",
+      "after": "1c53866a1fe8810d79a84cd73adbc51f88157013103744bb6996f76ce071acf4"
+    },
+    {
+      "route": "/study-in-india/universities/indian-institute-of-technology-bombay",
+      "before": "fb2abc88878f345a98f6f4aa2c9f5252ed10c360f4f29f0df7b1260466d1d6fc",
+      "after": "973facb1f1d5e53aefb4d26d89939b00b229e200106eade2dcd1664344c8b454"
+    },
+    {
+      "route": "/study-in-india/universities/indian-institute-of-technology-delhi",
+      "before": "abcc7a829ac32e2aad93f20af4902d5455c68afcb3b51d01c9059a3a50051226",
+      "after": "403679633ea494931c5d7ec5909a58121b985395ae359b290fc120ba15bfc5c2"
+    },
+    {
+      "route": "/study-in-india/universities/indian-institute-of-technology-kanpur",
+      "before": "bf2cdff88a18b8b2c3983ee1a6ccccb054d34a5977e23fec874975962fb86eb8",
+      "after": "d32e9604dad5276353ca031d5258eaedb8d0852913737304780415ec6290c04e"
+    },
+    {
+      "route": "/study-in-india/universities/indian-institute-of-technology-kharagpur",
+      "before": "dc7c6ce1a8d5bacd962f78ddec11098178350dc620e7f527fba152c17796e8b3",
+      "after": "e1e2c6b99ae2712e2ab20ac580ecc1eea6f51f144358f689bb81a2da4e5a0ea0"
+    },
+    {
+      "route": "/study-in-india/universities/manipal-academy-of-higher-education",
+      "before": "9fb61ab065d1d20114d590b82b3d0f70faf4eb6623e322abb2a8d9ea9dd6dcc7",
+      "after": "4afe6712c39e3e5ef921e1d428cf72395894592a582e9361b90b49b39c4d88a9"
+    },
+    {
+      "route": "/study-in-india/universities/national-institute-of-technology-tiruchirappalli",
+      "before": "8c242da0ce9a369dda88bb940dda4fcdbba9f3962b720031f773d5412197592e",
+      "after": "c5a32996967f72e39c6894dc0c36901fd96a5a5d3a7c63f212d1644faf956feb"
+    },
+    {
+      "route": "/tools",
+      "before": "de8586e74c05da59818402e7821428514efdcf857c76989aaee3408b5bf1d708",
+      "after": "26d69eecb06b626e0fd107d3925e653420419792f63f2b5b6b8a9b9311debe45"
+    },
+    {
+      "route": "/assessments",
+      "before": "c1b1730179f7fc8453004705382fb795d67ee040cae2341760354265e91defd6",
+      "after": "d8d243eeee0e58509fcd7cb078b8bf0d8101043ab559cee8981948bb5e19aacb"
+    },
+    {
+      "route": "/compare",
+      "before": "eaf03710d354b28de411e9fdb6148b40783112a1a64844beb52dc8a2f3c93d51",
+      "after": "8944f5e5a6cb610c50228c4bee53cb2ccde078c5c5c1933e875a978545c5f4f9"
+    },
+    {
+      "route": "/competency-assessment",
+      "before": "606ce707d22263e516ef94b9aee38166e2ca48758d38d16296dc0562ad1f2507",
+      "after": "fd6616829a1cd8d314f867bfe5e24fd4f16cc9ec53b8297adb9f9ee5e1a52851"
+    },
+    {
+      "route": "/credits",
+      "before": "9bfa3358371c0f27b2b5fbf94fa1afc3c297ec963d57a4fbceab98f7bab32abc",
+      "after": "3200e4f415b8ef11ebb9bb9b9c7d3aa05c8bc187c2f71836094f062f2eb6237f"
+    },
+    {
+      "route": "/disclaimer",
+      "before": "92e535c85123db089cc6496c0be86f6776e40b2fc3137e16d996dc04fe6185fa",
+      "after": "d091fad27382148ab77a2529892bf46f0b774ffbe345f137fc97d7338e85a4df"
+    },
+    {
+      "route": "/germany-summer-intake",
+      "before": "093fa501141dbdec9920177aae8a05b5fbdd25fe91da77060de0fe92928b9419",
+      "after": "1c80572e9d87f1499cad0c0ad1838462691ec983f9128f407623afaf263e01a8"
+    },
+    {
+      "route": "/mba-admissions-india",
+      "before": "0b4315397fbf320fb82f381d82a18fb78af30a695f9ea88a662f5111ccac1184",
+      "after": "be0096d475b7c79f3dff2cfb3273e8d01cf1ff743dff2ec13431e4f81775723f"
+    },
+    {
+      "route": "/mba-in-bengaluru",
+      "before": "56c4483a3cc960a4aeb432bd24e3b6899f16f4c3b9d4c7df79f6eff1e9e33268",
+      "after": "a10c18c057d0025b4ea4a8ee90b130c18ae7e83be063b83700fced7edb6841fc"
+    },
+    {
+      "route": "/privacy",
+      "before": "9a23b5551f84e2ad8e72f2a0c1f3a500b29bb9c0378f60b889a817d6ee3ee5b6",
+      "after": "e65e8fef2f608423566be5a1bc501cb0157ffb7e4c389ef23c831aa3a7222940"
+    },
+    {
+      "route": "/refund-policy",
+      "before": "9debdca00a2f2c73fc1837dc4ebf92175007a42a11400d5f18cfbd21a3c79d3f",
+      "after": "df892d52dc88adcbeaf63a5c0e29910f3a77d4252f3dfe5eebb4a71f59f4f81b"
+    },
+    {
+      "route": "/services/application-admission-support",
+      "before": "7543a6fff54df3cc99b47cdf89950375036e0a8394e7d4f44ba968935e5e87c3",
+      "after": "d06f14786fed35dd8dbf3a5909ac24ba6e2f8a4462394ddae6a1dbafdb7e7220"
+    },
+    {
+      "route": "/services/comprehensive-counselling",
+      "before": "be295c727e46dc9f218f8b345625303dbe8819cfece75cd51ed06f56d4d795ee",
+      "after": "dada67f2f6bf0fa331c7663a64333e2dfcba113afac5028f018c76a09d8ba439"
+    },
+    {
+      "route": "/services/country-focused-admission-support",
+      "before": "cc6afa5d0147b4b3ea0922645bd0980d42b60c250b1dbfef1d6bd5ab57df7730",
+      "after": "2c6467a0a15c0887731da1d1478fba2f70f3d626132e1723a920659af2308227"
+    },
+    {
+      "route": "/services/india-admission-guidance",
+      "before": "fa8c6263a237e07cc3011c8ecff8280bef34d0296c5540b828d7d4ad0b27e1f7",
+      "after": "7593aba53a986c672f7d41a216e3d92b50747105cb6ec99f039222a94753d58b"
+    },
+    {
+      "route": "/study-work-dubai",
+      "before": "76ecfa6000f33aa9ccf03bf659c582f858aaa919914448734d9b4df63fa5d1f9",
+      "after": "f193cfb40547ae772847852f38c8700ed1b6e563aefe7a64137c76fa1bdb3521"
+    },
+    {
+      "route": "/team/dr-sheelan-misra",
+      "before": "672afd78acd37ffc11cba5f720563250544977e6bf71bf4d075a25452e2e1202",
+      "after": "e4b5b894e1230654bdeed3eece2ea738300751bd71088eea650bbcffdee261d5"
+    },
+    {
+      "route": "/terms",
+      "before": "9d948517b4383b91e704742e6a62498c3c2f87136d7e4b5791864291fa496d86",
+      "after": "3da6e11ce44df8449804a1cd8f83a6c7fbd0e27604c5ebb50bd1589b886cf8cd"
+    },
+    {
+      "route": "/uk-january-intake",
+      "before": "96bf3ba13704e27064d88a9b84a5fde937cd5c705201794720cf58eac260749a",
+      "after": "c561a09eaca94a3d555742097ce7a6a385bcad0cab9106232881a93aa1b0e69e"
+    },
+    {
+      "route": "/shortlist",
+      "before": "9d0055c37e13c113a9131569365f2b1571282829b4312c4be9383383343b3ea0",
+      "after": "c27f7ff8b9f28fd85b6fe6cea0ca98ac4751ee77109fb6d0ad93f7bca66fd093"
+    }
+  ],
+  "derivedModules": {
+    "/_astro/career-profile.astro_astro_type_script_index_0_lang.tVMA6j2d.js": "/backend/legacy/career-profile.astro_astro_type_script_index_0_lang.tVMA6j2d.js",
+    "/_astro/documents.astro_astro_type_script_index_0_lang.CGC8OmLm.js": "/backend/legacy/documents.astro_astro_type_script_index_0_lang.CGC8OmLm.js",
+    "/_astro/portal.astro_astro_type_script_index_0_lang.DruhEgUS.js": "/backend/legacy/portal.astro_astro_type_script_index_0_lang.DruhEgUS.js"
+  }
+}

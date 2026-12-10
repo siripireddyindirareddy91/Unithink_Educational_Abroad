@@ -4,10 +4,7 @@ Unithink website UI enhancements based on the supplied Stitch screens. Includes
 717 captured public routes, 36 layout families, source presentation layers,
 preservation checks, design references, and the generated `dist/` review build.
 
-This is a **static UI review deployment**, not the original server application.
-Authentication, database, private documents, form delivery, saved server-side
-assessments and payment verification require the original backend. Do not move
-`unithink.in` to this build until those integrations have been restored and tested.
+The site now includes a new Supabase-backed server implementation for authentication, enquiry storage, saved assessments and private documents. Razorpay order/verification/webhook code is implemented but awaits owner keys. Administrator email and notification configuration were deferred by the owner. See [backend setup and verification](backend/README.md). The original `unithink.in` host has not been moved.
 
 ## Build and review
 
@@ -24,7 +21,7 @@ the committed output with `node deployment/verify-output.cjs`. Unknown routes an
 APIs are not converted into successful homepage responses. The review deployment
 has a `noindex, nofollow` response header; original canonical metadata is retained.
 
-The local preview and labelled portal QA fixture are never production backends.
+The old static preview and labelled portal QA fixture are never production backends. The new local backend harness uses synthetic accounts only and is excluded from deployment.
 Secrets, local Vercel account bindings, environment files and caches are ignored.
 
 ## Documentation

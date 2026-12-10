@@ -81,3 +81,9 @@ subprocess.run(['python',str(root/'responsive/checks.py')],check=True)
 subprocess.run(['python',str(root/'stitch-layouts/checks.py')],check=True)
 subprocess.run(['python',str(root/'responsive/audit.py')],check=True)
 print('BUILD PASSED: Phase 8 responsive layer and preservation audit across 717 original routes')
+
+# Bind the explicitly authorized new backend only after capture-preservation checks pass.
+subprocess.run(['python',str(root/'backend/prepare.py')],check=True)
+subprocess.run(['node','--test',str(root/'backend/server.test.cjs')],check=True)
+subprocess.run(['node',str(root/'deployment/verify-output.cjs')],check=True)
+print('BUILD PASSED: real backend bindings and backend unit tests')

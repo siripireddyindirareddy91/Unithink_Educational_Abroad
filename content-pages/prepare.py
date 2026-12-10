@@ -2,6 +2,9 @@
 from pathlib import Path
 import re,json
 ROOT=Path(__file__).resolve().parent.parent
+import sys
+sys.path.insert(0,str(ROOT))
+from build_io import write_generated
 PAGES=json.loads((ROOT/'content-pages/pages.json').read_text())
 def transform(key,route):
  text=(ROOT/'references/content'/f'{key}.html').read_text(encoding='utf-8')
@@ -29,6 +32,6 @@ def transform(key,route):
  text=text.replace('<footer class="site-footer">','<footer class="site-footer ui-footer">').replace('class="wrap foot"','class="wrap foot ui-footer-grid"')
  # Keep local same-page fragments while production page links retain their destination.
  text=text.replace('https://unithink.in'+route+'#','#')
- (ROOT/'content-pages'/f'{key}.html').write_text(text,encoding='utf-8')
+ write_generated(ROOT/'content-pages'/f'{key}.html',text)
 for key,route in PAGES.items():transform(key,route)
 print('Prepared content pages and linked articles without changing published content')

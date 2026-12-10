@@ -48,7 +48,7 @@
   if(!numericControls.checkValidity()){event.preventDefault();event.stopImmediatePropagation();numericControls.reportValidity();}
  },true));
  document.querySelectorAll('.quiz .hint,.hp-need,#codeMsg,#restoreMsg,#storeWarn,#tabWarn,#need').forEach(node=>{node.setAttribute('role','status');node.setAttribute('aria-live','polite');});
- const local=!['unithink.in','www.unithink.in'].includes(location.hostname);
+ const local=!['unithink.in','www.unithink.in'].includes(location.hostname)&&document.documentElement.dataset.backendEnabled!=='true';
  document.body.dataset.localTool=String(local);
  const cp=document.querySelector('.cp');
  if(cp && local){

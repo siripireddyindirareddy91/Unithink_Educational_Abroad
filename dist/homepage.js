@@ -2,7 +2,7 @@
 (() => {
  const form = document.querySelector('[data-home-callback]');
  if (form) {
-   const local = !['unithink.in', 'www.unithink.in'].includes(location.hostname);
+   const local = !['unithink.in', 'www.unithink.in'].includes(location.hostname)&&document.documentElement.dataset.backendEnabled!=='true';
    const note = form.querySelector('.home-preview-form-note');
    if (local && note) note.hidden = false;
    form.addEventListener('submit', e => {

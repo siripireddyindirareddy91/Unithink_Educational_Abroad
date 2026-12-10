@@ -14,8 +14,12 @@ for (const {route, layout} of layouts) {
   assert.ok(html.includes(`data-stitch-layout="${layout}"`), `Missing layout: ${route}`);
   assert.ok(html.includes(`href="/stitch-layouts/layouts.css?v=${cssVersion}"`), `Missing or stale CSS: ${route}`);
   assert.ok(!html.includes('TEST FIXTURE — original published sample data'), `Fixture in output: ${route}`);
+  assert.ok(html.includes('data-backend-bound="true"'), `Backend binding missing: ${route}`);
+  assert.ok(html.includes('<script src="/backend/client.js"></script>'), `Backend client missing: ${route}`);
 }
 assert.deepEqual(fs.readFileSync(path.join(root, 'dist/stitch-layouts/layouts.css')), fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css')));
 assert.ok(!fs.existsSync(path.join(root, 'dist/portal-pages/fixture-preview.py')));
 assert.ok(!fs.existsSync(path.join(root, 'dist/preview.py')));
-console.log(`Verified ${layouts.length} static review routes. Original backend is not included.`);
+assert.ok(fs.existsSync(path.join(root,'api/[...path].js')));
+assert.ok(fs.existsSync(path.join(root,'backend/server.cjs')));
+console.log(`Verified ${layouts.length} routes with the Unithink backend binding.`);

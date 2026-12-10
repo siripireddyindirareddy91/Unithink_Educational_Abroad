@@ -6,8 +6,8 @@ rules={
 .cc-hero-copy{grid-column:1;grid-row:1}.cc-proof{grid-column:1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:12px}
 .cc-proof li{background:#fff;border:1px solid #e7dfd8;padding:20px;border-radius:12px;list-style:none}
 .cc-book-grid>div:first-child{grid-column:2;grid-row:1;padding:24px 24px 0;background:#fff;border-radius:16px 16px 0 0;border:1px solid #e7dfd8;border-bottom:0}
-.cc-book-grid>.panel{margin-top:0;border-radius:0 0 16px 16px;padding:24px;border-top:0}
-.price-grid{grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:48px;align-items:start}.pay{border-top:4px solid #A51217}
+.cc-book-grid>.panel{box-shadow:none;margin-top:0;border-radius:0 0 16px 16px;padding:24px;border-top:0}
+.cc-hero-copy h1{max-width:15ch;font-size:clamp(2.4rem,4.2vw,3.8rem)}.cc-book .callback{box-shadow:none;border:0;padding:0}.cc-proof li{box-shadow:none}.cc-hero-copy .lead{max-width:54ch}.cc-founder img{object-fit:cover;object-position:center top;filter:none;border-radius:16px}.price-grid{grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:48px;align-items:start}.pay{border-top:4px solid #A51217}
 ''',
 'india': '''
 .split-hero .split{display:block}.split-copy{position:static;inset:auto;width:100%;max-width:850px;margin:0 auto 40px;text-align:center}.split-copy h1{max-width:22ch;margin-inline:auto;font-size:clamp(2.25rem,4.2vw,3.75rem)}.split-copy>p{margin-inline:auto}.split-copy .crumb{justify-content:center}.split-copy .row{justify-content:center}
