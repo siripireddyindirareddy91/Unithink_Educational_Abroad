@@ -59,11 +59,11 @@
     "url": "https://unithink-education-stitch.vercel.app",
     "status": "READY",
     "date": "2026-12-10",
-    "sourceCommit": "See Git history for backend release",
+    "sourceCommit": "See Git history: homepage readability and destination visuals release",
     "deployedLayoutSmokeChecks": 717,
     "failures": 0,
     "customDomainMoved": false,
-    "deploymentId": "dpl_GdhZmedTUWgpZv4PFvaXPQmHDLSD"
+    "deploymentId": "dpl_EHiGYhVoiVpaiVEK1LWjYCykZgm2"
   },
   "originalApplicationReplacementReady": false,
   "newBackend": {
@@ -79,5 +79,28 @@
     "positiveRoleTests": "6 passed using explicitly approved synthetic-only access; temporary permissions revoked, denial tests rerun successfully",
     "unitTestsPassed": 15,
     "liveTestsPassed": 22
+  },
+  "visualReadabilityRelease": {
+    "date": "2026-12-10",
+    "pages": [
+      "/",
+      "/study-in-india",
+      "/study-abroad"
+    ],
+    "responsiveChecks": 24,
+    "widths": [
+      360,
+      390,
+      430,
+      768,
+      1024,
+      1280,
+      1440,
+      1920
+    ],
+    "bundledCountryPhotos": 23,
+    "bundledAssets": 47,
+    "deploymentStatus": "READY",
+    "backendLogicChanged": false
   }
 }

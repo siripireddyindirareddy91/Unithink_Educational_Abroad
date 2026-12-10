@@ -1,0 +1,171 @@
+{
+  "method": "Actual browser DOM measurements using CUA at each CSS viewport width",
+  "layouts": [
+    {
+      "route": "/",
+      "width": 360,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 360,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 360,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 390,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 390,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 430,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 430,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 430,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 768,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 768,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1024,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1024,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1440,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1440,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1920,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1920,
+      "horizontalOverflow": false,
+      "visualStylesLoaded": true
+    }
+  ],
+  "interactions": {
+    "indiaShortcut": "PASS",
+    "indiaStreamFilter": {
+      "all": 1458,
+      "engineering": 183,
+      "engineeringInstitutesOfNationalImportance": 81
+    },
+    "destinationFilter": {
+      "lowTuitionVisibleCountries": [
+        "Germany"
+      ],
+      "status": "PASS"
+    }
+  },
+  "readability": {
+    "researchParagraph": "rgb(51, 75, 105) on rgb(235, 241, 255)",
+    "researchChecklist": "rgb(30, 58, 95)",
+    "researchSecondaryLink": "rgb(125, 0, 9)",
+    "multilingualCaption": "rgb(93, 87, 81)",
+    "indiaMapHeader": "white on rgb(30, 58, 95)"
+  },
+  "images": "Country photos confirmed in desktop and mobile browser; all 47 bundled assets digest-verified during packaging. Below-fold images remain lazy loaded."
+}

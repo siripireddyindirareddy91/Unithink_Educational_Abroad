@@ -1,0 +1,7 @@
+# Preserve the exact bytes used by the checked media/style digests on every OS.
+public-assets/** -text
+dist/flags/** -text
+dist/photos/** -text
+dist/brand/** -text
+visual-updates/visuals.css -text
+dist/visual-updates/visuals.css -text
