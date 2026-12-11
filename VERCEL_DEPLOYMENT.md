@@ -45,3 +45,5 @@ Latest READY deployment: `dpl_66hfqBh2ydwEJTzJak1WmWUvuQC8` — https://unithink-e
 Latest Stitch completion deployment: `dpl_4dbxKow5wk2yMoUpNFoHbBHWzvrk` — https://unithink-education-stitch-g9pjlfv85-resume-projects3.vercel.app (READY), aliased to the existing review URL. Includes Home navigation, fixed mobile-menu icon, refined page sections/footer and 80 verified local assets. See qa/STITCH_COMPLETION_RELEASE.md.
 
 Study Abroad scroll correction: `dpl_8S1VhrnRkdWYp9yQBpuW4jEMb5w3` (READY), https://unithink-education-stitch-miys537gf-resume-projects3.vercel.app, aliased to the existing review URL. See qa/ABROAD_SCROLL_FIX.md.
+
+Site-wide scrolling release: `dpl_7pHefgptHQRvy8yrkfciVBmF1iEe` (READY), https://unithink-education-stitch-9s7dano4u-resume-projects3.vercel.app, aliased to the existing review URL. See qa/ALL_PAGES_SCROLL_REVIEW.md.

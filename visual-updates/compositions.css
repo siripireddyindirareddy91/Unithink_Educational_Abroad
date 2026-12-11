@@ -162,3 +162,6 @@ body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="
 body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form label span{border-radius:10px;font-size:.9rem;line-height:1.5;padding:10px 14px}
 body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form input:checked+span{background:#1e3a5f;color:#fff;border-color:#1e3a5f}
 body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form input:focus-visible+span{outline:3px solid #a51217;outline-offset:3px}
+
+/* Hero copy should scroll with its own section, never pin a tall introduction. */
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .split-copy{position:static;top:auto}

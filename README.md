@@ -50,3 +50,5 @@ The homepage and Study Abroad also have distinct structural layouts in `visual-u
 All remaining routes now receive purpose-specific structural folios: service dossiers, calculator workspaces, article outlines, destination and institution covers, editorial collections, and protected portal navigation. See [remaining-page release and checks](qa/REMAINING_PAGE_LAYOUT_RELEASE.md) and the [717-route composition inventory](qa/page-folios.json).
 
 The latest Stitch completion pass adds explicit Home navigation, fixes the mobile menu icon, refines the homepage and editorial sections, introduces a navy footer, and bundles 33 additional approved photos locally. See [Stitch completion release](qa/STITCH_COMPLETION_RELEASE.md).
+
+The site-wide scrolling review fixes tall calculator/journey panels, stretched pricing navigation and the completed-assessment progress overlap, with additional Stitch section refinements. See [scrolling review and coverage](qa/ALL_PAGES_SCROLL_REVIEW.md).
