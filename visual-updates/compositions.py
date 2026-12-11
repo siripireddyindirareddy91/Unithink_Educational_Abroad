@@ -9,7 +9,7 @@ class Nodes(HTMLParser):
  def pos(self):
   line,col=self.getpos();return self.lines[line-1]+col
  def handle_starttag(self,tag,attrs):
-  start=self.pos();node={'tag':tag,'attrs':dict(attrs),'start':start,'open_end':start+len(self.get_starttag_text()),'close':None,'end':None};self.nodes.append(node)
+  start=self.pos();node={'tag':tag,'attrs':dict(attrs),'start':start,'open_end':start+len(self.get_starttag_text()),'close':None,'end':None,'parent':self.stack[-1] if self.stack else None};self.nodes.append(node)
   if tag in VOID:node['close']=node['end']=node['open_end']
   else:self.stack.append(node)
  def handle_startendtag(self,tag,attrs):

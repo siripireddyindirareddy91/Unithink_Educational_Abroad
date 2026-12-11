@@ -59,11 +59,11 @@
     "url": "https://unithink-education-stitch.vercel.app",
     "status": "READY",
     "date": "2026-12-11",
-    "sourceCommit": "See Git history: distinct homepage and Study Abroad compositions",
+    "sourceCommit": "See Git history: purpose-specific layouts across remaining pages",
     "deployedLayoutSmokeChecks": 717,
     "failures": 0,
     "customDomainMoved": false,
-    "deploymentId": "dpl_Fa5F6RUeYWHUj5UDFRs5nAcmgNvA"
+    "deploymentId": "dpl_66hfqBh2ydwEJTzJak1WmWUvuQC8"
   },
   "originalApplicationReplacementReady": false,
   "newBackend": {
@@ -125,5 +125,31 @@
     "liveRoutesChecked": 717,
     "syntheticEnquirySaved": true,
     "originalBusinessLogicChanged": false
+  },
+  "remainingPageLayoutRelease": {
+    "date": "2026-12-11",
+    "routes": 717,
+    "compositionFamilies": 45,
+    "responsiveChecks": 170,
+    "widths": [
+      360,
+      390,
+      430,
+      768,
+      1024,
+      1280,
+      1440,
+      1920
+    ],
+    "structuralPreservation": "PASS",
+    "newPreservationTests": 3,
+    "liveBackendChecks": 22,
+    "backendLogicChanged": false,
+    "productionDependenciesRemain": true,
+    "buildStatus": "PASS",
+    "deployedBackendChecks": 13,
+    "deployedAssetChecks": 47,
+    "deploymentStatus": "READY",
+    "liveRoutesPassed": 717
   }
 }

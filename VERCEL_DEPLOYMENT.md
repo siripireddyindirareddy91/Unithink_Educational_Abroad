@@ -33,3 +33,11 @@ The existing `unithink.in` DNS, host and backend were not modified. Unknown rout
 The public UI and available original browser-side tools are deployed. Authentication, database, server-side assessment saves, private account ownership, uploads, lead/report delivery and payment verification are not implemented by this static deployment. The original production Clerk configuration rejects this separate domain; it was not bypassed. `qa/readiness.json` retains NOT_READY_FOR_PRODUCTION for replacing the original application.
 
 Vercel's automatic GitHub connection failed because its GitHub integration lacks admin/write access to this repository. The direct Git push succeeded through local Git credentials and the direct CLI deployment succeeded. Future CLI releases can use `vercel deploy --prod --scope resume-projects3` after rebuilding. To enable automatic deployment, the repository owner must grant the Vercel GitHub integration access and connect this repository in the project's Git settings. No account permissions were broadened by this task.
+
+## Current release â€” 11 December 2026
+
+The historical static-only limitations above describe the first deployment. The current build has a real Supabase-backed API for login, enquiry storage, assessment persistence and private documents; the synthetic-account regression suite passes 22 checks. Owner payment keys and administrator/email configuration are still pending. See backend/README.md and qa/readiness.json for current requirements.
+
+The remaining-page release adds structural compositions across 45 page families and all 717 routes. See qa/REMAINING_PAGE_LAYOUT_RELEASE.md for scope and checks. It preserves the existing custom-domain separation and review-site indexing restrictions.
+
+Latest READY deployment: `dpl_66hfqBh2ydwEJTzJak1WmWUvuQC8` — https://unithink-education-stitch-biozec2jv-resume-projects3.vercel.app, aliased to https://unithink-education-stitch.vercel.app.

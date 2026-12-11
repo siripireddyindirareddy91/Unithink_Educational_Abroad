@@ -86,6 +86,8 @@ print('BUILD PASSED: Phase 8 responsive layer and preservation audit across 717 
 subprocess.run(['python',str(root/'backend/prepare.py')],check=True)
 subprocess.run(['node','--test',str(root/'backend/server.test.cjs')],check=True)
 subprocess.run(['python',str(root/'visual-updates/compositions_test.py')],check=True)
+subprocess.run(['python',str(root/'visual-updates/folios_test.py')],check=True)
+subprocess.run(['python',str(root/'visual-updates/write_folios.py')],check=True)
 subprocess.run(['python',str(root/'visual-updates/prepare.py')],check=True)
 subprocess.run(['node',str(root/'deployment/verify-output.cjs')],check=True)
 print('BUILD PASSED: real backend bindings and backend unit tests')

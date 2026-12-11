@@ -8,11 +8,13 @@ BASE='https://unithink-education-stitch.vercel.app'
 rows=json.loads((ROOT/'stitch-layouts/route-screen-map.json').read_text())
 composition_version=hashlib.sha256((ROOT/'visual-updates/compositions.css').read_bytes()).hexdigest()[:12]
 premium_version=hashlib.sha256((ROOT/'visual-updates/premium.css').read_bytes()).hexdigest()[:12]
+folio_version=hashlib.sha256((ROOT/'visual-updates/folios.css').read_bytes()).hexdigest()[:12]
 version=hashlib.sha256((ROOT/'stitch-layouts/layouts.css').read_bytes()).hexdigest()[:12]
 def check(row):
  try:
   with urlopen(BASE+row['route'],timeout=30) as response:
    html=response.read().decode('utf8')
+   if 'data-page-folio=' not in html or f'/visual-updates/folios.css?v={folio_version}' not in html:raise ValueError('Missing current page folio')
    return {'route':row['route'],'status':response.status,'layout':f'data-stitch-layout="{row["layout"]}"' in html,'currentStyles':f'/stitch-layouts/layouts.css?v={version}' in html,'premiumStyles':f'/visual-updates/premium.css?v={premium_version}' in html,'composition':row['route'] not in ['/','/study-abroad'] or f'/visual-updates/compositions.css?v={composition_version}' in html}
  except Exception as error:return {'route':row['route'],'status':getattr(error,'code',None),'error':type(error).__name__}
 results=[]

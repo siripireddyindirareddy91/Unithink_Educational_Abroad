@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT))
 from build_io import write_generated
 from compositions import apply as apply_composition
+from folios import apply as apply_folio
 OUT=ROOT/'dist'
 assets=json.loads((ROOT/'public-assets/manifest.json').read_text())
 for item in assets:
@@ -20,6 +21,10 @@ premium_version=hashlib.sha256(premium).hexdigest()[:12]
 shutil.copy2(ROOT/'visual-updates/premium.css',OUT/'visual-updates/premium.css')
 composition_version=hashlib.sha256((ROOT/'visual-updates/compositions.css').read_bytes()).hexdigest()[:12]
 shutil.copy2(ROOT/'visual-updates/compositions.css',OUT/'visual-updates/compositions.css')
+folio_version=hashlib.sha256((ROOT/'visual-updates/folios.css').read_bytes()).hexdigest()[:12]
+shutil.copy2(ROOT/'visual-updates/folios.css',OUT/'visual-updates/folios.css')
+folio_layouts={row['route']:row['layout'] for row in json.loads((ROOT/'stitch-layouts/route-screen-map.json').read_text())}
+folio_manifest=[]
 routes=json.loads((ROOT/'responsive/routes.json').read_text())
 asset_paths={item['path'] for item in assets}
 localized=0
@@ -37,6 +42,9 @@ for route in routes:
   chunk=re.sub(r'src="https://unithink.in([^\"]+)"',lambda m:'src="'+m[1]+'"' if m[1] in asset_paths else m[0],chunk)
   chunks[n]=chunk
  text=apply_composition(''.join(chunks),route)
+ text,folio_report=apply_folio(text,route,folio_layouts[route]);folio_manifest.append(folio_report)
+ text=re.sub(r'<link rel="stylesheet" href="/visual-updates/folios.css[^\"]*">','',text)
+ text=text.replace('</head>','<link rel="stylesheet" href="/visual-updates/folios.css?v='+folio_version+'"></head>',1)
  if route in ['/','/study-abroad']:
   text=re.sub(r'<link rel="stylesheet" href="/visual-updates/compositions.css[^\"]*">','',text)
   text=text.replace('</head>','<link rel="stylesheet" href="/visual-updates/compositions.css?v='+composition_version+'"></head>',1)
@@ -56,5 +64,6 @@ for route in routes:
  if original_scripts!=re.findall(r'<script\b[^>]*>.*?</script>',text,re.S):raise RuntimeError('Unexpected script mutation: '+route)
  script_checks+=1
  if text!=original:write_generated(target,text)
-(ROOT/'qa/visual-assets.json').write_text(json.dumps({'packaged':len(assets),'localizedImageReferences':localized,'stylesheetVersion':version,'routesWithIdenticalScripts':script_checks,'premiumStylesheetVersion':premium_version,'routesThemed':len(routes),'compositionStylesheetVersion':composition_version},indent=2)+'\n')
+(ROOT/'qa/page-folios.json').write_text(json.dumps({'routes':folio_manifest,'stylesheetVersion':folio_version},indent=2)+'\n')
+(ROOT/'qa/visual-assets.json').write_text(json.dumps({'packaged':len(assets),'localizedImageReferences':localized,'stylesheetVersion':version,'routesWithIdenticalScripts':script_checks,'premiumStylesheetVersion':premium_version,'routesThemed':len(routes),'compositionStylesheetVersion':composition_version,'folioStylesheetVersion':folio_version},indent=2)+'\n')
 print('Packaged',len(assets),'verified destination assets; improved homepage, India and abroad presentation.')
