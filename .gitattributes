@@ -5,3 +5,5 @@ dist/photos/** -text
 dist/brand/** -text
 visual-updates/visuals.css -text
 dist/visual-updates/visuals.css -text
+visual-updates/premium.css -text
+dist/visual-updates/premium.css -text

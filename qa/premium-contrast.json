@@ -1,0 +1,51 @@
+[
+  {
+    "pair": "ink/canvas",
+    "foreground": "#182C3B",
+    "background": "#F8F7F3",
+    "contrast": 13.4,
+    "status": "PASS"
+  },
+  {
+    "pair": "muted/canvas",
+    "foreground": "#58636D",
+    "background": "#F8F7F3",
+    "contrast": 5.73,
+    "status": "PASS"
+  },
+  {
+    "pair": "primary action",
+    "foreground": "#FFFFFF",
+    "background": "#941C36",
+    "contrast": 8.47,
+    "status": "PASS"
+  },
+  {
+    "pair": "soft brand",
+    "foreground": "#74142A",
+    "background": "#FBEFF1",
+    "contrast": 9.98,
+    "status": "PASS"
+  },
+  {
+    "pair": "India hero",
+    "foreground": "#E2E9EE",
+    "background": "#142E42",
+    "contrast": 11.42,
+    "status": "PASS"
+  },
+  {
+    "pair": "India helper",
+    "foreground": "#C1D0DA",
+    "background": "#142E42",
+    "contrast": 8.87,
+    "status": "PASS"
+  },
+  {
+    "pair": "India eyebrow",
+    "foreground": "#E7CCAA",
+    "background": "#142E42",
+    "contrast": 9.08,
+    "status": "PASS"
+  }
+]

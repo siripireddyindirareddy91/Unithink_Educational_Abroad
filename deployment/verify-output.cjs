@@ -7,6 +7,7 @@ const root = path.resolve(__dirname, '..');
 const routes = JSON.parse(fs.readFileSync(path.join(root, 'responsive/routes.json')));
 const layouts = JSON.parse(fs.readFileSync(path.join(root, 'stitch-layouts/route-screen-map.json')));
 const cssVersion = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css'))).digest('hex').slice(0,12);
+const premiumVersion = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'visual-updates/premium.css'))).digest('hex').slice(0,12);
 assert.equal(layouts.length, Object.keys(routes).length);
 for (const {route, layout} of layouts) {
   const file = path.join(root, 'dist', route.replace(/^\//, ''), 'index.html');
@@ -16,8 +17,10 @@ for (const {route, layout} of layouts) {
   assert.ok(!html.includes('TEST FIXTURE — original published sample data'), `Fixture in output: ${route}`);
   assert.ok(html.includes('data-backend-bound="true"'), `Backend binding missing: ${route}`);
   assert.ok(html.includes('<script src="/backend/client.js"></script>'), `Backend client missing: ${route}`);
+  assert.ok(html.includes(`/visual-updates/premium.css?v=${premiumVersion}`), `Premium theme missing or stale: ${route}`);
 }
 assert.deepEqual(fs.readFileSync(path.join(root, 'dist/stitch-layouts/layouts.css')), fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css')));
+assert.deepEqual(fs.readFileSync(path.join(root, 'dist/visual-updates/premium.css')), fs.readFileSync(path.join(root, 'visual-updates/premium.css')));
 assert.ok(!fs.existsSync(path.join(root, 'dist/portal-pages/fixture-preview.py')));
 assert.ok(!fs.existsSync(path.join(root, 'dist/preview.py')));
 assert.ok(fs.existsSync(path.join(root,'api/[...path].js')));

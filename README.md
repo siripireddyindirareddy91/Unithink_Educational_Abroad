@@ -40,3 +40,7 @@ Secrets, local Vercel account bindings, environment files and caches are ignored
 - Deployment record: [VERCEL_DEPLOYMENT.md](VERCEL_DEPLOYMENT.md)
 
 The public review URL is live. The existing `unithink.in` domain was not moved.
+
+## Premium interface refresh
+
+The shared palette and page treatments are in `visual-updates/premium.css`; `python build.py` packages them across all existing routes. The India explorer has a dedicated desktop/mobile composition. See [premium release and QA coverage](qa/PREMIUM_RELEASE.md).

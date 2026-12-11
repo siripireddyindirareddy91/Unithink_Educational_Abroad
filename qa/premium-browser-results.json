@@ -1,0 +1,388 @@
+{
+  "method": "CUA actual CSS viewport DOM measurements",
+  "checks": [
+    {
+      "route": "/",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/services/career-clarity",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/services",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/tools",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/career-profile",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/tools/study-abroad-cost-calculator",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/parents",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/guides",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/journal",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/login",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/portal",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/partner",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/gallery",
+      "width": 360,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/services/career-clarity",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/services",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/tools",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/career-profile",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/tools/study-abroad-cost-calculator",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/parents",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/guides",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/journal",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/login",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/portal",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/partner",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/gallery",
+      "width": 768,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/services/career-clarity",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/services",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/tools",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/career-profile",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/tools/study-abroad-cost-calculator",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/parents",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/guides",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/journal",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/login",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/portal",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/partner",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/gallery",
+      "width": 1440,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 390,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 390,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 430,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 430,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 430,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1024,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1024,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1280,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1280,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-in-india",
+      "width": 1920,
+      "overflow": false,
+      "brand": "#941C36"
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1920,
+      "overflow": false,
+      "brand": "#941C36"
+    }
+  ],
+  "interactions": {
+    "streamAndTypeFilters": "PASS: Engineering plus Institutes of National Importance showed 81 results",
+    "stateDrilldown": "PASS: Uttar Pradesh, 125 universities, city list",
+    "cityDrilldown": "PASS: Lucknow, 19 universities, actual university links",
+    "mobileMenu": "PASS: expanded and followed Career Clarity link",
+    "passwordVisibility": "PASS: existing Show password control changed field type to text",
+    "focusIndicator": "PASS: midnight-blue outline on focused email field"
+  },
+  "authenticationAttempted": false,
+  "backendLogicChanged": false,
+  "desktopControlBounds": {
+    "width": 1440,
+    "consultationCTA": "inside viewport",
+    "mapZoomIn": "inside viewport",
+    "mapZoomOut": "inside viewport",
+    "mapShowAll": "inside viewport"
+  },
+  "liveChecks": {
+    "indiaConsoleErrors": 0,
+    "darkHeroKeyboardFocus": "rgb(231, 204, 170)",
+    "focusedControl": "Predict my colleges",
+    "deploymentId": "dpl_FfDeia8rZsACTfegXmneAA8VBqNW"
+  }
+}
