@@ -1,0 +1,188 @@
+{
+  "method": "CUA browser DOM measurements and native interactions",
+  "layouts": [
+    {
+      "route": "/",
+      "width": 360,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 360,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 390,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 430,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 430,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 768,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1024,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1280,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1440,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "horizontalOverflow": false,
+      "composition": "home",
+      "homeStats": 4,
+      "homeTools": 7,
+      "standaloneMap": false
+    },
+    {
+      "route": "/study-abroad",
+      "width": 1920,
+      "horizontalOverflow": false,
+      "composition": "abroad",
+      "homeStats": 0,
+      "homeTools": 0,
+      "standaloneMap": true
+    }
+  ],
+  "homeInteractions": {
+    "testimonialNext": "PASS: 2 of 3",
+    "galleryNext": "PASS: changed to Bihar counselling photo",
+    "faq": "PASS: answer expanded",
+    "invalidPhone": "PASS: validity false",
+    "requiredConsent": "PASS: validity false",
+    "quizLink": "/happy-path",
+    "freeTools": 7,
+    "founderNameColor": "rgb(24, 52, 73)",
+    "statisticsColor": "rgb(231, 204, 170)"
+  },
+  "abroadInteractions": {
+    "countryExplorer": "PASS: Canada, 98 universities with regional drilldown controls",
+    "subjectGuide": "PASS: Data/AI changed recommendations to United States, Ireland, United Kingdom, Canada and Singapore",
+    "budgetMatcher": "PASS: 40 lakh+ selection changed matches to Australia, New Zealand and Ireland",
+    "mobileMapControls": "PASS: all three inside viewport at 360px"
+  },
+  "backendChecks": "22 real checks passed; see backend-live-results.json",
+  "liveFormSubmission": {
+    "status": "PASS",
+    "type": "Consented synthetic enquiry via deployed homepage UI",
+    "reference": "b7e6e57d-0ffa-4c12-ad10-4e425c7e91b5",
+    "emailNotificationsConfigured": false
+  },
+  "linkedPlannerInteractions": {
+    "countryComparison": "PASS: selecting Japan updated the comparison table",
+    "intakeTimeline": "PASS: selecting 2028 updated milestones to Sep/Nov/Dec 2027 and Jan/Feb 2028",
+    "budgetMinimum": "PASS: native Home key selected 8 lakh and updated readout",
+    "budgetMaximum": "PASS: native End key selected 80 lakh",
+    "whatsAppMessagesSent": false
+  },
+  "liveAbroad": {
+    "lowTuitionFilter": [
+      "Germany"
+    ],
+    "atlasPhotosLoaded": 3,
+    "destinationLink": "/study-abroad/germany",
+    "consoleErrors": 0
+  }
+}

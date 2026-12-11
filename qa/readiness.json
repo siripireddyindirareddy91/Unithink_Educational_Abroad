@@ -59,11 +59,11 @@
     "url": "https://unithink-education-stitch.vercel.app",
     "status": "READY",
     "date": "2026-12-11",
-    "sourceCommit": "See Git history: premium theme and India interface release",
+    "sourceCommit": "See Git history: distinct homepage and Study Abroad compositions",
     "deployedLayoutSmokeChecks": 717,
     "failures": 0,
     "customDomainMoved": false,
-    "deploymentId": "dpl_FfDeia8rZsACTfegXmneAA8VBqNW"
+    "deploymentId": "dpl_Fa5F6RUeYWHUj5UDFRs5nAcmgNvA"
   },
   "originalApplicationReplacementReady": false,
   "newBackend": {
@@ -112,5 +112,18 @@
     "buildStatus": "PASS",
     "liveRouteChecks": 717,
     "backendLogicChanged": false
+  },
+  "homeAbroadCompositionRelease": {
+    "date": "2026-12-11",
+    "routes": [
+      "/",
+      "/study-abroad"
+    ],
+    "responsiveChecks": 16,
+    "newPreservationTests": 3,
+    "liveBackendChecks": 22,
+    "liveRoutesChecked": 717,
+    "syntheticEnquirySaved": true,
+    "originalBusinessLogicChanged": false
   }
 }

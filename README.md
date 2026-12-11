@@ -44,3 +44,5 @@ The public review URL is live. The existing `unithink.in` domain was not moved.
 ## Premium interface refresh
 
 The shared palette and page treatments are in `visual-updates/premium.css`; `python build.py` packages them across all existing routes. The India explorer has a dedicated desktop/mobile composition. See [premium release and QA coverage](qa/PREMIUM_RELEASE.md).
+
+The homepage and Study Abroad also have distinct structural layouts in `visual-updates/compositions.py` and `compositions.css`. See [layout release and feature checks](qa/HOME_ABROAD_LAYOUT_RELEASE.md).

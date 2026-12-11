@@ -4,6 +4,7 @@ import hashlib,json,re,shutil,sys
 ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT))
 from build_io import write_generated
+from compositions import apply as apply_composition
 OUT=ROOT/'dist'
 assets=json.loads((ROOT/'public-assets/manifest.json').read_text())
 for item in assets:
@@ -17,6 +18,8 @@ shutil.copy2(ROOT/'visual-updates/visuals.css',OUT/'visual-updates/visuals.css')
 premium=(ROOT/'visual-updates/premium.css').read_bytes()
 premium_version=hashlib.sha256(premium).hexdigest()[:12]
 shutil.copy2(ROOT/'visual-updates/premium.css',OUT/'visual-updates/premium.css')
+composition_version=hashlib.sha256((ROOT/'visual-updates/compositions.css').read_bytes()).hexdigest()[:12]
+shutil.copy2(ROOT/'visual-updates/compositions.css',OUT/'visual-updates/compositions.css')
 routes=json.loads((ROOT/'responsive/routes.json').read_text())
 asset_paths={item['path'] for item in assets}
 localized=0
@@ -33,7 +36,10 @@ for route in routes:
   localized+=sum(path in asset_paths for path in paths)
   chunk=re.sub(r'src="https://unithink.in([^\"]+)"',lambda m:'src="'+m[1]+'"' if m[1] in asset_paths else m[0],chunk)
   chunks[n]=chunk
- text=''.join(chunks)
+ text=apply_composition(''.join(chunks),route)
+ if route in ['/','/study-abroad']:
+  text=re.sub(r'<link rel="stylesheet" href="/visual-updates/compositions.css[^\"]*">','',text)
+  text=text.replace('</head>','<link rel="stylesheet" href="/visual-updates/compositions.css?v='+composition_version+'"></head>',1)
  if route in ['/','/study-in-india','/study-abroad','/study-abroad/plan']:
   text=re.sub(r'<link rel="stylesheet" href="/visual-updates/visuals.css[^\"]*">','',text)
   text=text.replace('</head>','<link rel="stylesheet" href="/visual-updates/visuals.css?v='+version+'"></head>')
@@ -50,5 +56,5 @@ for route in routes:
  if original_scripts!=re.findall(r'<script\b[^>]*>.*?</script>',text,re.S):raise RuntimeError('Unexpected script mutation: '+route)
  script_checks+=1
  if text!=original:write_generated(target,text)
-(ROOT/'qa/visual-assets.json').write_text(json.dumps({'packaged':len(assets),'localizedImageReferences':localized,'stylesheetVersion':version,'routesWithIdenticalScripts':script_checks,'premiumStylesheetVersion':premium_version,'routesThemed':len(routes)},indent=2)+'\n')
+(ROOT/'qa/visual-assets.json').write_text(json.dumps({'packaged':len(assets),'localizedImageReferences':localized,'stylesheetVersion':version,'routesWithIdenticalScripts':script_checks,'premiumStylesheetVersion':premium_version,'routesThemed':len(routes),'compositionStylesheetVersion':composition_version},indent=2)+'\n')
 print('Packaged',len(assets),'verified destination assets; improved homepage, India and abroad presentation.')

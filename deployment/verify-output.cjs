@@ -8,6 +8,7 @@ const routes = JSON.parse(fs.readFileSync(path.join(root, 'responsive/routes.jso
 const layouts = JSON.parse(fs.readFileSync(path.join(root, 'stitch-layouts/route-screen-map.json')));
 const cssVersion = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'stitch-layouts/layouts.css'))).digest('hex').slice(0,12);
 const premiumVersion = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'visual-updates/premium.css'))).digest('hex').slice(0,12);
+const compositionVersion = crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'visual-updates/compositions.css'))).digest('hex').slice(0,12);
 assert.equal(layouts.length, Object.keys(routes).length);
 for (const {route, layout} of layouts) {
   const file = path.join(root, 'dist', route.replace(/^\//, ''), 'index.html');
@@ -15,6 +16,7 @@ for (const {route, layout} of layouts) {
   assert.ok(html.includes(`data-stitch-layout="${layout}"`), `Missing layout: ${route}`);
   assert.ok(html.includes(`href="/stitch-layouts/layouts.css?v=${cssVersion}"`), `Missing or stale CSS: ${route}`);
   assert.ok(!html.includes('TEST FIXTURE — original published sample data'), `Fixture in output: ${route}`);
+  if(route==='/'||route==='/study-abroad'){assert.ok(html.includes(`/visual-updates/compositions.css?v=${compositionVersion}`),`Composition style missing: ${route}`);assert.ok(html.includes(`data-premium-composition="${route==='/'?'home':'abroad'}"`),`Composition missing: ${route}`);}
   assert.ok(html.includes('data-backend-bound="true"'), `Backend binding missing: ${route}`);
   assert.ok(html.includes('<script src="/backend/client.js"></script>'), `Backend client missing: ${route}`);
   assert.ok(html.includes(`/visual-updates/premium.css?v=${premiumVersion}`), `Premium theme missing or stale: ${route}`);
