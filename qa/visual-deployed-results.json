@@ -1,21 +1,13 @@
 {
   "base": "https://unithink-education-stitch.vercel.app",
-  "stylesheetVersion": "85c89a1ed802",
-  "premiumStylesheetVersion": "86caf54eec04",
-  "compositionStylesheetVersion": "0a8707d8e09e",
-  "folioStylesheetVersion": "986a34ffc1ea",
-  "assetsChecked": 47,
+  "stylesheetVersion": "ee90161b248e",
+  "premiumStylesheetVersion": "bc1e670701af",
+  "compositionStylesheetVersion": "ca77864ba866",
+  "folioStylesheetVersion": "f143dd6f02bf",
+  "assetsChecked": 80,
   "results": [
     {
-      "path": "/flags/france.svg",
-      "status": "PASS"
-    },
-    {
-      "path": "/flags/georgia.svg",
-      "status": "PASS"
-    },
-    {
-      "path": "/flags/canada.svg",
+      "path": "/brand/world-dots.svg",
       "status": "PASS"
     },
     {
@@ -27,15 +19,23 @@
       "status": "PASS"
     },
     {
-      "path": "/brand/world-dots.svg",
+      "path": "/flags/georgia.svg",
       "status": "PASS"
     },
     {
-      "path": "/flags/malaysia.svg",
+      "path": "/flags/france.svg",
+      "status": "PASS"
+    },
+    {
+      "path": "/flags/canada.svg",
       "status": "PASS"
     },
     {
       "path": "/flags/germany.svg",
+      "status": "PASS"
+    },
+    {
+      "path": "/flags/japan.svg",
       "status": "PASS"
     },
     {
@@ -47,23 +47,11 @@
       "status": "PASS"
     },
     {
-      "path": "/flags/japan.svg",
-      "status": "PASS"
-    },
-    {
       "path": "/flags/kazakhstan.svg",
       "status": "PASS"
     },
     {
-      "path": "/flags/new-zealand.svg",
-      "status": "PASS"
-    },
-    {
-      "path": "/flags/poland.svg",
-      "status": "PASS"
-    },
-    {
-      "path": "/flags/singapore.svg",
+      "path": "/flags/malaysia.svg",
       "status": "PASS"
     },
     {
@@ -75,6 +63,18 @@
       "status": "PASS"
     },
     {
+      "path": "/flags/singapore.svg",
+      "status": "PASS"
+    },
+    {
+      "path": "/flags/new-zealand.svg",
+      "status": "PASS"
+    },
+    {
+      "path": "/flags/poland.svg",
+      "status": "PASS"
+    },
+    {
       "path": "/flags/netherlands.svg",
       "status": "PASS"
     },
@@ -83,11 +83,11 @@
       "status": "PASS"
     },
     {
-      "path": "/flags/uk.svg",
+      "path": "/flags/usa.svg",
       "status": "PASS"
     },
     {
-      "path": "/flags/united-arab-emirates.svg",
+      "path": "/flags/uk.svg",
       "status": "PASS"
     },
     {
@@ -95,15 +95,11 @@
       "status": "PASS"
     },
     {
+      "path": "/flags/united-arab-emirates.svg",
+      "status": "PASS"
+    },
+    {
       "path": "/flags/spain.svg",
-      "status": "PASS"
-    },
-    {
-      "path": "/flags/usa.svg",
-      "status": "PASS"
-    },
-    {
-      "path": "/photos/canada-sm.webp",
       "status": "PASS"
     },
     {
@@ -115,7 +111,7 @@
       "status": "PASS"
     },
     {
-      "path": "/photos/germany-sm.webp",
+      "path": "/photos/canada-sm.webp",
       "status": "PASS"
     },
     {
@@ -123,11 +119,139 @@
       "status": "PASS"
     },
     {
-      "path": "/photos/georgia-sm.webp",
+      "path": "/photos/gallery/gallery-02.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-01.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-06.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-03.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-05.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-07.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-08.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-04.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-09.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-10.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-13.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-12.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-14.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-11.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-19.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-20.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-18.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-15.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-16.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-17.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-21.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-26.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-24.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-25.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-23.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-22.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/germany-sm.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/gallery-27.webp",
       "status": "PASS"
     },
     {
       "path": "/photos/italy-sm.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/ireland-sm.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/georgia-sm.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/gallery/team-group.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/japan-sm.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/new-zealand-sm.webp",
       "status": "PASS"
     },
     {
@@ -139,7 +263,7 @@
       "status": "PASS"
     },
     {
-      "path": "/photos/ireland-sm.webp",
+      "path": "/photos/poland-sm.webp",
       "status": "PASS"
     },
     {
@@ -147,11 +271,7 @@
       "status": "PASS"
     },
     {
-      "path": "/photos/japan-sm.webp",
-      "status": "PASS"
-    },
-    {
-      "path": "/photos/russia-sm.webp",
+      "path": "/photos/south-korea-sm.webp",
       "status": "PASS"
     },
     {
@@ -159,11 +279,11 @@
       "status": "PASS"
     },
     {
-      "path": "/photos/south-korea-sm.webp",
+      "path": "/photos/russia-sm.webp",
       "status": "PASS"
     },
     {
-      "path": "/photos/new-zealand-sm.webp",
+      "path": "/photos/switzerland-sm.webp",
       "status": "PASS"
     },
     {
@@ -171,11 +291,31 @@
       "status": "PASS"
     },
     {
-      "path": "/photos/poland-sm.webp",
+      "path": "/photos/sweden-sm.webp",
       "status": "PASS"
     },
     {
-      "path": "/photos/switzerland-sm.webp",
+      "path": "/photos/team/kavita-mallick.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/team/sheelan-misra.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/team/palash.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/team/ranjith.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/team/ravikumar.webp",
+      "status": "PASS"
+    },
+    {
+      "path": "/photos/uk-sm.webp",
       "status": "PASS"
     },
     {
@@ -184,14 +324,6 @@
     },
     {
       "path": "/photos/united-arab-emirates-sm.webp",
-      "status": "PASS"
-    },
-    {
-      "path": "/photos/uk-sm.webp",
-      "status": "PASS"
-    },
-    {
-      "path": "/photos/sweden-sm.webp",
       "status": "PASS"
     },
     {

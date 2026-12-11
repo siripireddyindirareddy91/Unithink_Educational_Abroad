@@ -48,3 +48,5 @@ The shared palette and page treatments are in `visual-updates/premium.css`; `pyt
 The homepage and Study Abroad also have distinct structural layouts in `visual-updates/compositions.py` and `compositions.css`. See [layout release and feature checks](qa/HOME_ABROAD_LAYOUT_RELEASE.md).
 
 All remaining routes now receive purpose-specific structural folios: service dossiers, calculator workspaces, article outlines, destination and institution covers, editorial collections, and protected portal navigation. See [remaining-page release and checks](qa/REMAINING_PAGE_LAYOUT_RELEASE.md) and the [717-route composition inventory](qa/page-folios.json).
+
+The latest Stitch completion pass adds explicit Home navigation, fixes the mobile menu icon, refines the homepage and editorial sections, introduces a navy footer, and bundles 33 additional approved photos locally. See [Stitch completion release](qa/STITCH_COMPLETION_RELEASE.md).

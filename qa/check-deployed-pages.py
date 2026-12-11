@@ -15,6 +15,7 @@ def check(row):
   with urlopen(BASE+row['route'],timeout=30) as response:
    html=response.read().decode('utf8')
    if 'data-page-folio=' not in html or f'/visual-updates/folios.css?v={folio_version}' not in html:raise ValueError('Missing current page folio')
+   if html.count('data-home-navigation')!=2:raise ValueError('Missing desktop/mobile Home navigation')
    return {'route':row['route'],'status':response.status,'layout':f'data-stitch-layout="{row["layout"]}"' in html,'currentStyles':f'/stitch-layouts/layouts.css?v={version}' in html,'premiumStyles':f'/visual-updates/premium.css?v={premium_version}' in html,'composition':row['route'] not in ['/','/study-abroad'] or f'/visual-updates/compositions.css?v={composition_version}' in html}
  except Exception as error:return {'route':row['route'],'status':getattr(error,'code',None),'error':type(error).__name__}
 results=[]

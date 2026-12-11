@@ -19,6 +19,8 @@ for (const {route, layout} of layouts) {
   assert.ok(!html.includes('TEST FIXTURE — original published sample data'), `Fixture in output: ${route}`);
   if(route==='/'||route==='/study-abroad'){assert.ok(html.includes(`/visual-updates/compositions.css?v=${compositionVersion}`),`Composition style missing: ${route}`);assert.ok(html.includes(`data-premium-composition="${route==='/'?'home':'abroad'}"`),`Composition missing: ${route}`);}
   assert.ok(html.includes('data-page-folio='),`Page folio missing: ${route}`);assert.ok(html.includes(`/visual-updates/folios.css?v=${folioVersion}`),`Folio style missing or stale: ${route}`);
+  assert.equal((html.match(/data-home-navigation/g)||[]).length,2,`Desktop/mobile Home links missing: ${route}`);
+  assert.ok(html.includes(route==='/'?'data-home-navigation href="/" aria-current="page"':'data-home-navigation href="/">'),`Home active state incorrect: ${route}`);
   assert.ok(html.includes('data-backend-bound="true"'), `Backend binding missing: ${route}`);
   assert.ok(html.includes('<script src="/backend/client.js"></script>'), `Backend client missing: ${route}`);
   assert.ok(html.includes(`/visual-updates/premium.css?v=${premiumVersion}`), `Premium theme missing or stale: ${route}`);

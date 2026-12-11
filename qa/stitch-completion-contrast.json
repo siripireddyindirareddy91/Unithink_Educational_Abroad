@@ -1,0 +1,50 @@
+[
+  {
+    "foreground": "#202e3e",
+    "background": "#fbf9f6",
+    "ratio": 13.13,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#596575",
+    "background": "#fbf9f6",
+    "ratio": 5.64,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#a51217",
+    "ratio": 7.78,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#a51217",
+    "background": "#ffedea",
+    "ratio": 6.87,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#1e3a5f",
+    "background": "#edf2fa",
+    "ratio": 10.23,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#f7f3ee",
+    "background": "#172c46",
+    "ratio": 12.8,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#c5cfdb",
+    "background": "#172c46",
+    "ratio": 8.97,
+    "status": "PASS"
+  },
+  {
+    "foreground": "#f3c5a7",
+    "background": "#172c46",
+    "ratio": 8.99,
+    "status": "PASS"
+  }
+]

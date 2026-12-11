@@ -6,6 +6,7 @@ sys.path.insert(0,str(ROOT))
 from build_io import write_generated
 from compositions import apply as apply_composition
 from folios import apply as apply_folio
+from navigation import apply as apply_navigation
 OUT=ROOT/'dist'
 assets=json.loads((ROOT/'public-assets/manifest.json').read_text())
 for item in assets:
@@ -25,6 +26,7 @@ folio_version=hashlib.sha256((ROOT/'visual-updates/folios.css').read_bytes()).he
 shutil.copy2(ROOT/'visual-updates/folios.css',OUT/'visual-updates/folios.css')
 folio_layouts={row['route']:row['layout'] for row in json.loads((ROOT/'stitch-layouts/route-screen-map.json').read_text())}
 folio_manifest=[]
+previous_folios={row['route']:row for row in json.loads((ROOT/'qa/page-folios.json').read_text()).get('routes',[])} if (ROOT/'qa/page-folios.json').exists() else {}
 routes=json.loads((ROOT/'responsive/routes.json').read_text())
 asset_paths={item['path'] for item in assets}
 localized=0
@@ -43,6 +45,8 @@ for route in routes:
   chunks[n]=chunk
  text=apply_composition(''.join(chunks),route)
  text,folio_report=apply_folio(text,route,folio_layouts[route]);folio_manifest.append(folio_report)
+ if folio_report.get('idempotent') and route in previous_folios:folio_manifest[-1]=previous_folios[route]
+ text=apply_navigation(text,route)
  text=re.sub(r'<link rel="stylesheet" href="/visual-updates/folios.css[^\"]*">','',text)
  text=text.replace('</head>','<link rel="stylesheet" href="/visual-updates/folios.css?v='+folio_version+'"></head>',1)
  if route in ['/','/study-abroad']:
