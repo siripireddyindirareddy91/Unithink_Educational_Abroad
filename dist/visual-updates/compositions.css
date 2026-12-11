@@ -102,7 +102,7 @@ body.phase3.home.is-live[data-premium-composition="home"] #paths .path:first-chi
 body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .vg-goals>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .vg-goals .goal{width:100%;min-width:0;margin:0}
 body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .vg-goals .goal>span{min-height:148px;height:100%;padding:16px}
-@media(min-width:1051px){body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-out{position:sticky;top:110px}}
+/* Results remain in normal flow so long match lists cannot overlap the planning CTA. */
 /* Homepage: compact editorial opening and a complete suite of Stitch surfaces. */
 body.phase3.home.is-live[data-premium-composition="home"] .hero-cine{padding-top:40px;gap:32px 56px;align-items:center}
 body.phase3.home.is-live[data-premium-composition="home"] .hero-cine .hc{padding:0 0 24px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
@@ -147,3 +147,18 @@ body.phase3.home.is-live[data-premium-composition="home"] .social-proof .box{bor
 
 body.phase3.home.is-live[data-premium-composition="home"] .hero-cine .hc{gap:0}
 body.phase3.home.is-live[data-premium-composition="home"] .hc-ctas .hc-link{border:0;background:transparent;box-shadow:none;text-decoration:underline;text-underline-offset:4px;padding-inline:4px}
+
+/* Calm matching workspace with an unobstructed next step. */
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-out{position:static;top:auto;align-self:start;min-width:0}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-out>li{background:#fff;padding:24px 28px 24px 68px;border-color:#d8e0eb;box-shadow:0 5px 18px -12px #1e3a5f30}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-out>li:first-child{background:linear-gradient(120deg,#edf2fa,#fff);border-color:#b6c7dc}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-out>li h3{color:#1e3a5f;line-height:1.4}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-out>li .badge{background:#edf2fa;color:#1e3a5f}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] #find .next-step{position:static;clear:both;padding-top:8px;align-self:start}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] #find .next-step .btn{max-width:100%;white-space:normal;text-align:center;line-height:1.5}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form fieldset{border:1px solid #d8e0eb;border-radius:16px;background:#fff;padding:20px}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form legend{font-size:.85rem;font-weight:700;color:#1e3a5f}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form label{background:transparent;border-radius:10px}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form label span{border-radius:10px;font-size:.9rem;line-height:1.5;padding:10px 14px}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form input:checked+span{background:#1e3a5f;color:#fff;border-color:#1e3a5f}
+body.phase8[data-responsive-page][data-stitch-layout][data-premium-composition="abroad"] .m-form input:focus-visible+span{outline:3px solid #a51217;outline-offset:3px}

@@ -59,11 +59,11 @@
     "url": "https://unithink-education-stitch.vercel.app",
     "status": "READY",
     "date": "2026-12-11",
-    "sourceCommit": "See Git history: complete Stitch section refinements and Home navigation",
+    "sourceCommit": "See Git history: fix Study Abroad results scrolling overlap",
     "deployedLayoutSmokeChecks": 717,
     "failures": 0,
     "customDomainMoved": false,
-    "deploymentId": "dpl_4dbxKow5wk2yMoUpNFoHbBHWzvrk"
+    "deploymentId": "dpl_8S1VhrnRkdWYp9yQBpuW4jEMb5w3"
   },
   "originalApplicationReplacementReady": false,
   "newBackend": {
@@ -182,5 +182,30 @@
     "deployedBackendChecksPassed": 13,
     "liveHomepageConsoleErrors": 0,
     "liveRoutesPassed": 717
+  },
+  "abroadScrollFix": {
+    "date": "2026-12-11",
+    "responsiveScrollChecksPassed": 24,
+    "widths": [
+      360,
+      390,
+      430,
+      768,
+      1024,
+      1280,
+      1440,
+      1920
+    ],
+    "minimumResultCtaClearancePx": 24,
+    "matchingControlsPassed": true,
+    "planningNavigationPassed": true,
+    "compositionPreservationTestsPassed": 3,
+    "backendUnitTestsPassed": 15,
+    "generatedRoutesVerified": 717,
+    "businessLogicChanged": false,
+    "deploymentStatus": "READY",
+    "liveResultsPosition": "static",
+    "liveResultCtaClearancePx": 122,
+    "liveResultsCount": 3
   }
 }
