@@ -85,7 +85,7 @@ print('BUILD PASSED: Phase 8 responsive layer and preservation audit across 717 
 # Bind the explicitly authorized new backend only after capture-preservation checks pass.
 subprocess.run(['python',str(root/'backend/prepare.py')],check=True)
 subprocess.run(['node','--test',str(root/'backend/college-assistant.test.cjs'),str(root/'backend/application-tracking-engine.test.cjs'),str(root/'backend/application-tracking.test.cjs'),str(root/'backend/application-review.test.cjs'),str(root/'backend/application-submission.test.cjs'),str(root/'backend/application-engine.test.cjs'),str(root/'backend/applications.test.cjs'),str(root/'backend/college-details.test.cjs'),str(root/'backend/server.test.cjs'),str(root/'backend/college-profile.test.cjs'),str(root/'backend/india-colleges.test.cjs'),str(root/'backend/recommendation-engine.test.cjs'),str(root/'backend/recommendations.test.cjs')],check=True)
-subprocess.run(['node','--test',str(root/'backend/password-auth.test.cjs'),str(root/'backend/password-gateway.test.cjs')],check=True)
+subprocess.run(['node','--test',str(root/'backend/password-auth.test.cjs'),str(root/'backend/password-gateway.test.cjs'),str(root/'backend/password-recovery.test.cjs')],check=True)
 subprocess.run(['python',str(root/'visual-updates/compositions_test.py')],check=True)
 subprocess.run(['python',str(root/'visual-updates/folios_test.py')],check=True)
 subprocess.run(['python',str(root/'visual-updates/write_folios.py')],check=True)

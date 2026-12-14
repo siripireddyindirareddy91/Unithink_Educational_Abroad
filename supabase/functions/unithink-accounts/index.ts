@@ -11,6 +11,19 @@ Deno.serve(async(req:Request)=>{
  async function rpc(name:string,body:unknown){const r=await fetch(base+'/rest/v1/rpc/'+name,{method:'POST',headers,body:JSON.stringify(body)});if(!r.ok)throw Error('Account storage request failed.');return r.json();}
  try{
   const raw=await req.text();if(raw.length>12000)return respond(413,{error:'Request too large.'});let b;try{b=JSON.parse(raw);}catch{return respond(400,{error:'Invalid JSON.'});}if(!b||typeof b!=='object'||Array.isArray(b))return respond(400,{error:'Invalid request.'});
+  if(b.action==='recovery-start'){
+   if(!email(b.email)||!/^([a-f0-9]{64})$/.test(b.digest||'')||!/^([a-f0-9]{64})$/.test(b.clientHash||''))return respond(400,{error:'Invalid recovery request.'});
+   const result=await rpc('ut_recovery_start',{p_key:b.key,p_email:b.email.trim().toLowerCase(),p_hash:b.digest,p_client:b.clientHash});
+   if(!result?.ok)return respond(result?.code==='rate'?429:403,{error:result?.code==='rate'?'Too many reset requests. Try again later.':'Recovery request could not be verified.'});
+   return respond(200,result);
+  }
+  if(b.action==='recovery-delivery'){
+   const ok=await rpc('ut_recovery_delivery',{p_key:b.key,p_hash:b.digest,p_state:b.state,p_reference:b.reference||null});return respond(ok?200:403,{ok:!!ok});
+  }
+  if(b.action==='recovery-complete'){
+   if(!/^[a-f0-9]{64}$/.test(b.recoveryToken||'')||typeof b.password!=='string'||b.password.length<12||new TextEncoder().encode(b.password).length>72||/[\x00-\x1f]/.test(b.password))return respond(400,{error:'Invalid reset link or password.'});
+   const ok=await rpc('ut_recovery_finish',{p_token:b.recoveryToken,p_password:b.password});return respond(ok?200:400,{ok:!!ok,...ok?{}:{error:'Reset link is invalid, expired or already used.'}});
+  }
   if(b.action==='signup'){
    if(!email(b.email)||typeof b.name!=='string'||b.name.trim().length<2||b.name.trim().length>120||typeof b.password!=='string'||b.password.length<12||new TextEncoder().encode(b.password).length>72||/[\x00-\x1f]/.test(b.password))return respond(400,{error:'Enter your name, a valid email, and a password of 12–72 UTF-8 bytes.'});
    const peer=req.headers.get('x-real-ip')||req.headers.get('x-forwarded-for')?.split(',').at(-1)?.trim()||'unknown';

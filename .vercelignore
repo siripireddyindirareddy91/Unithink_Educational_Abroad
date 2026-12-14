@@ -44,3 +44,4 @@ backend/college-ai-final-performance.live-test.cjs
 qa/password-auth-ui-fixture.cjs
 supabase/.temp/
 backend/password-auth.live-test.cjs
+backend/password-recovery.live-test.cjs
