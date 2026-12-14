@@ -25,7 +25,7 @@ public=OUT/'college-ai';public.mkdir(exist_ok=True)
 (public/'catalog.json').write_text(json.dumps({'schemaVersion':1,'notice':'Existing source records; not independently verified or deduplicated. No ranking, fees or admissions data.','records':records},ensure_ascii=False,separators=(',',':')),encoding='utf8')
 for name in ['styles.css','client.mjs','model.mjs']:shutil.copy2(SRC/name,public/name)
 (public/'profile').mkdir(exist_ok=True)
-for name in ['parser.mjs','client.mjs','styles.css']:shutil.copy2(SRC/'profile'/name,public/'profile'/name)
+for name in ['parser.mjs','client.mjs','styles.css','matches.mjs']:shutil.copy2(SRC/'profile'/name,public/'profile'/name)
 (public/'india').mkdir(exist_ok=True)
 for name in ['client.mjs','styles.css']:shutil.copy2(SRC/'india'/name,public/'india'/name)
 (public/'recommendations').mkdir(exist_ok=True)
@@ -105,7 +105,7 @@ for key,name,title,description in PAGES:
   extra+='<link rel="stylesheet" href="/college-ai/assistant/styles.css?v='+sha(SRC/'assistant/styles.css')[:12]+'">'
   scripts+='<script type="module" src="/college-ai/assistant/client.mjs?v='+sha(SRC/'assistant/client.mjs')[:12]+'"></script>'
  text='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(name)+' | Unithink</title><meta name="description" content="'+esc(description)+'"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://unithink-education-stitch.vercel.app'+route(key)+'">'+shared+extra+'<link rel="stylesheet" href="/college-ai/styles.css?v='+sha(SRC/'styles.css')[:12]+'"></head><body class="phase8 college-ai-page" data-responsive-page="college-ai" data-stitch-layout="college-ai" data-backend-bound="true"><a class="skip-link" href="#main">Skip to content</a>'+header+main+footer+scripts+'</body></html>'
- dest=OUT/route(key).lstrip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(text,encoding='utf8');(detail_routes if key.startswith('colleges') else routes).append(route(key))
+ dest=OUT/route(key).lstrip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(text,encoding='utf8',newline='\n' if key=='resume' else None);(detail_routes if key.startswith('colleges') else routes).append(route(key))
 entry='<aside class="college-ai-entry" data-college-ai-entry aria-label="College AI Engine"><div><strong>College AI Engine · India &amp; abroad</strong><p>Explore the existing directories, compare records and use the private resume finder.</p></div><a href="'+BASE+'">Open your college workspace →</a></aside>'
 entry_routes=['/study-in-india','/study-abroad','/tools','/tools/resume-college-predictor']
 for r in entry_routes:

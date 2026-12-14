@@ -68,8 +68,13 @@ function createHandler({env=process.env,fetcher=fetch,applicationAdapters={}}={}
    if(await require('./applications.cjs').handleApplications({pathname,method,req,user,db,service,bodyOf,send,fail}))return;
    if(await require('./college-details.cjs').handleDetails({pathname,method,req,service,send,fail}))return;
    if(await require('./india-colleges.cjs').handleColleges({pathname,method,req,service,send,fail}))return;
+   if(await require('./resume-matches.cjs').handleResumeMatches({pathname,method,req,bodyOf,service,send,fail}))return;
    if(await require('./recommendations.cjs').handleRecommendations({pathname,method,req,user,bodyOf,db,service,send,fail}))return;
    if(await require('./college-profile.cjs').handleProfile({pathname,method,user,bodyOf,req,db,send,env,fetcher,fail}))return;
+   if(pathname==='/api/auth/options'&&method==='GET'){
+    const settings=await service('/auth/v1/settings');
+    return send(200,{method:'email-password',emailEnabled:settings.external?.email===true,emailConfirmationRequired:settings.mailer_autoconfirm!==true});
+   }
    if(pathname==='/api/auth/signup'&&method==='POST'){
     const b=await bodyOf(req);if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email||'')||typeof b.password!=='string'||b.password.length<12||b.password.length>128)fail(400,'Use a valid email and a password of 12–128 characters.');
     const data=await service('/auth/v1/signup',{method:'POST',body:{email:b.email.toLowerCase(),password:b.password,data:{name:text(b.name,120)}}});
@@ -115,7 +120,7 @@ function createHandler({env=process.env,fetcher=fetch,applicationAdapters={}}={}
     const b=await bodyOf(req),parts=(jar.ut_recovery||'').split('.');const sid=JSON.parse(Buffer.from(token.split('.')[1],'base64url')).session_id;
     if(parts.length!==4||parts[0]!==u.id||parts[1]!==sid||Number(parts[2])<Date.now()||!env.AUTH_FLOW_SECRET)fail(403,'Open a valid password-recovery email first.');
     const payload=parts.slice(0,3).join('.'),expected=crypto.createHmac('sha256',env.AUTH_FLOW_SECRET).update(payload).digest();if(!/^[a-f0-9]{64}$/.test(parts[3])||!crypto.timingSafeEqual(expected,Buffer.from(parts[3],'hex')))fail(403,'Invalid recovery session.');
-    if(typeof b.password!=='string'||b.password.length<12||b.password.length>128)fail(400,'Use a password of 12�128 characters.');
+    if(typeof b.password!=='string'||b.password.length<12||b.password.length>128)fail(400,'Use a password of 12–128 characters.');
     await service('/auth/v1/user',{token,method:'PUT',body:{password:b.password}});await service('/auth/v1/logout',{token,method:'POST'}).catch(()=>{});res.setHeader('Set-Cookie',[...cookieHeaders(null,env.NODE_ENV!=='test'),'ut_recovery=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax'+(env.NODE_ENV==='test'?'':'; Secure')]);return send(200,{ok:true,message:'Password updated. Please sign in again.'});
    }
    if(pathname==='/api/my-referral')return send(200,{code:role==='partner'?u.id.replaceAll('-','').slice(0,12):null});
