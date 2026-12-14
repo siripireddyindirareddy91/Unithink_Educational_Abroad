@@ -1,0 +1,39 @@
+{
+  "phase": 6,
+  "preview": "http://127.0.0.1:4183",
+  "widths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "profile": {
+    "loadedFactSections": 24,
+    "horizontalPageOverflow": false,
+    "shortlistToggle": "passed and reverted",
+    "chooser": "passed",
+    "historicalDates": "labelled past, not upcoming",
+    "missingPortal": "Apply Now disabled",
+    "unavailableRecord": "explicit error, zero substituted facts",
+    "stateNavigation": "passed"
+  },
+  "comparison": {
+    "maxSelected": 5,
+    "tableColumns": 6,
+    "comparisonRows": 14,
+    "sixthAddDisabled": true,
+    "removeReenablesAdd": true,
+    "differenceFilter": "passed",
+    "horizontalPageOverflow": false,
+    "tableScrollContained": true,
+    "reloadPersistence": "passed",
+    "clear": "passed"
+  },
+  "liveBackend": "100 published records checked; five-college batches; one sourced detail enrichment; unavailable IDs explicit; sixth selection HTTP 400",
+  "note": "Browser checks used actual database records and local generated pages. No external applications submitted.",
+  "postBuildSmoke": "passed: 24 fact sections, profile Compare navigation, 14 comparison rows; QA comparison cleared"
+}

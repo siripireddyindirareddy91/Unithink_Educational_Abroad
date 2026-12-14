@@ -1,0 +1,20 @@
+{
+  "route": "/tools/resume-college-predictor",
+  "files": {
+    "client.mjs": "ef24b86187f583479016dd2b298ede109bf75987ff530699f40791e5ef93cbe2",
+    "matching.mjs": "6891bc7683d0af12105f10058b79139a91e1e0caeacb5903cc4999630ff1e068",
+    "read-resume.mjs": "ffa96e3fc3a80789b88f3fd3d0f09945acffe9e65ecbe36bd55cb11f62cd1a14",
+    "styles.css": "56c4599630b7359e4625e205e8da32524aed969ef013680f73facc5f7df783aa",
+    "colleges.json": "8919451ffb54cecad6e14fb5afccfaefd63129f0c1c0b986138cb20d03512226"
+  },
+  "vendorVersion": "6.5.438",
+  "collegeRecords": 1845,
+  "originalRoutesPreserved": 717,
+  "totalKnownRoutes": 718,
+  "entryRoutes": [
+    "/",
+    "/tools",
+    "/study-in-india",
+    "/tools/college-predictor"
+  ]
+}

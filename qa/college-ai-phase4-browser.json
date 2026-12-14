@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "route": "/study-in-india/college-ai/states",
+  "tests": [
+    "Actual backend metadata and state options",
+    "Tamil Nadu five records with ranks 1,9,14,16,20",
+    "Official sources, check dates, course and historical fee/placement detail disclosure",
+    "Private filter yields sourced VIT record",
+    "PG plus UG-only known fee yields honest empty state",
+    "Ladakh has no invented entries",
+    "Assam shows two records and fewer-than-five notice",
+    "Reset detail filters",
+    "Separate synthetic HTTP 503 preview: error, retry and zero substituted records",
+    "Final packaged build: 36 region options and five results",
+    "Unique runtime IDs",
+    "Existing shortlist save/remove contract; QA change restored"
+  ],
+  "responsiveWidths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "horizontalOverflowFailures": 0,
+  "normalConsoleErrors": 0
+}

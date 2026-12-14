@@ -1,0 +1,20 @@
+<section id="india-discovery" class="ca-panel" aria-labelledby="ic-title">
+<span class="ca-badge">SOURCE-BACKED INDIA DISCOVERY</span><h2 id="ic-title">Five possibilities. Evidence first.</h2>
+<p>Choose any of India's 28 states or 8 union territories. Ranked mode shows up to five matching records from the selected NIRF category and year in our imported dataset. It is not an admission prediction, a complete college list or a new state ranking.</p>
+<p class="ca-notice">Initial ranking coverage: NIRF Engineering 2025 top-100 table. Detailed programme, fee and ownership coverage is limited. Unknown information is labelled; applying a detail filter excludes records without verified matching data. Historical fees and placements are not current quotations or guarantees.</p>
+<form id="ic-filters"><div class="ca-filters">
+<div><label for="ic-state">State / union territory</label><select id="ic-state" required disabled><option value="">Loading the official region registry…</option></select></div>
+<div><label for="ic-mode">Discovery order</label><select id="ic-mode"><option value="ranked">NIRF rank within the imported dataset</option><option value="directory">Verified directory · alphabetical</option></select></div>
+<div><label for="ic-edition">NIRF category and year</label><select id="ic-edition" disabled></select></div>
+<div><label for="ic-type">Institution ownership</label><select id="ic-type"><option value="">All · including unknown</option><option value="government">Government · verified only</option><option value="private">Private · verified only</option><option value="unknown">Ownership not yet verified</option></select></div>
+<div><label for="ic-city">City</label><select id="ic-city"><option value="">All verified cities in this state</option></select></div>
+<div><label for="ic-level">Degree level</label><select id="ic-level"><option value="">Any · including unknown</option><option value="UG">Undergraduate</option><option value="PG">Postgraduate</option></select></div>
+<div><label for="ic-course">Verified course</label><select id="ic-course"><option value="">Any · including unknown</option></select></div>
+<div><label for="ic-specialization">Verified specialization</label><select id="ic-specialization"><option value="">Any · including unknown</option></select></div>
+<div><label for="ic-maxFee">Maximum verified tuition (₹)</label><input id="ic-maxFee" type="number" min="0" max="1000000000" step="0.01" placeholder="No fee limit" aria-describedby="ic-fee-help"></div>
+<div><label for="ic-feeBasis">Fee basis</label><select id="ic-feeBasis"><option value="semester-tuition">Per-semester tuition</option><option value="annual-tuition">Annual tuition</option><option value="total-tuition">Total programme tuition</option></select></div>
+<div><label for="ic-feeYear">Fee academic year</label><select id="ic-feeYear"><option value="">Any verified fee year</option></select></div>
+</div><p id="ic-fee-help">Fee filtering compares only the selected basis, in rupees. No annualization or currency conversion is invented. Concessions, hostel charges and other costs vary; read each source.</p>
+<div class="ca-actions"><button id="ic-search" type="submit" disabled>Discover up to five colleges</button><button id="ic-reset" type="button" class="ca-secondary">Reset detail filters</button></div></form>
+<p id="ic-status" class="ca-status" role="status" aria-live="polite">Loading college registry from the backend…</p><button id="ic-retry" type="button" hidden>Retry</button><div id="ic-results" class="ca-results"></div><noscript>Enable JavaScript to use the database-backed filters. The existing India and abroad directories remain available through the site navigation.</noscript>
+</section>

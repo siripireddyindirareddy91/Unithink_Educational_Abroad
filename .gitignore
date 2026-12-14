@@ -11,4 +11,13 @@ __pycache__/
 .DS_Store
 Thumbs.db
 backend/.qa-credentials.json
+qa/resume-fixtures/
 
+
+qa/college-data-import.sql
+qa/college-region-import.sql
+
+qa/recommendation-rules-import.sql
+
+qa/college-details-import.sql
+backend/college-details.live-test.cjs

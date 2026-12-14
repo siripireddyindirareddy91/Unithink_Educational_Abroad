@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-14T09:08:48.429Z",
+  "newPhase10CodeDeployed": false,
+  "results": [
+    {
+      "path": "/api/health",
+      "status": 200,
+      "configuration": {
+        "database": true,
+        "payments": false,
+        "emailNotifications": false,
+        "storage": true
+      }
+    },
+    {
+      "path": "/api/college-assistant",
+      "status": 401
+    },
+    {
+      "path": "/study-in-india/college-ai/assistant",
+      "status": 404
+    }
+  ]
+}

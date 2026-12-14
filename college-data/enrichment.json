@@ -1,0 +1,140 @@
+{
+  "Indian Institute of Technology Madras": {
+    "ownership": "government",
+    "website": "https://www.iitm.ac.in/",
+    "admission_url": "https://mtechadm.iitm.ac.in/",
+    "sources": {
+      "ownership": {
+        "title": "IIT Madras official library institutional history",
+        "url": "https://cenlib.iitm.ac.in/about-us",
+        "checked_on": "2026-12-14"
+      },
+      "website": {
+        "title": "IIT Madras undergraduate programmes",
+        "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+        "checked_on": "2026-12-14"
+      },
+      "admission_url": {
+        "title": "IIT Madras M.Tech admissions 2026",
+        "url": "https://mtechadm.iitm.ac.in/",
+        "checked_on": "2026-12-14"
+      }
+    },
+    "courses": [
+      {
+        "name": "B.Tech",
+        "level": "UG",
+        "specializations": [],
+        "source": {
+          "title": "IIT Madras undergraduate programmes",
+          "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+          "checked_on": "2026-12-14"
+        },
+        "exams": [
+          {
+            "name": "JEE Main / JEE Advanced",
+            "source": {
+              "title": "IIT Madras undergraduate programmes",
+              "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+              "checked_on": "2026-12-14"
+            }
+          }
+        ],
+        "eligibility": {
+          "text": "Admission through JEE Main and JEE Advanced; branch allocation and full eligibility must be checked in the official admission rules. This is not a complete eligibility determination.",
+          "source": {
+            "title": "IIT Madras undergraduate programmes",
+            "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+            "checked_on": "2026-12-14"
+          }
+        },
+        "fee": {
+          "amount": 100000,
+          "basis": "semester-tuition",
+          "academic_year": "2025-26",
+          "note": "Historical Jul–Nov 2025 base tuition for Indian nationals, before other charges; fee remissions/exemptions depend on category and income. Not the total cost or a current quotation.",
+          "source": {
+            "title": "IIT Madras fee circular, Jul–Nov 2025; Annexure I",
+            "url": "https://fees.iitm.ac.in/assets/circular/institute_fee_circular_jul_nov_2025.pdf",
+            "checked_on": "2026-12-14"
+          }
+        }
+      },
+      {
+        "name": "M.Tech",
+        "level": "PG",
+        "specializations": [
+          "Computer Science and Engineering"
+        ],
+        "source": {
+          "title": "IIT Madras M.Tech admissions 2026",
+          "url": "https://mtechadm.iitm.ac.in/",
+          "checked_on": "2026-12-14"
+        },
+        "fee": null,
+        "exams": [
+          {
+            "name": "GATE",
+            "source": {
+              "title": "IIT Madras M.Tech admissions 2026",
+              "url": "https://mtechadm.iitm.ac.in/",
+              "checked_on": "2026-12-14"
+            }
+          }
+        ],
+        "eligibility": {
+          "text": "2026 admission route uses qualifying GATE scores and eligible degrees; qualifying IIT B.Tech graduates with CGPA at least 8/10 may apply without GATE, subject to departmental rules. Consult the official programme/paper eligibility matrix.",
+          "source": {
+            "title": "IIT Madras M.Tech admissions 2026",
+            "url": "https://mtechadm.iitm.ac.in/",
+            "checked_on": "2026-12-14"
+          }
+        }
+      }
+    ],
+    "placements": [
+      {
+        "year": "2024-25",
+        "scope": "UG four-year programmes; institution-reported NIRF 2026 submission, not a 2026 ranking",
+        "median_annual_inr": 1778000,
+        "graduates": 781,
+        "placed": 631,
+        "source": {
+          "title": "IIT Madras submitted NIRF 2026 Engineering data, UG four-year cohort",
+          "url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Engineering_2026.pdf",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ]
+  },
+  "Vellore Institute of Technology": {
+    "ownership": "private",
+    "website": "https://vit.ac.in/",
+    "sources": {
+      "ownership": {
+        "title": "VIT mandatory disclosure: private institution",
+        "url": "https://vit.ac.in/mhrdugcaicte",
+        "checked_on": "2026-12-14"
+      },
+      "website": {
+        "title": "VIT mandatory disclosure",
+        "url": "https://vit.ac.in/mhrdugcaicte",
+        "checked_on": "2026-12-14"
+      }
+    },
+    "accreditations": [
+      {
+        "agency": "NAAC",
+        "grade": "A++",
+        "award_year": 2021,
+        "valid_until": null,
+        "note": "Historical fourth-cycle award reported in the 2024–25 annual report; current validity/renewal has not been verified.",
+        "source": {
+          "title": "VIT annual report 2024–25, page 5",
+          "url": "https://vit.ac.in/files/iqac/Annual-Report-2024-25/files/basic-html/page5.html",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ]
+  }
+}

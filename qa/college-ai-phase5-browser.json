@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "route": "/study-in-india/college-ai/recommendations",
+  "tests": [
+    "Synthetic QA sign-in",
+    "One actual sourced IIT Madras Additional Option / potentially eligible",
+    "Explicit point breakdown and admission-probability disclaimer",
+    "Historical/missing admission criteria, fees and dated placement/ranking sources",
+    "In-page comparison",
+    "Public shortlist save/remove",
+    "Private planning save and refresh restore",
+    "Planning test selection cleared",
+    "Preferred-state update regenerates zero matches",
+    "Final packaged output with latest backend: restored incomplete profile gives zero supported results",
+    "Missing qualification/year explained in withheld disclosure",
+    "Unique runtime IDs and no console errors"
+  ],
+  "responsiveCSSWidths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "horizontalOverflowFailures": 0,
+  "normalConsoleErrors": 0,
+  "originalSyntheticProfileRestored": true,
+  "externalApplicationsSubmitted": 0
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "college_id": "in-d81d1124d2ff7b26baeb",
+    "course_name": "B.Tech",
+    "course_level": "UG",
+    "rules": {
+      "source": {
+        "title": "IIT Madras undergraduate programmes",
+        "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+        "checked_on": "2026-12-14"
+      },
+      "admission_year": null,
+      "complete": false,
+      "current_cycle_verified": false,
+      "requirements": [
+        {
+          "path": "education.twelfth.qualification",
+          "op": "present",
+          "label": "12th qualification detail (profile readiness; not a verified grade cutoff)"
+        }
+      ],
+      "pending": [
+        "JEE Main / JEE Advanced qualification, board criteria and selected admission route need verification."
+      ],
+      "advisory_terms": [],
+      "valid_until": null
+    },
+    "published": true
+  },
+  {
+    "college_id": "in-d81d1124d2ff7b26baeb",
+    "course_name": "M.Tech",
+    "course_level": "PG",
+    "rules": {
+      "source": {
+        "title": "IIT Madras M.Tech admissions 2026",
+        "url": "https://mtechadm.iitm.ac.in/",
+        "checked_on": "2026-12-14"
+      },
+      "admission_year": 2026,
+      "complete": false,
+      "current_cycle_verified": false,
+      "requirements": [
+        {
+          "path": "education.undergraduate.qualification",
+          "op": "degree-family",
+          "values": [
+            "B.Tech",
+            "BTech",
+            "Bachelor of Technology",
+            "B.E.",
+            "BE",
+            "Bachelor of Engineering",
+            "B.Arch",
+            "Bachelor of Architecture"
+          ],
+          "label": "Qualifying undergraduate degree family"
+        }
+      ],
+      "pending": [
+        "Programme-specific qualifying discipline and entrance paper matrix needs verification.",
+        "Valid GATE score or independently checked IIT graduate exception needs verification."
+      ],
+      "advisory_terms": [
+        "python",
+        "programming",
+        "algorithm",
+        "software",
+        "data",
+        "computer",
+        "sql"
+      ],
+      "valid_until": null
+    },
+    "published": true
+  }
+]

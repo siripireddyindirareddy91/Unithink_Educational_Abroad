@@ -1,0 +1,80 @@
+{
+  "phase": 10,
+  "date": "2026-12-14",
+  "signIn": "existing synthetic account, actual Supabase auth",
+  "resume": {
+    "pdf": "parsed in browser",
+    "docx": "parsed in browser",
+    "explicitFields": 21,
+    "method": "labelled local fallback",
+    "filesSentToExternalAI": false
+  },
+  "profile": "reviewed, confirmed, saved privately",
+  "preferences": {
+    "course": "M.Tech",
+    "level": "PG",
+    "state": "tamil-nadu",
+    "cycle": "2027"
+  },
+  "recommendations": {
+    "count": 1,
+    "limit": 10,
+    "category": "Additional Options",
+    "eligibility": "Potentially eligible, current cycle unverified"
+  },
+  "stateDiscovery": {
+    "recordsShown": 5,
+    "matchedImported": 14
+  },
+  "details": {
+    "factSections": 24
+  },
+  "comparison": {
+    "rows": 14,
+    "recordCount": 1,
+    "limit": 5
+  },
+  "application": {
+    "selected": 1,
+    "drafts": 1,
+    "editableFields": 35,
+    "manualDetailsEntered": true,
+    "draftSaved": true,
+    "privatePDFUploaded": true,
+    "perCollegeReuseConsent": true,
+    "reviewChecklistCount": 6,
+    "productionConfirmSubmitDisabled": true,
+    "handoffOnly": true,
+    "providerReference": null
+  },
+  "sandboxSubmissions": "in-memory authorized test adapters: success, failure, unsupported, unknown, required verification/payment, duplicate guard; no real provider call",
+  "tracking": "one saved preparation record; no submitted date/reference; unconfirmed handoff explicit",
+  "assistant": {
+    "sixExamples": "passed",
+    "unsupportedRequests": "no disclosure",
+    "mode": "grounded-rule-based",
+    "externalAI": false,
+    "accountB": "no account A draft/profile disclosure"
+  },
+  "responsiveWidths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "pageOverflow": false,
+  "structuralAccessibility": {
+    "moduleRoutes": 11,
+    "h1PerPage": 1,
+    "duplicateIds": 0,
+    "unlabelledModuleControls": 0,
+    "keyboardTabToAsk": true,
+    "certification": false
+  },
+  "cleanup": "synthetic cloud documents/draft/activities/tracking removed; original profile/preferences/selections restored; second account unchanged",
+  "realCollegeSubmissions": 0
+}

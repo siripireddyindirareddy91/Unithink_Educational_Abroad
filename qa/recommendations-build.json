@@ -1,0 +1,7 @@
+{
+  "policies": 2,
+  "engineVersion": "1.0",
+  "maxResults": 10,
+  "maxApplicationSelections": 10,
+  "policySha256": "bca2c84df80324d893505ebd7a40ce238c7e115b5a04ab1fa286bb6edb39d0a0"
+}

@@ -15,7 +15,7 @@ function validLead(body){
 }
 function validUpload(body){const name=text(body.name||body.filename,160),mime=text(body.type||body.mime),size=Number(body.size);const ext=name.split('.').pop()?.toLowerCase();if(!Number.isInteger(size)||size<1||size>10485760||!({pdf:'application/pdf',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png'}[ext]===mime))fail(400,'Use a PDF, JPG or PNG file of 10 MB or less.');return {name,mime,size,ext};}
 function signatureValid(order,payment,signature,secret){if(!/^[a-f0-9]{64}$/i.test(signature||''))return false;const expected=crypto.createHmac('sha256',secret).update(`${order}|${payment}`).digest();return crypto.timingSafeEqual(expected,Buffer.from(signature,'hex'));}
-function createHandler({env=process.env,fetcher=fetch}={}){
+function createHandler({env=process.env,fetcher=fetch,applicationAdapters={}}={}){
  const url=env.SUPABASE_URL,key=env.SUPABASE_PUBLISHABLE_KEY;
  const buckets=new Map(); // Per-instance abuse protection; provider quotas/RLS remain authoritative.
  async function service(path,{token,method='GET',body,headers={},secret=false}={}){
@@ -60,6 +60,16 @@ function createHandler({env=process.env,fetcher=fetch}={}){
     try{const verified=await service('/auth/v1/user',{token});const active=await service('/rest/v1/rpc/session_is_active',{token,method:'POST',body:{}});if(!active)fail(401,'Your session has expired. Please sign in again.');return verified;}catch(error){if(error.status===401&&jar.ut_refresh){const session=await service('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:jar.ut_refresh}});token=session.access_token;res.setHeader('Set-Cookie',cookieHeaders(session,env.NODE_ENV!=='test'));const verified=await service('/auth/v1/user',{token});const active=await service('/rest/v1/rpc/session_is_active',{token,method:'POST',body:{}});if(!active)fail(401,'Your session has expired.');return verified;}throw error;}
    }
    const db=(table,query='',options={})=>service(`/rest/v1/${table}${query}`,{token,...options});
+   const applicationContext={pathname,method,req,user,db,service,bodyOf,env,send,fail,adapters:env.NODE_ENV==='test'?applicationAdapters:{},storage:(path,options={})=>service(path,{token,...options}),readObject:path=>fetcher(url+'/storage/v1/object/authenticated/college-application-documents/'+path,{headers:{apikey:key,Authorization:'Bearer '+token,Range:'bytes=0-15'},signal:AbortSignal.timeout(15000)})};
+   if(await require('./application-documents.cjs').handleDocuments(applicationContext))return;
+   if(await require('./application-review.cjs').handleReview(applicationContext))return;
+   if(await require('./college-assistant.cjs').handleAssistant({pathname,method,req,user,bodyOf,db,service,send,fail}))return;
+   if(await require('./application-tracking.cjs').handleTracking({pathname,method,req,user,bodyOf,db,service,send,fail}))return;
+   if(await require('./applications.cjs').handleApplications({pathname,method,req,user,db,service,bodyOf,send,fail}))return;
+   if(await require('./college-details.cjs').handleDetails({pathname,method,req,service,send,fail}))return;
+   if(await require('./india-colleges.cjs').handleColleges({pathname,method,req,service,send,fail}))return;
+   if(await require('./recommendations.cjs').handleRecommendations({pathname,method,req,user,bodyOf,db,service,send,fail}))return;
+   if(await require('./college-profile.cjs').handleProfile({pathname,method,user,bodyOf,req,db,send,env,fetcher,fail}))return;
    if(pathname==='/api/auth/signup'&&method==='POST'){
     const b=await bodyOf(req);if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email||'')||typeof b.password!=='string'||b.password.length<12||b.password.length>128)fail(400,'Use a valid email and a password of 12–128 characters.');
     const data=await service('/auth/v1/signup',{method:'POST',body:{email:b.email.toLowerCase(),password:b.password,data:{name:text(b.name,120)}}});

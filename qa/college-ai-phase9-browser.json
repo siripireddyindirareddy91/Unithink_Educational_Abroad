@@ -1,0 +1,21 @@
+{
+ "phase":9,
+ "widths":[360,390,430,768,1024,1280,1440,1920],
+ "activeApplications":10,
+ "horizontalPageOverflow":false,
+ "editorWidthsTested":[360,768,1440],
+ "editorHorizontalOverflow":false,
+ "search":"passed: one college matched",
+ "statusFilter":"passed: nine Recommended cards, other status excluded",
+ "statusSort":"passed: Requested status order",
+ "manualUpdate":"attestation required; saved student-reported Offer Received and persisted on refresh",
+ "receiptView":"correctly showed no provider-confirmed receipt for student report",
+ "details":"all nine document categories and sourced historical IITM deadline shown",
+ "deadlineAlerts":"no alert for historical/cycle-mismatched deadline; future matched alert tested only in unit fixtures",
+ "archiveRestore":"passed; preserved manual status and notes",
+ "continueDraft":"correct public college hash opened the existing saved draft",
+ "accountB":{"active":0,"archived":0},
+ "liveBackend":"ten active records persisted, eleventh rejected, archive/restore capacity, stale revisions and anonymous/cross-account denial passed",
+ "cleanup":"eleven synthetic tracking records deleted through QA-scoped guarded cleanup; original synthetic profile/preferences/selection restored and temporary draft removed",
+ "realApplicationsSubmitted":0
+}

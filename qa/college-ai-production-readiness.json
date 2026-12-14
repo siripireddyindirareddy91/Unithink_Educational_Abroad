@@ -1,0 +1,41 @@
+{
+  "status": "NOT_PRODUCTION_READY",
+  "localBuild": "passed",
+  "combinedNodeTests": 155,
+  "failedTests": 0,
+  "skippedTests": 0,
+  "liveSyntheticEndToEnd": "passed",
+  "privateRLSAndStorage": "verified",
+  "newReleaseDeployed": false,
+  "existingDeploymentCreated": "2026-12-11",
+  "productionAssistantHTMLStatus": 404,
+  "productionHealthFlags": {
+    "databaseConfigured": true,
+    "storageConfigured": true,
+    "paymentsConfigured": false,
+    "emailConfigured": false
+  },
+  "productionCoreEnvironmentNamesPresent": [
+    "APP_URL",
+    "SUPABASE_URL",
+    "SUPABASE_PUBLISHABLE_KEY"
+  ],
+  "authorizedProductionCollegeAdapters": 0,
+  "generativeResumeAIConfigured": false,
+  "assistantMode": "grounded-rule-based",
+  "collegeCoverage": {
+    "published": 100,
+    "policies": 2,
+    "completePolicies": 0,
+    "currentCycleVerifiedPolicies": 0
+  },
+  "securityFinding": "Existing leaked-password protection disabled; not changed",
+  "remaining": [
+    "Authorized portal integration and official schemas unavailable",
+    "New release preview/deployment and actual packaged functions unverified",
+    "Current-cycle/abroad admissions evidence incomplete",
+    "Existing auth security warning unresolved",
+    "Production load and full accessibility certification not performed"
+  ],
+  "noDeploymentOrPush": true
+}

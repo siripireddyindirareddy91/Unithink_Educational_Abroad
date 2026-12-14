@@ -1,0 +1,3424 @@
+[
+  {
+    "id": "in-d81d1124d2ff7b26baeb",
+    "name": "Indian Institute of Technology Madras",
+    "city": "Chennai",
+    "region_id": "tamil-nadu",
+    "ownership": "government",
+    "website": "https://www.iitm.ac.in/",
+    "admission_url": "https://mtechadm.iitm.ac.in/",
+    "courses": [
+      {
+        "name": "B.Tech",
+        "level": "UG",
+        "specializations": [],
+        "source": {
+          "title": "IIT Madras undergraduate programmes",
+          "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+          "checked_on": "2026-12-14"
+        },
+        "exams": [
+          {
+            "name": "JEE Main / JEE Advanced",
+            "source": {
+              "title": "IIT Madras undergraduate programmes",
+              "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+              "checked_on": "2026-12-14"
+            }
+          }
+        ],
+        "eligibility": {
+          "text": "Admission through JEE Main and JEE Advanced; branch allocation and full eligibility must be checked in the official admission rules. This is not a complete eligibility determination.",
+          "source": {
+            "title": "IIT Madras undergraduate programmes",
+            "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+            "checked_on": "2026-12-14"
+          }
+        },
+        "fee": {
+          "amount": 100000,
+          "basis": "semester-tuition",
+          "academic_year": "2025-26",
+          "note": "Historical Jul–Nov 2025 base tuition for Indian nationals, before other charges; fee remissions/exemptions depend on category and income. Not the total cost or a current quotation.",
+          "source": {
+            "title": "IIT Madras fee circular, Jul–Nov 2025; Annexure I",
+            "url": "https://fees.iitm.ac.in/assets/circular/institute_fee_circular_jul_nov_2025.pdf",
+            "checked_on": "2026-12-14"
+          }
+        }
+      },
+      {
+        "name": "M.Tech",
+        "level": "PG",
+        "specializations": [
+          "Computer Science and Engineering"
+        ],
+        "source": {
+          "title": "IIT Madras M.Tech admissions 2026",
+          "url": "https://mtechadm.iitm.ac.in/",
+          "checked_on": "2026-12-14"
+        },
+        "fee": null,
+        "exams": [
+          {
+            "name": "GATE",
+            "source": {
+              "title": "IIT Madras M.Tech admissions 2026",
+              "url": "https://mtechadm.iitm.ac.in/",
+              "checked_on": "2026-12-14"
+            }
+          }
+        ],
+        "eligibility": {
+          "text": "2026 admission route uses qualifying GATE scores and eligible degrees; qualifying IIT B.Tech graduates with CGPA at least 8/10 may apply without GATE, subject to departmental rules. Consult the official programme/paper eligibility matrix.",
+          "source": {
+            "title": "IIT Madras M.Tech admissions 2026",
+            "url": "https://mtechadm.iitm.ac.in/",
+            "checked_on": "2026-12-14"
+          }
+        }
+      }
+    ],
+    "accreditations": [],
+    "placements": [
+      {
+        "year": "2024-25",
+        "scope": "UG four-year programmes; institution-reported NIRF 2026 submission, not a 2026 ranking",
+        "median_annual_inr": 1778000,
+        "graduates": 781,
+        "placed": 631,
+        "source": {
+          "title": "IIT Madras submitted NIRF 2026 Engineering data, UG four-year cohort",
+          "url": "https://www.iitm.ac.in/sites/default/files/NIRF/NIRF_Engineering_2026.pdf",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      },
+      "ownership": {
+        "title": "IIT Madras official library institutional history",
+        "url": "https://cenlib.iitm.ac.in/about-us",
+        "checked_on": "2026-12-14"
+      },
+      "website": {
+        "title": "IIT Madras undergraduate programmes",
+        "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+        "checked_on": "2026-12-14"
+      },
+      "admission_url": {
+        "title": "IIT Madras M.Tech admissions 2026",
+        "url": "https://mtechadm.iitm.ac.in/",
+        "checked_on": "2026-12-14"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 1,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-040e4f9dfc5a9536f2ef",
+    "name": "Indian Institute of Technology Delhi",
+    "city": "New Delhi",
+    "region_id": "delhi",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 2,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-058533000a7c6602e60e",
+    "name": "Indian Institute of Technology Bombay",
+    "city": "Mumbai",
+    "region_id": "maharashtra",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 3,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-8479afd8060dbde5c25f",
+    "name": "Indian Institute of Technology Kanpur",
+    "city": "Kanpur",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 4,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-a8a406c3756fb33ff179",
+    "name": "Indian Institute of Technology Kharagpur",
+    "city": "Kharagpur",
+    "region_id": "west-bengal",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 5,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-8fcba5521f5fad0c91c2",
+    "name": "Indian Institute of Technology Roorkee",
+    "city": "Roorkee",
+    "region_id": "uttarakhand",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 6,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-2da9918b27928d8bfaa5",
+    "name": "Indian Institute of Technology Hyderabad",
+    "city": "Hyderabad",
+    "region_id": "telangana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 7,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-fb723fb61b362a5735e1",
+    "name": "Indian Institute of Technology Guwahati",
+    "city": "Guwahati",
+    "region_id": "assam",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 8,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-445fa0f9e6d858275543",
+    "name": "National Institute of Technology Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 9,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-d4e0ded728601704bcb7",
+    "name": "Indian Institute of Technology (Banaras Hindu University) Varanasi",
+    "city": "Varanasi",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 10,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-7a305e4435ee4f3e2483",
+    "name": "Birla Institute of Technology & Science -Pilani",
+    "city": "Pilani",
+    "region_id": "rajasthan",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 11,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ef406fee0344fa0e5d75",
+    "name": "Indian Institute of Technology Indore",
+    "city": "Indore",
+    "region_id": "madhya-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 12,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-cf7be4954c3aea5df3a2",
+    "name": "National Institute of Technology Rourkela",
+    "city": "Rourkela",
+    "region_id": "odisha",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 13,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-bbce9be0ea1e3a14c9bd",
+    "name": "S.R.M. Institute of Science and Technology",
+    "city": "Chennai",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 14,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-1e6c1996e39ad7d0e18c",
+    "name": "Indian Institute of Technology (Indian School of Mines)",
+    "city": "Dhanbad",
+    "region_id": "jharkhand",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 15,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9b48b9f9dbd0efdf4903",
+    "name": "Vellore Institute of Technology",
+    "city": "Vellore",
+    "region_id": "tamil-nadu",
+    "ownership": "private",
+    "website": "https://vit.ac.in/",
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [
+      {
+        "agency": "NAAC",
+        "grade": "A++",
+        "award_year": 2021,
+        "valid_until": null,
+        "note": "Historical fourth-cycle award reported in the 2024–25 annual report; current validity/renewal has not been verified.",
+        "source": {
+          "title": "VIT annual report 2024–25, page 5",
+          "url": "https://vit.ac.in/files/iqac/Annual-Report-2024-25/files/basic-html/page5.html",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      },
+      "ownership": {
+        "title": "VIT mandatory disclosure: private institution",
+        "url": "https://vit.ac.in/mhrdugcaicte",
+        "checked_on": "2026-12-14"
+      },
+      "website": {
+        "title": "VIT mandatory disclosure",
+        "url": "https://vit.ac.in/mhrdugcaicte",
+        "checked_on": "2026-12-14"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 16,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ed4ea7fe171a62df60e7",
+    "name": "National Institute of Technology Karnataka",
+    "city": "Surathkal",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 17,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-13525d86dbc7d203ecc9",
+    "name": "Jadavpur University",
+    "city": "Kolkata",
+    "region_id": "west-bengal",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 18,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9afa31ca16322b1b29ea",
+    "name": "Indian Institute of Technology Patna",
+    "city": "Patna",
+    "region_id": "bihar",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 19,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-7e43730dade687db3daf",
+    "name": "Anna University",
+    "city": "Chennai",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 20,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-1c092d52b2169adc2a45",
+    "name": "National Institute of Technology Calicut",
+    "city": "Kozhikode",
+    "region_id": "kerala",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 21,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-5dbada6c294bf9523491",
+    "name": "Siksha `O` Anusandhan",
+    "city": "Bhubaneswar",
+    "region_id": "odisha",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 22,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-a3b234cbc02d2d0dfcac",
+    "name": "Amrita Vishwa Vidyapeetham",
+    "city": "Coimbatore",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 23,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ef1e296a7c3ac02452ec",
+    "name": "Jamia Millia Islamia-New Delhi",
+    "city": "New Delhi",
+    "region_id": "delhi",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 24,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9b419160f2df153cc2b3",
+    "name": "Indian Institute of Technology Gandhinagar",
+    "city": "Gandhinagar",
+    "region_id": "gujarat",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 25,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-3759b06748f33502a318",
+    "name": "Indian Institute of Technology Mandi",
+    "city": "Mandi",
+    "region_id": "himachal-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 26,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-07573b6b18ef56c46cdc",
+    "name": "Indian Institute of Technology Jodhpur",
+    "city": "Jodhpur",
+    "region_id": "rajasthan",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 27,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-880e0a83c39b684e26e6",
+    "name": "National Institute of Technology Warangal",
+    "city": "Warangal",
+    "region_id": "telangana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 28,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-8c444897fce5bf55b1e5",
+    "name": "Thapar Institute of Engineering and Technology (Deemed-to-be-University)",
+    "city": "Patiala",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 29,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-317814396f4a9056d48f",
+    "name": "Delhi Technological University",
+    "city": "New Delhi",
+    "region_id": "delhi",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 30,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-af6c9e1733315e921bea",
+    "name": "Chandigarh University",
+    "city": "Mohali",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 31,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-e468f6b8c25433ce67a9",
+    "name": "Indian Institute of Technology Ropar",
+    "city": "Rupnagar",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 32,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-3aa447ca8e06c60b23c9",
+    "name": "Kalasalingam Academy of Research and Education",
+    "city": "Krishnan Koil",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 33,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-61cdafe18e75f605cbe9",
+    "name": "Aligarh Muslim University",
+    "city": "Aligarh",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 34,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9cc5d4462826d4aee942",
+    "name": "Koneru Lakshmaiah Education Foundation University (K L College of Engineering)",
+    "city": "Vaddeswaram",
+    "region_id": "andhra-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 35,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-d05eb9fc9db3ee47dfaf",
+    "name": "Kalinga Institute of Industrial Technology",
+    "city": "Bhubaneswar",
+    "region_id": "odisha",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 36,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-4c3bd56b908add7684f4",
+    "name": "Amity University",
+    "city": "Gautam Budh Nagar",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 37,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-a9def9e89058bd24e8b4",
+    "name": "International Institute of Information Technology Hyderabad",
+    "city": "Hyderabad",
+    "region_id": "telangana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 38,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-82d626bdf1b23b87a687",
+    "name": "Indian Institute of Technology Bhubaneswar",
+    "city": "Bhubaneswar",
+    "region_id": "odisha",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 39,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-96cd04148f8a737434a2",
+    "name": "Shanmugha Arts Science Technology & Research Academy",
+    "city": "Thanjavur",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 40,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-293a6e1277492a851ae2",
+    "name": "Institute of Chemical Technology",
+    "city": "Mumbai",
+    "region_id": "maharashtra",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 41,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-7b4ca3ee3a355e0be283",
+    "name": "Malaviya National Institute of Technology Jaipur",
+    "city": "Jaipur",
+    "region_id": "rajasthan",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 42,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-0a35feb6e6a36a791513",
+    "name": "UPES",
+    "city": "Dehradun",
+    "region_id": "uttarakhand",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 43,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-374c482cf7ba296bd290",
+    "name": "Visvesvaraya National Institute of Technology, Nagpur",
+    "city": "Nagpur",
+    "region_id": "maharashtra",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 44,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ca849bd31740c2b7fa30",
+    "name": "Saveetha Institute of Medical and Technical Sciences",
+    "city": "Chennai",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 45,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-c1ae8c048e76378a8a4e",
+    "name": "Symbiosis International",
+    "city": "Pune",
+    "region_id": "maharashtra",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 46,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ff84e1e86ce7fff12bf2",
+    "name": "Sri Sivasubramaniya Nadar College of Engineering",
+    "city": "Kalavakkam",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 47,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-227c28ba7c854677d203",
+    "name": "Lovely Professional University",
+    "city": "Phagwara",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 48,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-fde18b18e798f719868f",
+    "name": "National Institute of Technology Durgapur",
+    "city": "Durgapur",
+    "region_id": "west-bengal",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 49,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ace2a74365ed2778e51d",
+    "name": "National Institute of Technology Silchar",
+    "city": "Silchar",
+    "region_id": "assam",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 50,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-f0f4776d800614674db7",
+    "name": "Birla Institute of Technology",
+    "city": "Ranchi",
+    "region_id": "jharkhand",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 51,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-0e08ce4cb1b27a35e4b9",
+    "name": "Graphic Era University",
+    "city": "Dehradun",
+    "region_id": "uttarakhand",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 52,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-fa7c8a29c07934d3203d",
+    "name": "National Institute of Technology Patna",
+    "city": "Patna",
+    "region_id": "bihar",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 53,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-b468021e8f7f54020096",
+    "name": "Indian Institute of Engineering Science and Technology, Shibpur",
+    "city": "Howrah",
+    "region_id": "west-bengal",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 54,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-e58e318fc07a10316321",
+    "name": "Dr. B R Ambedkar National Institute of Technology Jalandhar",
+    "city": "Jalandhar",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 55,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-458bf10bf7e0d4503438",
+    "name": "Indian Institute of Technology Jammu",
+    "city": "Jammu",
+    "region_id": "jammu-and-kashmir",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 56,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-fc3ea2f93323e738f32b",
+    "name": "Indian Institute of Technology, Tirupati",
+    "city": "TIRUPATI",
+    "region_id": "andhra-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 57,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-ee7312264f5ed07d434b",
+    "name": "Manipal University Jaipur",
+    "city": "Jaipur",
+    "region_id": "rajasthan",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 58,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-420f8d850b1147d780a2",
+    "name": "Manipal Institute of Technology",
+    "city": "Manipal",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 59,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9b47b9b4abfa64a1b401",
+    "name": "Madan Mohan Malaviya University of Technology",
+    "city": "Gorakhpur",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 60,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-2b7d4340b1f5a0958919",
+    "name": "Indian Institute of Space Science and Technology",
+    "city": "Thiruvananthapuram",
+    "region_id": "kerala",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 61,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-2058a3e4efa4f9262a32",
+    "name": "Motilal Nehru National Institute of Technology Allahabad",
+    "city": "Prayagraj",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 62,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-182f71c8e7544b4845ed",
+    "name": "IIIT-Delhi (Indraprastha Institute of Information Technology Delhi)",
+    "city": "New Delhi",
+    "region_id": "delhi",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 63,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-db95a65d2025ba31a01b",
+    "name": "Indian Institute of Technology Palakkad",
+    "city": "Palakkad",
+    "region_id": "kerala",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 64,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-3981817960b7cf111107",
+    "name": "National Institute of Technology Delhi",
+    "city": "Delhi",
+    "region_id": "delhi",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 65,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-0f21d2d9f7ff301e13a3",
+    "name": "Sardar Vallabhbhai National Institute of Technology",
+    "city": "Surat",
+    "region_id": "gujarat",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 66,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-4c9ab99deafd6eaa166b",
+    "name": "PSG College of Technology",
+    "city": "Coimbatore",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 67,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-648af90fd66b85d4df84",
+    "name": "Sathyabama Institute of Science and Technology",
+    "city": "Chennai",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 67,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-7878b3c83d222f7da66e",
+    "name": "International Institute of Information Technology Bangalore",
+    "city": "Bengaluru",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 69,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-4b28ec10b1f3293bc1c7",
+    "name": "Netaji Subhas University of Technology (NSUT)",
+    "city": "Delhi",
+    "region_id": "delhi",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 70,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-d8116b176d0bf2b8bcd3",
+    "name": "Banasthali Vidyapith",
+    "city": "Banasthali",
+    "region_id": "rajasthan",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 71,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-d761a884ca414aed9009",
+    "name": "Indian Institute of Technology Bhilai",
+    "city": "Durg",
+    "region_id": "chhattisgarh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 72,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-49012045c007a3b9c322",
+    "name": "National Institute of Technology Srinagar",
+    "city": "Srinagar",
+    "region_id": "jammu-and-kashmir",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 73,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-a04ef3f1353707cc5290",
+    "name": "University of Hyderabad",
+    "city": "Hyderabad",
+    "region_id": "telangana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 74,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-0a31335e15a70f30ff29",
+    "name": "M. S. Ramaiah Institute of Technology",
+    "city": "Bengaluru",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 75,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-8643f0338e327547c348",
+    "name": "Christ University",
+    "city": "Bengaluru",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 76,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-80b4f47335176a9cc701",
+    "name": "Indian Institute of Technology Dharwad",
+    "city": "Dharwad",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 77,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-601b753a1e2a5ac471db",
+    "name": "Rajiv Gandhi Institute of Petroleum Technology",
+    "city": "Amethi",
+    "region_id": "uttar-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 78,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-25534b23a54b96ec2a5f",
+    "name": "Sant Longowal Institute of Engineering & Technology",
+    "city": "Longowal",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 79,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-b3100dd623aff8843704",
+    "name": "Vignan's Foundation for Science, Technology and Research",
+    "city": "Guntur",
+    "region_id": "andhra-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 80,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-eb35a61bcde48bdc30cf",
+    "name": "Maulana Azad National Institute of Technology Bhopal",
+    "city": "Bhopal",
+    "region_id": "madhya-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 81,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-95e3198128d02f846aa0",
+    "name": "National Institute of Technology Jamshedpur",
+    "city": "Jamshedpur",
+    "region_id": "jharkhand",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 82,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9b3fc645ff3eb3c54288",
+    "name": "National Institute of Technology Meghalaya",
+    "city": "Shillong",
+    "region_id": "meghalaya",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 83,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-0d19a61846982a287d26",
+    "name": "Jain university,Bangalore",
+    "city": "Bengaluru",
+    "region_id": "karnataka",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 84,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-2b4887294e88419fc8df",
+    "name": "National Institute of Technology Kurukshetra",
+    "city": "Kurukshetra",
+    "region_id": "haryana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 85,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-440a10f630b40537a0c3",
+    "name": "National Institute of Technology, Raipur",
+    "city": "Raipur",
+    "region_id": "chhattisgarh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 86,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-af8bc7b8f17fda434678",
+    "name": "Vel Tech Rangarajan Dr. Sagunthala R & D Institute of Science and Technology",
+    "city": "Chennai",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 87,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-04ff2d5a3346c72badb1",
+    "name": "AU College of Engineering (A)",
+    "city": "Visakhapatnam",
+    "region_id": "andhra-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 88,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-75b41c419459c6863420",
+    "name": "Chitkara University",
+    "city": "Rajpura",
+    "region_id": "punjab",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 89,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-d33098187ed887728a99",
+    "name": "COEP Technological University",
+    "city": "Pune",
+    "region_id": "maharashtra",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 90,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-c8b23202d893ade781d1",
+    "name": "SR University",
+    "city": "Warangal",
+    "region_id": "telangana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 91,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-816c647b42da7ce1c59b",
+    "name": "Defence Institute of Advanced Technology",
+    "city": "Pune",
+    "region_id": "maharashtra",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 92,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-5624119097307dd1ff13",
+    "name": "Panjab University",
+    "city": "Chandigarh",
+    "region_id": "chandigarh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 93,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-2eb45afb55fde9e55acc",
+    "name": "Jawaharlal Nehru Technological University",
+    "city": "Hyderabad",
+    "region_id": "telangana",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 94,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-340def0eee3cc5a7dc1a",
+    "name": "C.V. Raman Global University, Odisha",
+    "city": "Bhubaneswar",
+    "region_id": "odisha",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 95,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-e47ed775a429d9d73f76",
+    "name": "Atal Bihari Vajpayee Indian Institute of Information Technology and Management",
+    "city": "Gwalior",
+    "region_id": "madhya-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 96,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-b1155f6005f796e3be71",
+    "name": "National Institute of Technology Hamirpur",
+    "city": "Hamirpur",
+    "region_id": "himachal-pradesh",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 97,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-6d347c919a7e9a4b60b4",
+    "name": "Pandit Deendayal Energy University",
+    "city": "Gandhinagar",
+    "region_id": "gujarat",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 98,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-c35cfd61d29ff786480c",
+    "name": "National Institute of Technology Puducherry",
+    "city": "Karaikal",
+    "region_id": "puducherry",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 99,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  },
+  {
+    "id": "in-9bf0ab6e75b4d0e50a8d",
+    "name": "Sri Krishna College of Engineering and Technology",
+    "city": "Coimbatore",
+    "region_id": "tamil-nadu",
+    "ownership": "unknown",
+    "website": null,
+    "admission_url": null,
+    "courses": [],
+    "accreditations": [],
+    "placements": [],
+    "sources": {
+      "identity": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    },
+    "checked_on": "2026-12-14",
+    "published": true,
+    "ranking": {
+      "category": "Engineering",
+      "year": 2025,
+      "rank": 100,
+      "source": {
+        "title": "NIRF 2025 official report — Engineering",
+        "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf",
+        "checked_on": "2026-12-14",
+        "section": "9.10"
+      }
+    }
+  }
+]

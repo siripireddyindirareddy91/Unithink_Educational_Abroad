@@ -1,0 +1,13 @@
+{
+ "phase":8,
+ "widths":[360,390,430,768,1024,1280,1440,1920],
+ "preview":{"fields":35,"documentCategories":9,"horizontalPageOverflow":false},
+ "confirmation":{"question":"Are you sure you want to submit your application to Indian Institute of Technology Madras?","sixChecklistItemsRequired":true,"missingFieldBlocksEvenWhenAllChecked":true,"unsupportedSubmitDisabled":true,"officialHandoffOnly":true,"dialogHorizontalOverflow":false},
+ "documents":{"browserUpload":"passed with synthetic PDF","privatePreview":"signed PDF preview frame created; actual signed file retrieval verified in live test","replacementWithoutConsent":"blocked","replacementWithConsent":"passed; all review confirmations reset","deleteDialogCancel":"passed; preserved file","dedicatedDocumentRoute":"passed","accountB":"zero visible files"},
+ "finalBuildSmoke":{"saveAsDraft":"passed, no external submission","missingEmail":"continuation stayed disabled with all six boxes checked","correction":"saved and reset review"},
+ "backend":"Actual private upload/signature/preview/physical deletion; consent/revoke/replacement; stale fingerprint; duplicate handoff; cross-account and anonymous denial passed",
+ "security":"Forged submitted event denied; cross-account signing/events denied; immutable document identity; bad PDF rejected and unusable",
+ "cleanup":"All Phase 8 synthetic storage files removed; original synthetic profile/preferences/selection restored; test draft and handoff events removed",
+ "console":"Pre-existing captured Clerk origin warning on /portal QA sign-in; no new application-review module error observed",
+ "realApplicationsSubmitted":0
+}

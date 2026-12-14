@@ -4,7 +4,14 @@
   "version": "1.0.0",
   "scripts": {
     "test:backend": "node --test backend/*.test.cjs",
-    "build": "python build.py"
+    "build": "python build.py",
+    "test:resume": "node --test resume-colleges/feature.test.mjs",
+    "test:college-data": "python college-data/checks.py",
+    "test:college-ai": "node --test college-ai/model.test.mjs college-ai/profile/parser.test.mjs college-ai/details/model.test.mjs college-ai/tracking/model.test.mjs",
+    "test:college-details": "node --test backend/college-details.test.cjs college-ai/details/model.test.mjs && python college-ai/details/checks.py",
+    "test:college-assistant": "node --test backend/college-assistant.test.cjs"
   },
-  "engines": { "node": "24.x" }
+  "engines": {
+    "node": "24.x"
+  }
 }

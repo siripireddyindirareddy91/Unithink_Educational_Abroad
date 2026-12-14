@@ -1,0 +1,105 @@
+[
+  {
+    "college_id": "in-d81d1124d2ff7b26baeb",
+    "details": {
+      "overview": {
+        "text": "IIT Madras was established by the Government of India as an Institute of National Importance. Course and admission information below retains the scope and year of its sources.",
+        "source": {
+          "title": "IIT Madras official library: institutional history",
+          "url": "https://cenlib.iitm.ac.in/about-us",
+          "checked_on": "2026-12-14"
+        }
+      },
+      "establishment": {
+        "year": 1959,
+        "source": {
+          "title": "IIT Madras official library: institutional history",
+          "url": "https://cenlib.iitm.ac.in/about-us",
+          "checked_on": "2026-12-14"
+        }
+      },
+      "course_durations": [
+        {
+          "course_name": "B.Tech",
+          "level": "UG",
+          "text": "4 years",
+          "source": {
+            "title": "IIT Madras undergraduate programme information",
+            "url": "https://www.iitm.ac.in/academics/study-at-iitm/undergraduate-programmes",
+            "checked_on": "2026-12-14"
+          }
+        },
+        {
+          "course_name": "M.Tech",
+          "level": "PG",
+          "text": "4 semesters",
+          "source": {
+            "title": "IIT Madras M.Tech / M.A. admission information, 2026 cycle",
+            "url": "https://mtechadm.iitm.ac.in/",
+            "checked_on": "2026-12-14"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "text": "The 2026 postgraduate admission page describes HTTA financial assistance for eligible Indian M.Tech students. Availability and conditions must be checked for the intended cycle; this is not a personal award decision.",
+          "source": {
+            "title": "IIT Madras M.Tech / M.A. admission information, 2026 cycle",
+            "url": "https://mtechadm.iitm.ac.in/",
+            "checked_on": "2026-12-14"
+          }
+        }
+      ],
+      "infrastructure": [
+        {
+          "text": "A central library and its services are documented on the official library website. The facilities have not been independently inspected.",
+          "source": {
+            "title": "IIT Madras official library: institutional history",
+            "url": "https://cenlib.iitm.ac.in/about-us",
+            "checked_on": "2026-12-14"
+          }
+        }
+      ],
+      "admission_procedure": {
+        "text": "For the documented 2026 M.Tech route, use the institute application process and the relevant GATE or IIT-graduate route. GATE-route candidates also register with COAP; COAP is an offer-acceptance system, not the institute application portal. Check current programme rules before applying.",
+        "source": {
+          "title": "IIT Madras M.Tech / M.A. admission information, 2026 cycle",
+          "url": "https://mtechadm.iitm.ac.in/",
+          "checked_on": "2026-12-14"
+        }
+      },
+      "important_dates": [
+        {
+          "label": "M.Tech / M.A. 2026 application portal opening",
+          "date": "2026-03-28",
+          "cycle": "2026",
+          "source": {
+            "title": "IIT Madras M.Tech / M.A. admission information, 2026 cycle",
+            "url": "https://mtechadm.iitm.ac.in/",
+            "checked_on": "2026-12-14"
+          }
+        },
+        {
+          "label": "M.Tech / M.A. 2026 application deadline",
+          "date": "2026-04-28",
+          "cycle": "2026",
+          "source": {
+            "title": "IIT Madras M.Tech / M.A. admission information, 2026 cycle",
+            "url": "https://mtechadm.iitm.ac.in/",
+            "checked_on": "2026-12-14"
+          }
+        }
+      ],
+      "contact": {
+        "scope": "Postgraduate admissions office for the documented 2026 cycle; not a general campus contact",
+        "email": "mtechadm@iitm.ac.in",
+        "phone": "044 22578200",
+        "source": {
+          "title": "IIT Madras M.Tech / M.A. admission information, 2026 cycle",
+          "url": "https://mtechadm.iitm.ac.in/",
+          "checked_on": "2026-12-14"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "phase": 7,
+  "widths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "profileFields": 35,
+  "fieldLabels": 35,
+  "pageHorizontalOverflow": false,
+  "invalidEmail": "rejected, unsaved values retained",
+  "consecutiveSaves": "passed two revisions",
+  "reloadPersistence": "passed",
+  "officialHandoff": "HTTPS IITM programme portal, no student values in URL; not opened/submitted",
+  "secondAccount": "zero drafts/fields, preparation disabled",
+  "console": "Existing captured Clerk origin warning occurred on /portal during QA sign-in; no new draft-module error observed",
+  "liveBackend": "creation, edit, reload, preserve edits on reprepare, stale revisions, anonymous and cross-account checks passed",
+  "databaseBoundary": "ten drafts accepted, eleventh rejected; cross-account PATCH/DELETE changed no rows; temporary boundary drafts cleaned",
+  "postBuild": "Passed inline field errors, correction/save, reprepare preserving saved edits",
+  "qaCleanup": "Original synthetic profile/preferences/selection restored; all temporary Phase 7 drafts removed"
+}

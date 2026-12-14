@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "method": "Local static preview; browser UI interactions and read-only layout measurements",
+  "newRoutes": 11,
+  "responsiveCSSWidths": [
+    360,
+    384,
+    390,
+    430,
+    432,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "horizontalOverflowFailures": 0,
+  "checks": [
+    "All 11 new routes at all listed widths",
+    "United Kingdom filter: 113 source records",
+    "Save University of Bristol in existing ut-shortlist contract",
+    "Compare saved record and remove QA selection; empty shortlist restored",
+    "Embedded resume: pasted synthetic engineering text; 966 existing rule-based matching records, 12 initially shown",
+    "Karnataka: five alphabetical directory records, explicitly not ranking",
+    "Unmatched query: empty state",
+    "Synthetic HTTP 503 directory failure: error and retry visible, retry retained honest error",
+    "New dashboard header contrast corrected; mobile workspace disclosure collapses",
+    "Explore browser error logs: none in normal workflow"
+  ],
+  "limits": [
+    "No production deployment or live account/payment/upload/submission tests",
+    "Resume parsing logic covered by existing unit suite; embedded UI exercised with pasted synthetic text, not a new binary file",
+    "Fault injection uses separate local port, not production configuration",
+    "Responsive measurements cover horizontal overflow; not a formal accessibility certification"
+  ]
+}

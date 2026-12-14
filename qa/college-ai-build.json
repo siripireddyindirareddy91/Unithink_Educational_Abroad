@@ -1,0 +1,65 @@
+{
+  "routes": [
+    "/study-in-india/college-ai",
+    "/study-in-india/college-ai/resume",
+    "/study-in-india/college-ai/states",
+    "/study-in-india/college-ai/recommendations",
+    "/study-in-india/college-ai/explore",
+    "/study-in-india/college-ai/compare",
+    "/study-in-india/college-ai/shortlist",
+    "/study-in-india/college-ai/applications/autofill",
+    "/study-in-india/college-ai/applications",
+    "/study-in-india/college-ai/documents",
+    "/study-in-india/college-ai/assistant"
+  ],
+  "entryRoutes": [
+    "/study-in-india",
+    "/study-abroad",
+    "/tools",
+    "/tools/resume-college-predictor"
+  ],
+  "records": 3948,
+  "sourceCounts": {
+    "india-map": 1458,
+    "abroad-map": 645,
+    "spreadsheet": 1845
+  },
+  "files": {
+    "college-ai/catalog.json": "38f33bc4fe8cf7bdeb559e3b390ac2d450b0fdd48881743738ecdb7366282352",
+    "college-ai/client.mjs": "7aac4c7abfef2958c61d7cfb17bb6054c55e4389258014ce1ff8c3c4b68d818c",
+    "college-ai/model.mjs": "db35a49dbbc407564c8902284ea53bd1c7a890466c0c43da1f7556434a50f5cc",
+    "college-ai/styles.css": "c43c25ee91961a2d6cd90ab648ac894d3c3e33cea37b4ab742414f77de7d8528",
+    "college-ai/applications/client.mjs": "0096c0bbcb863be4925a7f29892ddcfbe907ad08a9ac7373faefc62e2848aef2",
+    "college-ai/applications/review.css": "c88db0e4faab6411f094c854aa15942d8c34457055e222504b13d13844eae0a1",
+    "college-ai/applications/review.mjs": "08602d4f719c9b1d33bfd41a52ff291239373217a6308b747f2218897ff4ad6c",
+    "college-ai/applications/styles.css": "fcb523bc3cfd8ad0af5ca57221a4251a87eadc64e3a69104d96bd85b0b2ecfa6",
+    "college-ai/assistant/client.mjs": "daea5cd070d2160e98f2ef1c2871524a74c89383b476c7afa3601d8fd6d013c3",
+    "college-ai/assistant/styles.css": "163cc49d32af2fce5e8a7349758ff2d5ce5e3f92f45fb87b5ea2250d37e04b58",
+    "college-ai/details/client.mjs": "8578d4e4bee363db1eec74801a7904f8ca17c6719217ea76e61cf6594c10eb7a",
+    "college-ai/details/model.mjs": "c1aa5e98817697f45b5cbd1cd1412f6a7b2ae78e9669159e7eb0fd0b9f968512",
+    "college-ai/details/styles.css": "996c341aec589f1eba1ec4a102715639a58a41809d05e6b6c7b076d42f7d4300",
+    "college-ai/india/client.mjs": "1a129dd05d381c77fa4ffc1d4b36646d29fda1d84137454cc870cab003e181da",
+    "college-ai/india/styles.css": "ae8d87acbb0cfc3494ccb3ecd5c39b29abf9a35ae008b0881e24fcdd4515c208",
+    "college-ai/profile/client.mjs": "878b3a1e5272937df3f99a80f9719e58666178c042daa50ab581730e1527d7f2",
+    "college-ai/profile/parser.mjs": "1bc7d6e7714be781df54dd7e251b266cc9a7f24d458148aa1f41fafb8b41ff0c",
+    "college-ai/profile/styles.css": "8dd0a4fbe4867bf8b59f825b0f4627e9b02d8527c28887784f961bab3188c08b",
+    "college-ai/recommendations/client.mjs": "f218720b7836cbf8331c32332e0ae62d182a93500fdfe2e9af7c3cb43a3a0fe2",
+    "college-ai/recommendations/styles.css": "1f9acea589bed5c36343cddd1fff3eeb3a6fe11789f6da4af2b94a82f95eb029",
+    "college-ai/tracking/client.mjs": "4164063257cb5956219e462899b8c19d09e00350e74e766a51d7e23db4e124fa",
+    "college-ai/tracking/model.mjs": "8082c92403922ba97f6ff0f0e4e460c15a52ce876da33b7c4800794e4622c572",
+    "college-ai/tracking/styles.css": "9f0a2e44b9190216f9fdee9256b1be1e6c138306dc16604f4f5a2059154bc9b1"
+  },
+  "routeHashes": {
+    "/study-in-india/college-ai": "456e62ef71d1abe484cc569327249284845594a3986a3dd5e0dfd59ba69c964a",
+    "/study-in-india/college-ai/resume": "f513b75dd5cbdbb6beccb3872143ab3d18eba7a4d360f3c12ce12b3525ef90bb",
+    "/study-in-india/college-ai/states": "cbf8d04bcca54383c7af7d03183cc93d600f99e6f42bf9fdcc4be473cad7df5c",
+    "/study-in-india/college-ai/recommendations": "ba8113c7117de71e5ea64b99a7cb9f2918edab3ae77e9ce40a02dbc6f3a413be",
+    "/study-in-india/college-ai/explore": "a70fad03ce643d629d90f69795d1c8b7cb3c673c0430cd1a3ba3191c02bdc47e",
+    "/study-in-india/college-ai/compare": "2aa1d50248b13f4f6c5e811116f2b611ead239d7e4bebb9e25c323b348b2d386",
+    "/study-in-india/college-ai/shortlist": "9babcb7504e8a0fe03c18a837f596c8a11ca623e34cd0623e309ed3a94c3efa3",
+    "/study-in-india/college-ai/applications/autofill": "ec5af8e72de3cc3c636312f34a8bbcb16113d3d851a0c3624af028aab6507fcc",
+    "/study-in-india/college-ai/applications": "1de7c13f7c56e0eb11647b7bb70b0956aa03843c755bd288b39d2218d4e8d1c1",
+    "/study-in-india/college-ai/documents": "a1d61a499056b0c1783c33f4c6a535dcde76fec22b5169c926020548b92ecb41",
+    "/study-in-india/college-ai/assistant": "700618ceee86c06b48e7ac6786a8465535000c74a5b26bb5f99e9177db496eb9"
+  }
+}

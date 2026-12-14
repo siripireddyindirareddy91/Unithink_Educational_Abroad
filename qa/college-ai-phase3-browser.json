@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "route": "/study-in-india/college-ai/resume",
+  "fields": 31,
+  "syntheticFixtures": [
+    "PDF",
+    "compressed DOCX",
+    "damaged PDF",
+    "empty PDF",
+    "oversized DOCX",
+    "invalid extension",
+    "image-only PDF",
+    "11-page PDF"
+  ],
+  "uiChecks": [
+    "Explicit year and CGPA scale extraction",
+    "Ambiguous names highlighted",
+    "User corrections highlighted",
+    "Overwrite protection",
+    "Authenticated save",
+    "Refresh and explicit load",
+    "AI unavailable state",
+    "Final build profile reload",
+    "Unique runtime element IDs",
+    "Cross-tab account switch locks Save/Load",
+    "Repeated access checks cannot bypass account lock",
+    "Clear releases draft without deleting database profile"
+  ],
+  "widths": [
+    360,
+    390,
+    430,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "horizontalOverflowFailures": 0,
+  "normalConsoleErrors": 0,
+  "nativeDesktopDragGestureAutomated": false
+}

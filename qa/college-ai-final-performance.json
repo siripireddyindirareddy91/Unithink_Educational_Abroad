@@ -1,0 +1,67 @@
+{
+  "method": "Three sequential samples per endpoint, local Node handler and actual Supabase network; not a production load test or SLA.",
+  "endpoints": [
+    {
+      "path": "/api/college-profile",
+      "samplesMs": [
+        181,
+        164,
+        158
+      ],
+      "meanMs": 168,
+      "maxMs": 181
+    },
+    {
+      "path": "/api/india-colleges?state=tamil-nadu",
+      "samplesMs": [
+        57,
+        54,
+        87
+      ],
+      "meanMs": 66,
+      "maxMs": 87
+    },
+    {
+      "path": "/api/college-recommendations",
+      "samplesMs": [
+        533,
+        412,
+        488
+      ],
+      "meanMs": 478,
+      "maxMs": 533
+    },
+    {
+      "path": "/api/college-application-drafts",
+      "samplesMs": [
+        190,
+        156,
+        175
+      ],
+      "meanMs": 174,
+      "maxMs": 190
+    },
+    {
+      "path": "/api/college-application-tracker",
+      "samplesMs": [
+        615,
+        407,
+        393
+      ],
+      "meanMs": 472,
+      "maxMs": 615
+    },
+    {
+      "path": "/api/college-assistant",
+      "samplesMs": [
+        148,
+        133,
+        146
+      ],
+      "meanMs": 142,
+      "maxMs": 148
+    }
+  ],
+  "assistantClientBytes": 3795,
+  "assistantCSSBytes": 562
+}

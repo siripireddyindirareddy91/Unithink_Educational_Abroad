@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {filterDestinations,compareSelection} from './discovery.mjs';
+test('destination search is case-insensitive and does not change source records',()=>{const rows=[{slug:'uk',name:'United Kingdom'},{slug:'canada',name:'Canada'}];assert.deepEqual(filterDestinations(rows,' CAN '),[rows[1]]);assert.equal(filterDestinations(rows,'missing').length,0);assert.equal(rows.length,2)});
+test('comparison adds, removes and enforces a three-country limit',()=>{assert.deepEqual(compareSelection(['uk'],'canada'),['uk','canada']);assert.deepEqual(compareSelection(['uk','canada'],'uk'),['canada']);assert.throws(()=>compareSelection(['uk','canada','germany'],'ireland'));});

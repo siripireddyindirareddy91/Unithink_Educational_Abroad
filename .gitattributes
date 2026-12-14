@@ -11,3 +11,12 @@ visual-updates/compositions.css -text
 dist/visual-updates/compositions.css -text
 visual-updates/folios.css -text
 dist/visual-updates/folios.css -text
+resume-colleges/** -text
+dist/resume-colleges/** -text
+college-ai/** -text
+dist/college-ai/** -text
+dist/study-in-india/college-ai/** -text
+college-data/** -text
+visual-updates/discovery* -text
+dist/visual-updates/discovery* -text
+dist/visual-updates/destinations.json -text

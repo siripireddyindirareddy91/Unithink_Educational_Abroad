@@ -1,0 +1,15 @@
+{
+  "records": 100,
+  "regions": 36,
+  "states": 28,
+  "unionTerritories": 8,
+  "year": 2025,
+  "category": "Engineering",
+  "fieldsNotInferred": true,
+  "files": {
+    "regions.json": "1237674bbc04f769313f4850e58b874b98669487bbfb813c6922c97967c83a61",
+    "colleges.json": "29ace48bbf22438095ae8dff122f9e4605e0b186f2783442a01b8f1b8710e41d",
+    "enrichment.json": "5e99599310e458b20d23ef98b99d57bf850e8d5071e49f8733233e1d36aa56d8",
+    "sources/nirf-2025-engineering-excerpt.html": "e31a58533ef390fa5c5020d275762795de848b189b25907839a9cbcdc9015ddd"
+  }
+}
