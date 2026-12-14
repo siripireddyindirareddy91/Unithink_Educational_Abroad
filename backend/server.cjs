@@ -17,11 +17,12 @@ function validUpload(body){const name=text(body.name||body.filename,160),mime=te
 function signatureValid(order,payment,signature,secret){if(!/^[a-f0-9]{64}$/i.test(signature||''))return false;const expected=crypto.createHmac('sha256',secret).update(`${order}|${payment}`).digest();return crypto.timingSafeEqual(expected,Buffer.from(signature,'hex'));}
 function createHandler({env=process.env,fetcher=fetch,applicationAdapters={}}={}){
  const url=env.SUPABASE_URL,key=env.SUPABASE_PUBLISHABLE_KEY;
+ const passwordAuth=require('./password-auth.cjs').createPasswordAuth({env,fetcher,fail});
  const buckets=new Map(); // Per-instance abuse protection; provider quotas/RLS remain authoritative.
  async function service(path,{token,method='GET',body,headers={},secret=false}={}){
   if(!url||!key)fail(503,'Account services are not configured yet.');
   const apiKey=secret?env.SUPABASE_SECRET_KEY:key;if(!apiKey)fail(503,'Payment verification storage is not configured yet.');
-  const response=await fetcher(url+path,{method,headers:{apikey:apiKey,...(token?{Authorization:`Bearer ${token}`}:secret&&apiKey.split('.').length===3?{Authorization:`Bearer ${apiKey}`}:{ }),'Content-Type':'application/json',...headers},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
+  const response=passwordAuth.enabled&&path.startsWith('/storage/v1/')?await passwordAuth.storageRaw(path,{token,method,body}):await fetcher(url+path,{method,headers:{apikey:apiKey,...(token?(passwordAuth.enabled&&!secret?{'x-unithink-session':token}:{Authorization:`Bearer ${token}`}):secret&&apiKey.split('.').length===3?{Authorization:`Bearer ${apiKey}`}:{ }),'Content-Type':'application/json',...headers},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(15000)});
   const data=await response.json().catch(()=>null);
   if(!response.ok){if(path.startsWith('/auth/v1/token')&&response.status===400)fail(401,'Email or password could not be verified.');if(response.status===401||response.status===403)fail(response.status,'Sign in with an account that has access to this resource.');fail(response.status===429?429:502,response.status===429?'Too many requests. Please try again later.':'The service could not complete this request. Please try again.');}
   return data;
@@ -54,13 +55,17 @@ function createHandler({env=process.env,fetcher=fetch,applicationAdapters={}}={}
     return send(200,{ok:true});
    }
    let jar=cookies(req),token=jar.ut_access||req.headers.authorization?.replace(/^Bearer /,'');
+   if(await passwordAuth.handle({pathname,method,req,res,token,bodyOf,send}))return;
+   let ownUser=null;
    async function user(){
+    passwordAuth.assertConfigured();
+    if(passwordAuth.enabled)return ownUser||=(await passwordAuth.user(token));
     if(!token&&jar.ut_refresh){const session=await service('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:jar.ut_refresh}});token=session.access_token;res.setHeader('Set-Cookie',cookieHeaders(session,env.NODE_ENV!=='test'));}
     if(!token)fail(401,'Please sign in to continue.');
     try{const verified=await service('/auth/v1/user',{token});const active=await service('/rest/v1/rpc/session_is_active',{token,method:'POST',body:{}});if(!active)fail(401,'Your session has expired. Please sign in again.');return verified;}catch(error){if(error.status===401&&jar.ut_refresh){const session=await service('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:jar.ut_refresh}});token=session.access_token;res.setHeader('Set-Cookie',cookieHeaders(session,env.NODE_ENV!=='test'));const verified=await service('/auth/v1/user',{token});const active=await service('/rest/v1/rpc/session_is_active',{token,method:'POST',body:{}});if(!active)fail(401,'Your session has expired.');return verified;}throw error;}
    }
    const db=(table,query='',options={})=>service(`/rest/v1/${table}${query}`,{token,...options});
-   const applicationContext={pathname,method,req,user,db,service,bodyOf,env,send,fail,adapters:env.NODE_ENV==='test'?applicationAdapters:{},storage:(path,options={})=>service(path,{token,...options}),readObject:path=>fetcher(url+'/storage/v1/object/authenticated/college-application-documents/'+path,{headers:{apikey:key,Authorization:'Bearer '+token,Range:'bytes=0-15'},signal:AbortSignal.timeout(15000)})};
+   const applicationContext={pathname,method,req,user,db,service,bodyOf,env,send,fail,adapters:env.NODE_ENV==='test'?applicationAdapters:{},storage:(path,options={})=>service(path,{token,...options}),readObject:path=>passwordAuth.enabled?passwordAuth.storageRaw('/storage/v1/object/authenticated/college-application-documents/'+path,{token}):fetcher(url+'/storage/v1/object/authenticated/college-application-documents/'+path,{headers:{apikey:key,Authorization:'Bearer '+token,Range:'bytes=0-15'},signal:AbortSignal.timeout(15000)})};
    if(await require('./application-documents.cjs').handleDocuments(applicationContext))return;
    if(await require('./application-review.cjs').handleReview(applicationContext))return;
    if(await require('./college-assistant.cjs').handleAssistant({pathname,method,req,user,bodyOf,db,service,send,fail}))return;
@@ -146,7 +151,7 @@ function createHandler({env=process.env,fetcher=fetch,applicationAdapters={}}={}
     if(b.action==='finish'){
      if(!/^[a-f0-9-]{36}$/.test(b.id||''))fail(400,'Invalid document.');const rows=await db('documents',`?id=eq.${b.id}&user_id=eq.${u.id}`);if(!rows.length)fail(404,'Document not found.');
      const doc=rows[0];const info=await service('/storage/v1/object/info/student-documents/'+doc.path,{token});if(Number(info.size??info.metadata?.size)!==doc.size)fail(400,'The uploaded file size does not match.');
-     const content=await fetcher(url+'/storage/v1/object/authenticated/student-documents/'+doc.path,{headers:{apikey:key,Authorization:'Bearer '+token,Range:'bytes=0-15'},signal:AbortSignal.timeout(15000)});
+     const content=passwordAuth.enabled?await passwordAuth.storageRaw('/storage/v1/object/authenticated/student-documents/'+doc.path,{token}):await fetcher(url+'/storage/v1/object/authenticated/student-documents/'+doc.path,{headers:{apikey:key,Authorization:'Bearer '+token,Range:'bytes=0-15'},signal:AbortSignal.timeout(15000)});
      if(!content.ok)fail(400,'The uploaded file could not be checked.');const bytes=Buffer.from(await content.arrayBuffer());
      const type=bytes.subarray(0,5).toString()==='%PDF-'?'application/pdf':bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))?'image/png':bytes[0]===255&&bytes[1]===216&&bytes[2]===255?'image/jpeg':null;
      if(type!==doc.mime)fail(400,'The file contents do not match its declared type.');

@@ -1,0 +1,11 @@
+/* LOCAL UI FIXTURE ONLY. Never creates accounts or authenticates anyone. */
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path');const root=path.resolve(__dirname,'../dist');
+http.createServer(async(req,res)=>{
+ res.setHeader('Cache-Control','no-store');
+ if(req.url.startsWith('/api/')){res.setHeader('Content-Type','application/json');let raw='';for await(const b of req)raw+=b;let data={};try{data=raw?JSON.parse(raw):{};}catch{}let result={user:null},code=200;
+ if(req.url==='/api/auth/options')result={method:'email-password',emailConfirmationRequired:false,recoveryAvailable:false};
+ else if(req.url==='/api/auth/signup'){if(data.email==='synthetic-ui@example.test'&&data.name?.length>=2&&data.password?.length>=12){code=201;result={ok:true,requiresSignIn:true,confirmationRequired:false,message:'UI fixture: account-created response. No real account was created. Sign-in form should now be shown.'};}else{code=400;result={error:'Use the synthetic fixture identity.'};}}
+ else if(req.url==='/api/auth/login'){code=401;result={error:'UI fixture: sign-in failure, no real authentication attempted.'};}
+ res.statusCode=code;return res.end(JSON.stringify(result));}
+ const url=new URL(req.url,'http://local'),target=path.resolve(root,'.'+url.pathname);if(!target.startsWith(root+path.sep)){res.statusCode=403;return res.end();}let file=url.pathname==='/backend/client.js'?path.resolve(__dirname,'../backend/client.js'):target;if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');if(!fs.existsSync(file)){res.statusCode=404;return res.end();}res.setHeader('Content-Type',file.endsWith('.html')?'text/html':file.endsWith('.css')?'text/css':file.endsWith('.js')||file.endsWith('.mjs')?'text/javascript':'application/octet-stream');let body=fs.readFileSync(file);if(file.endsWith('.html')){let html=body.toString();if(!html.includes('src="/backend/client.js"'))html=html.replace('</head>','<script src="/backend/client.js"></script><link rel="stylesheet" href="/backend/client.css"></head>');body=Buffer.from(html.replace('<main','<aside style="padding:20px;background:#fff1ce">LOCAL UI FIXTURE — no accounts created and no real sign-in.</aside><main'));}res.end(body);
+}).listen(4184,'127.0.0.1',()=>console.log('Local authentication UI fixture: http://127.0.0.1:4184/login'));

@@ -41,3 +41,4 @@ backend/application-tracking.live-test.cjs
 backend/college-ai-final.live-test.cjs
 
 backend/college-ai-final-performance.live-test.cjs
+qa/password-auth-ui-fixture.cjs
