@@ -1,0 +1,51 @@
+{
+  "/tools": {
+    "status": 200,
+    "collegeNav": true
+  },
+  "/study-in-india": {
+    "status": 200,
+    "collegeNav": true
+  },
+  "/study-abroad": {
+    "status": 200,
+    "collegeNav": true
+  },
+  "/study-in-india/college-ai": {
+    "status": 200,
+    "collegeNav": true
+  },
+  "meta": {
+    "status": 200,
+    "regions": 36
+  },
+  "colleges": {
+    "status": 200,
+    "count": 5
+  },
+  "anonymous": 401,
+  "login": 200,
+  "/api/college-profile": {
+    "status": 200
+  },
+  "/api/college-assistant": {
+    "status": 200
+  },
+  "/api/application-documents": {
+    "status": 200
+  },
+  "/api/college-application-drafts": {
+    "status": 200
+  },
+  "/api/college-application-tracker": {
+    "status": 200
+  },
+  "release": {
+    "url": "https://unithink-education-stitch.vercel.app",
+    "deployedCodeCommit": "955866a",
+    "browserIndiaSearch": "passed",
+    "browserAbroadImages": "12/12 loaded",
+    "browserAbroadComparison": "passed",
+    "routingAdapterChecks": "passed"
+  }
+}

@@ -22,4 +22,10 @@ Date: 14 December 2026
 Existing planner costs retain their original dates and are explicitly labelled estimates. Unsupported college submission portals use official-portal handoff; no external application submission or payment is fabricated. Payment credentials and administrator email remain deferred by the owner.
 
 ## Publication
-GitHub and Vercel publication verification will be recorded after the release completes.
+Published to https://unithink-education-stitch.vercel.app using code commit 955866a. GitHub main was updated successfully using the existing repository-owner credential.
+
+Production checks passed: public pages (200), metadata (36 regions), Tamil Nadu discovery (five records), synthetic sign-in (200), profile/assistant/documents/drafts/tracker reads (200), anonymous private profile denial (401). Browser confirmed five sourced college results and all twelve visible destination images/flags loaded; comparison works.
+
+Vercel build command length was fixed by moving the unchanged checks into npm run build:vercel. Production discovery exposed routing metadata entering query filters; both serverless entry points now normalize that metadata. Rewrite and catch-all adapter checks passed, followed by successful live search.
+
+Detailed production results: qa/navigation-discovery-production.json. No real application submissions or payments were performed.
