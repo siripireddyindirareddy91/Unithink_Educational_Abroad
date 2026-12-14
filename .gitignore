@@ -21,3 +21,4 @@ qa/recommendation-rules-import.sql
 
 qa/college-details-import.sql
 backend/college-details.live-test.cjs
+supabase/.temp/
