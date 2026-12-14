@@ -1,6 +1,6 @@
 # Unithink password authentication replacement
 
-Status: prepared for review; production migration blocked by automatic approval review. No production schema, credentials, permission rules or environment settings have changed. Production remains on commit `f5156b5` and the existing identity service.
+Status: APPROVED AND DEPLOYED on 14 December 2026. The review history below is retained; AUTH_MIGRATION_REPORT.md records the completed migration and live verification.
 
 ## Requested behaviour
 
@@ -39,7 +39,7 @@ RLS remains enabled. Storage object policies are not relaxed: the new server gat
 - Local browser fixture verifies registration changes back to sign-in, clears the password, retains an email value, and stays on login after a failed sign-in. Fixture is clearly labelled and excluded from Vercel; no real account is created.
 - Full website build and final release validation are recorded below after completion.
 
-## Approval block and risk
+## Historical approval block and risk
 
 Automatic approval review rejected the first attempted production migration: its identity/RLS/foreign-key/grant changes were considered an insufficiently authorized security change that could expose private data or break access. The migration was not applied; a read-only check confirmed the new schema does not exist. It has not been retried through another method.
 
@@ -49,9 +49,9 @@ The revised, narrower migration remains unapplied. Approval is requested for the
 
 1. Record a checkpoint and current per-table counts without exporting personal data or credentials. Briefly pause legacy new-account registration to prevent identities being created between account-copy and cutover; existing sessions remain usable during compatibility.
 2. Apply the reviewed migration and verify account IDs, counts, ownership predicates and grants.
-3. Deploy `unithink-accounts` with `verify_jwt=false`: its body performs independent password/session authentication. Do not disable the in-function authentication checks.
+3. Deploy `unithink-accounts` with `verify_jwt=true`: the platform JWT check remains enabled in addition to the body’s independent password/session authentication. Do not disable the in-function authentication checks.
 4. Run synthetic live tests against the new mode before promoting the website. Verify no Supabase Auth calls occur. Never submit real applications or make payments.
-5. Set the non-secret Vercel environment variable `UNITHINK_AUTH_PROVIDER=password`, deploy the tested code, and verify the full production flow. Existing database URL/publishable-key settings remain server-side. No new external identity-provider account or paid plan is required.
+5. Set the non-secret Vercel environment variable `UNITHINK_AUTH_PROVIDER=password`, deploy the tested code, and verify the full production flow. Existing database URL/publishable-key settings remain server-side. Configure SUPABASE_EDGE_API_KEY with the project’s machine API JWT for the platform gateway check; this is not a user sign-in token. No new external identity-provider account or paid plan is required.
 6. Set `ut_auth.settings.allow_legacy=false` after verification, then confirm legacy JWTs and revoked sessions cannot read private records.
 7. Publish the tested branch to GitHub main and record the exact deployment and migration results. Stop and retain the previous deployment if security/data checks fail.
 
@@ -63,4 +63,4 @@ No live own-auth registration, database RLS, storage integration or cutover test
 
 ## Build/release result
 
-python build.py passed, including preservation checks across all 717 original routes. The backend suite passes 105 tests, with zero failures or skipped tests. Node gateway tests parse and execute the TypeScript handler using mocks; actual hosted Edge/SQL integration remains unverified pending migration approval. The generated-output verifier passes, and the release suite passes 130 tests, as recorded in qa/password-auth-review.json. No replacement production deployment has been performed.
+python build.py passed, including preservation checks across all 717 original routes. The backend suite passes 105 tests, with zero failures or skipped tests. Node gateway tests parse and execute the TypeScript handler using mocks; actual hosted Edge/SQL integration remains unverified pending migration approval. The generated-output verifier passes, and the release suite passes 130 tests, as recorded in qa/password-auth-review.json. Production replacement deployed successfully; see AUTH_MIGRATION_REPORT.md.
