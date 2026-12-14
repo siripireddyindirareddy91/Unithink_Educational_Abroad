@@ -5,7 +5,7 @@ function createPasswordAuth({env,fetcher,fail}){
  const enabled=env.UNITHINK_AUTH_PROVIDER==='password';
  const legacyAllowed=env.UNITHINK_AUTH_PROVIDER==='legacy-supabase'||env.NODE_ENV!=='production';
  function assertConfigured(){if(!enabled&&!legacyAllowed)fail(503,'The account provider is not configured.');}
- async function raw(data){if(!env.SUPABASE_URL||!env.SUPABASE_PUBLISHABLE_KEY)fail(503,'Account storage is not configured.');return fetcher(env.SUPABASE_URL+'/functions/v1/unithink-accounts',{method:'POST',headers:{apikey:env.SUPABASE_PUBLISHABLE_KEY,'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(20000)});}
+ async function raw(data){if(!env.SUPABASE_URL||!env.SUPABASE_PUBLISHABLE_KEY)fail(503,'Account storage is not configured.');return fetcher(env.SUPABASE_URL+'/functions/v1/unithink-accounts',{method:'POST',headers:{apikey:env.SUPABASE_PUBLISHABLE_KEY,Authorization:'Bearer '+(env.SUPABASE_EDGE_API_KEY||env.SUPABASE_PUBLISHABLE_KEY),'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(20000)});}
  async function gateway(data){const r=await raw(data),body=await r.json().catch(()=>null);if(!r.ok)fail([400,401,403,404,409,413,429].includes(r.status)?r.status:503,body?.error||'Account service unavailable.');if(!body)fail(503,'The account response could not be verified.');return body;}
  async function user(token){if(!VALID_TOKEN.test(token||''))fail(401,'Please sign in to continue.');const data=await gateway({action:'session',token});if(!UUID.test(data.user?.id||''))fail(401,'The account session could not be verified.');return data.user;}
  async function handle({pathname,method,req,res,token,bodyOf,send}){
