@@ -27,4 +27,4 @@ The owner selected email/password without OTP and explicitly approved retaining 
 Only colleges with sufficient sourced course/admission rules can be recommended. Current criterion coverage is limited; the broader India/abroad directory remains browseable, but is not promoted to verified personalized eligibility. Unknown details stay labelled. This endpoint does not save reports or submit applications.
 
 ## Publication
-Production publication and live probe results will be appended after deployment.
+Published to https://unithink-education-stitch.vercel.app at commit 6bdf7d8 and pushed to GitHub main. Production resume report returned HTTP 200 with a supported match and saved=false; the matching full college record returned HTTP 200. Synthetic existing-account email/password login returned HTTP 200. Auth options returned HTTP 200 and accurately report emailConfirmationRequired=true, pending owner dashboard sign-in. Vercel release validation: 114 tests passed. See qa/resume-report-production.json.

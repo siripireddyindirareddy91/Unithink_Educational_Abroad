@@ -1,0 +1,19 @@
+{
+  "resumeReport": {
+    "status": 200,
+    "matches": 1,
+    "saved": false
+  },
+  "authOptions": {
+    "status": 200,
+    "method": "email-password",
+    "emailEnabled": true,
+    "emailConfirmationRequired": true
+  },
+  "existingPasswordLogin": {
+    "status": 200
+  },
+  "collegeDetails": {
+    "status": 200
+  }
+}
