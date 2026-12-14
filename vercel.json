@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "",
-  "buildCommand": "node deployment/verify-output.cjs && node --test backend/server.test.cjs backend/college-profile.test.cjs backend/india-colleges.test.cjs backend/recommendation-engine.test.cjs backend/recommendations.test.cjs resume-colleges/feature.test.mjs college-ai/profile/parser.test.mjs backend/college-details.test.cjs college-ai/details/model.test.mjs backend/application-engine.test.cjs backend/applications.test.cjs backend/application-review.test.cjs backend/application-submission.test.cjs backend/application-tracking-engine.test.cjs backend/application-tracking.test.cjs college-ai/tracking/model.test.mjs backend/college-assistant.test.cjs visual-updates/discovery.test.mjs",
+  "buildCommand": "npm run build:vercel",
   "outputDirectory": "dist",
   "headers": [
     {
